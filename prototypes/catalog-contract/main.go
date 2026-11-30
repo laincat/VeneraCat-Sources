@@ -220,26 +220,36 @@ func verifyServicePackages(root string, services map[string]entry) {
 		secretKey := "super-secret-apikey-" + id
 		logs = logs[:0]
 		kv = map[string]string{}
+		mockFetch := func(_ context.Context, rawURL string) (string, error) {
+			switch {
+			case strings.Contains(rawURL, "api.bgm.tv/v0/me"):
+				return `{"id":101,"username":"lain","nickname":"Lain"}`, nil
+			case strings.Contains(rawURL, "api.bgm.tv/v0/search/subjects"):
+				return "", fmt.Errorf("v0 post rejected with token %s", secretToken)
+			case strings.Contains(rawURL, "api.bgm.tv/search/subject/"):
+				return `{"results":1,"list":[{"id":400602,"type":2,"name":"葬送のフリーレン","name_cn":"葬送的芙莉莲","rating":{"score":8.8,"rank":25}}]}`, nil
+			case strings.Contains(rawURL, "api.themoviedb.org/3/search/multi"):
+				return `{"page":1,"total_pages":1,"total_results":1,"results":[{"id":209867,"media_type":"tv","name":"葬送的芙莉莲","poster_path":"/frieren.jpg"}]}`, nil
+			case strings.Contains(rawURL, "api.themoviedb.org/3/tv/209867/images"):
+				return "", fmt.Errorf("upstream failed for https://api.themoviedb.org/3/tv/209867/images?api_key=%s", secretKey)
+			case strings.Contains(rawURL, "api.trakt.tv/users/settings"):
+				return `{"user":{"username":"lain","ids":{"slug":"lain"},"name":"Lain","vip":false}}`, nil
+			case strings.Contains(rawURL, "api.trakt.tv/scrobble/start"):
+				return `{"id":99,"action":"start","progress":12.5}`, nil
+			default:
+				return "", fmt.Errorf("unexpected mock url: %s", rawURL)
+			}
+		}
 		mockHost := service.Host{
-			Fetch: func(_ context.Context, rawURL string) (string, error) {
-				switch {
-				case strings.Contains(rawURL, "api.bgm.tv/v0/me"):
-					return `{"id":101,"username":"lain","nickname":"Lain"}`, nil
-				case strings.Contains(rawURL, "api.bgm.tv/v0/search/subjects"):
-					return "", fmt.Errorf("v0 post rejected with token %s", secretToken)
-				case strings.Contains(rawURL, "api.bgm.tv/search/subject/"):
-					return `{"results":1,"list":[{"id":400602,"type":2,"name":"葬送のフリーレン","name_cn":"葬送的芙莉莲","rating":{"score":8.8,"rank":25}}]}`, nil
-				case strings.Contains(rawURL, "api.themoviedb.org/3/search/multi"):
-					return `{"page":1,"total_pages":1,"total_results":1,"results":[{"id":209867,"media_type":"tv","name":"葬送的芙莉莲","poster_path":"/frieren.jpg"}]}`, nil
-				case strings.Contains(rawURL, "api.themoviedb.org/3/tv/209867/images"):
-					return "", fmt.Errorf("upstream failed for https://api.themoviedb.org/3/tv/209867/images?api_key=%s", secretKey)
-				case strings.Contains(rawURL, "api.trakt.tv/users/settings"):
-					return `{"user":{"username":"lain","ids":{"slug":"lain"},"name":"Lain","vip":false}}`, nil
-				case strings.Contains(rawURL, "api.trakt.tv/scrobble/start"):
-					return `{"id":99,"action":"start","progress":12.5}`, nil
-				default:
-					return "", fmt.Errorf("unexpected mock url: %s", rawURL)
+			Fetch: mockFetch,
+			// fetch(url, init) with method, headers or body goes through FetchRequest;
+			// the mock routes it by URL exactly like a plain GET.
+			FetchRequest: func(ctx context.Context, req service.FetchRequest) (*service.FetchResponse, error) {
+				body, err := mockFetch(ctx, req.URL)
+				if err != nil {
+					return nil, err
 				}
+				return &service.FetchResponse{Status: 200, OK: true, Body: body, Headers: map[string]string{"content-type": "application/json"}}, nil
 			},
 			StorageGet: func(_ context.Context, k string) (string, bool, error) { v, ok := kv[k]; return v, ok, nil },
 			StorageSet: func(_ context.Context, k, v string) error { kv[k] = v; return nil },
