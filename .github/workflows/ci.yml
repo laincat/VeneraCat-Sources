@@ -43,10 +43,21 @@ jobs:
           go-version: stable
           cache-dependency-path: VeneraCat Core/go.sum
 
-      - name: Build collection and verify no build/ drift
+      # build/ is gitignored, so git diff cannot see drift. Build twice, compare the
+      # two outputs byte for byte, and check that every catalog entry was built.
+      - name: Build collection twice and verify reproducible output
         run: |
           node tools/build.mjs
-          git diff --exit-code build/
+          mv build "$RUNNER_TEMP/build-first"
+          node tools/build.mjs
+          diff -r "$RUNNER_TEMP/build-first" build
+          node --input-type=module -e '
+            import { readFileSync } from "node:fs";
+            const n = (f) => JSON.parse(readFileSync(f, "utf8")).entries.length;
+            const built = n("build/source.json"), catalog = n("catalog/source.json");
+            if (built !== catalog) { console.error(`build/source.json has ${built} entries, catalog/source.json has ${catalog}`); process.exit(1); }
+            console.log(`reproducible build: ok (${built} entries)`);
+          '
 
       - name: Run catalog contract test (against VeneraCat Core)
         run: node prototypes/catalog-contract/run.mjs
