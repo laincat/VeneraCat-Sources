@@ -2,7 +2,7 @@
 
 [English](README.en.md) | 简体中文
 
-本工具从上游 [LNReader/lnreader-plugins](https://github.com/LNReader/lnreader-plugins)（`plugins/v3.0.0` 分支）拉取已编译的 CommonJS 插件，按原样包进 `NovelSource` 外壳（通过 Core 的 `LNReaderAdapter` 运行），计算 SHA-256 并写入 `catalog/source.json`。
+本工具从上游 [LNReader/lnreader-plugins](https://github.com/LNReader/lnreader-plugins)（`plugins/v3.0.0` 分支）拉取已编译的 CommonJS 插件，按原样包进 `NovelSource` 外壳（通过 Core 的 `LNReaderAdapter` 运行），将脚本写入 `catalog/packages/<entryId>/<key>.js` 并计算 SHA-256。默认更新 `catalog/source.json`；`--no-catalog` 仅跳过目录更新，仍写入脚本。
 
 ## 用法
 

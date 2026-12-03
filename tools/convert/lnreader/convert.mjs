@@ -4,8 +4,8 @@
  *
  * Fetches pre-built LNReader plugins from LNReader/lnreader-plugins
  * (plugins/v3.0.0), wraps each unmodified CommonJS bundle in a NovelSource
- * class using LNReaderAdapter, writes catalog/packages/lnreader-<id>/<id>.js,
- * computes SHA-256, and upserts entries into catalog/source.json.
+ * class using LNReaderAdapter, writes catalog/packages/<entryId>/<key>.js,
+ * computes SHA-256, and upserts entries into catalog/source.json unless --no-catalog is set.
  */
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
