@@ -33,7 +33,7 @@ build/compat/             Legacy video format adapter from that collection,not p
 
 The initial source ID is `veneracat.official`. Content identity is `source.id + entry.id`; its download URL may change. Platform compatibility is not a namespace. Additional publishers can maintain their own collections without separate iOS and desktop sources.
 
-The authoritative published Plex source now lives in this repository at `catalog/packages/plex/plex.js`, so the builder reads local files without depending on an adjacent repository's Git history.
+The authoritative published Plex source now lives in this repository at `catalog/packages/plex/plex.js`, so the builder reads local files without depending on an adjacent repository's Git history. In Nekularity, `node plugins/plex.test.mjs` tests that repository's `plugins/plex.js` against XML fixtures, not this published copy or a live Plex server.
 
 ## Build and validation
 

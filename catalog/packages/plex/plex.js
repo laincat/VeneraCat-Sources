@@ -6,14 +6,9 @@
 // different is the transport: Plex answers **XML**, and it authenticates with an
 // `X-Plex-Token` query parameter rather than a bearer.
 //
-// Nothing here has been run against a real server. What *has* been checked is the
-// parsing, against fixtures built from Plex's own XML shape:
-//
-//   node plugins/plex.test.mjs
-//
-// That is the honest boundary. A server would test the requests; the fixtures test
-// the half that a server would hide — the mapping from Plex's attributes to what a
-// list and a player need.
+// From the Nekularity repository root, `node plugins/plex.test.mjs` checks XML
+// parsing against fixtures. It loads that repository's plugins/plex.js, not this
+// published copy, and does not make requests to a live Plex server.
 
 /** Parsing, kept out of the class so a fixture test can call it without a host. */
 const PlexParse = {
