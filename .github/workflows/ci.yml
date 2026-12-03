@@ -36,11 +36,13 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: lts/*
+          check-latest: true
 
       - name: Setup Go (for catalog contract test)
         uses: actions/setup-go@v7
         with:
           go-version: stable
+          check-latest: true
           cache-dependency-path: VeneraCat Core/go.sum
 
       # build/ is gitignored, so git diff cannot see drift. Build twice, compare the
