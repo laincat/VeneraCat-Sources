@@ -7,6 +7,10 @@
     "name": "laincat"
   },
   "description": "一个跨端内容合集；按内容种类分类，平台兼容性在条目中声明。",
+  "publish": {
+    "baseUrl": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/",
+    "note": "Where the committed artifacts are fetched from. The legacy comic index (compat/comic-index.json) is generated against this prefix."
+  },
   "entries": [
     {
       "id": "anime1",

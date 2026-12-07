@@ -51,7 +51,7 @@ node --test tools/convert/legado/convert.test.mjs tools/convert/vensrc/convert.t
 
 `catalog/packages/comic.*/` 是 96 个来自 [laincat/vensrc](https://github.com/laincat/vensrc) 冻结批次的漫画源，作为同一个合集的 `comic-source.js` 条目发布。转换器见 [tools/convert/vensrc](../tools/convert/vensrc/README.md)，第三方归属见 [NOTICE-VENERA-COMIC-SOURCES.md](../catalog/packages/NOTICE-VENERA-COMIC-SOURCES.md)。
 
-**第三方源逐字节保持上游原文，包括它们自己声明的 `minAppVersion`。** 本仓不改这些脚本：源要求什么级别由作者决定，客户端做不到就拒绝安装并说明不支持。合集条目里的 `minHostVersion` 只是把源自述的级别抄成元数据，供客户端下载前判断，不覆盖脚本内的声明。
+**第三方源逐字节保持上游原文，包括它们自己声明的 `minAppVersion`。** 客户端现在订阅的旧格式 `index.json` 也由构建生成：`compat/comic-index.json` 是同一合集里 `comic-source.js` 条目的旧格式适配，条目地址指向本仓已提交的脚本，`minAppVersion` 抄录源自述值。它由 `node tools/build.mjs` 写出并提交，改了合集就该重跑；客户端的默认索引指向它。 本仓不改这些脚本：源要求什么级别由作者决定，客户端做不到就拒绝安装并说明不支持。合集条目里的 `minHostVersion` 只是把源自述的级别抄成元数据，供客户端下载前判断，不覆盖脚本内的声明。
 
 宿主级别由各客户端按自己实际实现并验证过的接口决定，不用来迁就某个源：Core 的视频插件级别是 `1.0.0`，Nekophage、NSGo、Nekularity 的漫画源级别是 `1.6.3`。
 

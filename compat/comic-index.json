@@ -1,0 +1,770 @@
+[
+  {
+    "name": "A漫",
+    "key": "aman8",
+    "version": "1.0.0",
+    "fileName": "aman.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.aman8/aman.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Asura Scans",
+    "key": "asura_scans",
+    "version": "1.3.0",
+    "fileName": "asura_scans.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.asura_scans/asura_scans.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "百合会",
+    "key": "baihehui",
+    "version": "1.0.0",
+    "fileName": "baihehui.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.baihehui/baihehui.js",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "包子漫画（修订版）",
+    "key": "baozi_fixed",
+    "version": "1.1.3",
+    "fileName": "baozi_fixed.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.baozi_fixed/baozi_fixed.js",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "《崩坏3》IP站",
+    "key": "bh3",
+    "version": "1.0.2",
+    "fileName": "bh3.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.bh3/bh3.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "哔哩轻小说",
+    "key": "bilinovel",
+    "version": "1.2.0",
+    "fileName": "bilinovel.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.bilinovel/bilinovel.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "香香腐宅",
+    "key": "boylove",
+    "version": "1.0.0",
+    "fileName": "boylove.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.boylove/boylove.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Buon Dua",
+    "key": "buondua",
+    "version": "1.2.0",
+    "fileName": "buondua.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.buondua/buondua.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "CCC追漫台",
+    "key": "ccc",
+    "version": "1.0.2",
+    "fileName": "ccc.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.ccc/ccc.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Cosplay啦",
+    "key": "ciyuandao",
+    "version": "1.0.0",
+    "fileName": "ciyuandao.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.ciyuandao/ciyuandao.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "comick",
+    "key": "comick",
+    "version": "1.3.0",
+    "fileName": "comick.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.comick/comick.js",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "拷贝漫画(多账号)",
+    "key": "copy_manga_multi_accounts",
+    "version": "1.4.1",
+    "fileName": "copy_manga_multi_accounts.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.copy_manga_multi_accounts/copy_manga_multi_accounts.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "拷贝漫画",
+    "key": "copy_web_routes",
+    "version": "2.3.2",
+    "fileName": "copy_manga.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.copy_web_routes/copy_manga.js",
+    "minAppVersion": "1.16.0"
+  },
+  {
+    "name": "CosplayTele",
+    "key": "cosplaytele",
+    "version": "1.7.0",
+    "fileName": "cosplaytele.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.cosplaytele/cosplaytele.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "CxC",
+    "key": "cxc",
+    "version": "1.0.4",
+    "fileName": "cxc.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.cxc/cxc.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "大魔兔",
+    "key": "damotu",
+    "version": "1.0.0",
+    "fileName": "damotu.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.damotu/damotu.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "顶漫画",
+    "key": "dingmanhua",
+    "version": "1.0.5",
+    "fileName": "dingmanhua.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.dingmanhua/dingmanhua.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "动漫屋",
+    "key": "dm5",
+    "version": "7.0.3",
+    "fileName": "dm5.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.dm5/dm5.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "动漫啦",
+    "key": "dongman_la",
+    "version": "1.0.5",
+    "fileName": "dongman_la_fixed_v101.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.dongman_la/dongman_la_fixed_v101.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "咚漫",
+    "key": "dongmanmanhua",
+    "version": "1.0.6",
+    "fileName": "dongmanmanhua.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.dongmanmanhua/dongmanmanhua.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "ehentai",
+    "key": "ehentai",
+    "version": "1.2.0",
+    "fileName": "ehentai.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.ehentai/ehentai.js",
+    "minAppVersion": "1.5.3"
+  },
+  {
+    "name": "飞翔漫画",
+    "key": "ffppt",
+    "version": "1.0.3",
+    "fileName": "ffppt.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.ffppt/ffppt.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "4KHD",
+    "key": "fourkhd",
+    "version": "2.0.7",
+    "fileName": "4khd.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.fourkhd/4khd.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "4KHD Cosplay",
+    "key": "fourkhd_cosplay",
+    "version": "2.0.0",
+    "fileName": "4khd_cosplay.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.fourkhd_cosplay/4khd_cosplay.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "GamerSky",
+    "key": "gamersky",
+    "version": "1.1.0",
+    "fileName": "gamersky.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.gamersky/gamersky.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "GravureGalaxy",
+    "key": "gravuregalaxy",
+    "version": "2.0.1",
+    "fileName": "gravuregalaxy.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.gravuregalaxy/gravuregalaxy.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "瓜子漫画",
+    "key": "guazi_manhua_v2",
+    "version": "1.0.1",
+    "fileName": "guazi.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.guazi_manhua_v2/guazi.js",
+    "minAppVersion": "1.2.2"
+  },
+  {
+    "name": "Hachiraw · Vensrc MOD",
+    "key": "hachiraw",
+    "version": "1.1.2",
+    "fileName": "hachiraw.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.hachiraw.mod/hachiraw.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "H-Comic",
+    "key": "hcomic",
+    "version": "1.0.1",
+    "fileName": "hcomic.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.hcomic/hcomic.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "热辣漫画 · Vensrc MOD",
+    "key": "hot_manga",
+    "version": "1.0.3",
+    "fileName": "hot_manga.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.hot_manga.mod/hot_manga.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "花咔漫画",
+    "key": "huakacomic",
+    "version": "1.0.0",
+    "fileName": "huakacomic.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.huakacomic/huakacomic.js",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "爱飒漫画",
+    "key": "isamanhua",
+    "version": "1.0.0",
+    "fileName": "isamanhua.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.isamanhua/isamanhua.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "街拍团",
+    "key": "jiepaituan",
+    "version": "1.0.3",
+    "fileName": "jiepaituan.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.jiepaituan/jiepaituan.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "JJCOS",
+    "key": "jjcos",
+    "version": "1.3.0",
+    "fileName": "jjcos.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.jjcos/jjcos.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "禁漫天堂",
+    "key": "jm",
+    "version": "1.9.4",
+    "fileName": "recode-jm.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.jm/recode-jm.js",
+    "minAppVersion": "1.16.0"
+  },
+  {
+    "name": "jmanga(生肉)",
+    "key": "jmanga",
+    "version": "1.0.3",
+    "fileName": "jmanga.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.jmanga/jmanga.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "禁漫天堂X",
+    "key": "jmx",
+    "version": "2.1.0",
+    "fileName": "jmcomic.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.jmx/jmcomic.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "看漫画",
+    "key": "kanman",
+    "version": "2.2.7",
+    "fileName": "kanman.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.kanman/kanman.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Kiutaku",
+    "key": "kiutaku",
+    "version": "1.1.0",
+    "fileName": "kiutaku.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.kiutaku/kiutaku.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Komiic",
+    "key": "Komiic",
+    "version": "1.0.3",
+    "fileName": "komiic.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.komiic/komiic.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Lanraragi",
+    "key": "lanraragi",
+    "version": "1.2.1",
+    "fileName": "lanraragi.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.lanraragi/lanraragi.js",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "乐成漫画",
+    "key": "lcmhx",
+    "version": "1.0.1",
+    "fileName": "lcmh.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.lcmhx/lcmh.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "LOFTER 同人图文",
+    "key": "lofter",
+    "version": "1.0.1",
+    "fileName": "lofter.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.lofter/lofter.js",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "Nicomanga(生肉)",
+    "key": "lovehug",
+    "version": "1.0.1",
+    "fileName": "lovehug.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.lovehug/lovehug.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Manga18FX",
+    "key": "manga18fx",
+    "version": "1.0.2",
+    "fileName": "manga18fx.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.manga18fx/manga18fx.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Mangabz",
+    "key": "mangabz",
+    "version": "1.0.0",
+    "fileName": "mangabz.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.mangabz/mangabz.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "MangaKuro",
+    "key": "mangakuro",
+    "version": "1.0.3",
+    "fileName": "mangakuro.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.mangakuro/mangakuro.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "MangaRaw",
+    "key": "mangaraw",
+    "version": "1.0.0",
+    "fileName": "mangaraw.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.mangaraw/mangaraw.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "漫画柜",
+    "key": "ManHuaGui",
+    "version": "1.2.3",
+    "fileName": "manhuagui.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.manhuagui/manhuagui.js",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "漫画人",
+    "key": "manhuaren",
+    "version": "1.0.1",
+    "fileName": "manhuaren.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.manhuaren/manhuaren.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "漫舍",
+    "key": "manshe",
+    "version": "1.0.8",
+    "fileName": "manshe.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.manshe/manshe.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "漫蛙吧",
+    "key": "manwaba",
+    "version": "1.1.3",
+    "fileName": "manwaba_fixed_v113.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.manwaba/manwaba_fixed_v113.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "漫蛙吧（图片修复版）",
+    "key": "manwaba_imagefix",
+    "version": "1.0.7",
+    "fileName": "manwaba_fixed.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.manwaba_imagefix/manwaba_fixed.js",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "Mengteen",
+    "key": "mengteen",
+    "version": "1.0.0",
+    "fileName": "mengteen.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.mengteen/mengteen.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "漫画1234（新版网站）",
+    "key": "mh1234_fixed",
+    "version": "1.2.2",
+    "fileName": "mh1234_fixed.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.mh1234_fixed/mh1234_fixed.js",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "米卡插画",
+    "key": "mikagogo",
+    "version": "1.0.0",
+    "fileName": "mikagogo.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.mikagogo/mikagogo.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "漫客栈",
+    "key": "mkzhan",
+    "version": "1.1.4",
+    "fileName": "mkzhan.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.mkzhan/mkzhan.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "MOJOIN",
+    "key": "mojoin_v2",
+    "version": "1.0.7",
+    "fileName": "mojoin_fixed_v107.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.mojoin_v2/mojoin_fixed_v107.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "漫小肆",
+    "key": "mxs",
+    "version": "1.0.0",
+    "fileName": "mxs.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.mxs/mxs.js",
+    "minAppVersion": "1.5.0"
+  },
+  {
+    "name": "MYCOMIC",
+    "key": "mycomic",
+    "version": "1.2.0",
+    "fileName": "mycomic.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.mycomic/mycomic.js",
+    "minAppVersion": "1.4.6"
+  },
+  {
+    "name": "NamiComi 中文",
+    "key": "namicomi",
+    "version": "1.0.0",
+    "fileName": "namicomi.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.namicomi/namicomi.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "nhentai",
+    "key": "nhentai",
+    "version": "1.1.1",
+    "fileName": "nhentai.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.nhentai/nhentai.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "鸟鸟韩漫",
+    "key": "nnhm",
+    "version": "1.3.0",
+    "fileName": "nnhm.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.nnhm/nnhm.js",
+    "minAppVersion": "1.5.0"
+  },
+  {
+    "name": "极速漫画",
+    "key": "one_kkk",
+    "version": "2.0.0",
+    "fileName": "one_kkk.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.one_kkk/one_kkk.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Cosplay联盟",
+    "key": "pandadiu",
+    "version": "1.2.3",
+    "fileName": "cosplaylm.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.pandadiu/cosplaylm.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Aitoda · Nao Kanzaki",
+    "key": "photo_deck_aitoda",
+    "version": "0.1.3",
+    "fileName": "aitoda.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.photo_deck_aitoda/aitoda.js",
+    "minAppVersion": "1.17.0"
+  },
+  {
+    "name": "Geinou Nude",
+    "key": "photo_deck_geinou_nude",
+    "version": "0.1.4",
+    "fileName": "geinou_nude.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.photo_deck_geinou_nude/geinou_nude.js",
+    "minAppVersion": "1.17.0"
+  },
+  {
+    "name": "Gravia",
+    "key": "photo_deck_gravia",
+    "version": "0.1.4",
+    "fileName": "gravia.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.photo_deck_gravia/gravia.js",
+    "minAppVersion": "1.17.0"
+  },
+  {
+    "name": "GravureLab",
+    "key": "photo_deck_gravurelab",
+    "version": "0.1.3",
+    "fileName": "gravurelab.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.photo_deck_gravurelab/gravurelab.js",
+    "minAppVersion": "1.17.0"
+  },
+  {
+    "name": "IDOL AREA",
+    "key": "photo_deck_idol_area",
+    "version": "0.1.3",
+    "fileName": "idol_area.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.photo_deck_idol_area/idol_area.js",
+    "minAppVersion": "1.17.0"
+  },
+  {
+    "name": "美女图库",
+    "key": "pic12345",
+    "version": "1.0.1",
+    "fileName": "pic12345.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.pic12345/pic12345.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Picacg",
+    "key": "picacg",
+    "version": "1.0.6",
+    "fileName": "picacg.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.picacg/picacg.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "大人漫画（私人）",
+    "key": "private_drmh3",
+    "version": "1.0.0",
+    "fileName": "drmh3.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.private_drmh3/drmh3.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "魅影画廊 · Vensrc MOD",
+    "key": "private_myhl",
+    "version": "1.0.3",
+    "fileName": "private_myhl.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.private_myhl.mod/private_myhl.js",
+    "minAppVersion": "1.2.0"
+  },
+  {
+    "name": "香香漫画（18+）",
+    "key": "private_rungesc",
+    "version": "1.0.0",
+    "fileName": "rungesc.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.private_rungesc/rungesc.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Rawdevart",
+    "key": "rawdevart",
+    "version": "1.1.2",
+    "fileName": "rawdevart.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.rawdevart/rawdevart.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "如漫画",
+    "key": "rumanhua_fixed_v15",
+    "version": "1.2.8",
+    "fileName": "rumanhua_fixed_v16.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.rumanhua_fixed_v15/rumanhua_fixed_v16.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "311漫画",
+    "key": "s311_com",
+    "version": "1.2.0",
+    "fileName": "311.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.s311_com/311.js",
+    "minAppVersion": "1.2.2"
+  },
+  {
+    "name": "神奇漫画",
+    "key": "shenqimanhua",
+    "version": "1.1.1",
+    "fileName": "shenqimanhua.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.shenqimanhua/shenqimanhua.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "少年ジャンプ＋",
+    "key": "shonen_jump_plus",
+    "version": "1.2.0",
+    "fileName": "shonen_jump_plus.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.shonen_jump_plus/shonen_jump_plus.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "サンデーうぇぶり",
+    "key": "sunday_webry",
+    "version": "1.0.0",
+    "fileName": "sunday_webry.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.sunday_webry/sunday_webry.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "腾讯动漫",
+    "key": "tencentcomics",
+    "version": "1.0.0",
+    "fileName": "tencentcomics.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.tencentcomics/tencentcomics.js",
+    "minAppVersion": "1.5.0"
+  },
+  {
+    "name": "泰拉记事社",
+    "key": "terrahistoricus",
+    "version": "1.0.1",
+    "fileName": "terrahistoricus.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.terrahistoricus/terrahistoricus.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "Toomics 玩漫（繁中）",
+    "key": "toomics",
+    "version": "1.0.0",
+    "fileName": "toomics.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.toomics/toomics.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "툰코 Toonkor",
+    "key": "toonkor",
+    "version": "1.0.0",
+    "fileName": "toonkor.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.toonkor/toonkor.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "图库漫画",
+    "key": "tuku_cc",
+    "version": "1.0.1",
+    "fileName": "tuku_cc.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.tuku_cc/tuku_cc.js",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "TWOIMG 美女",
+    "key": "twoimg_people",
+    "version": "1.1.1",
+    "fileName": "twoimg.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.twoimg_people/twoimg.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "LINE WEBTOON",
+    "key": "webtoons_zh_hant",
+    "version": "1.0.1",
+    "fileName": "webtoons_zh_hant.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.webtoons_zh_hant/webtoons_zh_hant.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "紳士漫畫 · Vensrc MOD",
+    "key": "wnacg",
+    "version": "1.4.3",
+    "fileName": "wnacg.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.wnacg.mod/wnacg.js",
+    "minAppVersion": "1.3.4"
+  },
+  {
+    "name": "无限动漫",
+    "key": "wuxian",
+    "version": "1.2.0",
+    "fileName": "wuxian.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.wuxian/wuxian.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Xiutaku",
+    "key": "xiutaku",
+    "version": "1.1.0",
+    "fileName": "xiutaku.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.xiutaku/xiutaku.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "xkcd 中文",
+    "key": "xkcd",
+    "version": "1.0.2",
+    "fileName": "xkcd.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.xkcd/xkcd.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "X漫画",
+    "key": "xmanhua",
+    "version": "1.8.1",
+    "fileName": "xmanhua.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.xmanhua/xmanhua.js",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "杂志迷",
+    "key": "zazhimi",
+    "version": "1.0.2",
+    "fileName": "zazhimi.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.zazhimi/zazhimi.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "zero搬运网",
+    "key": "zerobyw33",
+    "version": "1.2.0",
+    "fileName": "zerobyw33.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.zerobyw33/zerobyw33.js",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "知音漫客",
+    "key": "zymk",
+    "version": "1.0.0",
+    "fileName": "zymk.js",
+    "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/comic.zymk/zymk.js",
+    "minAppVersion": "1.0.0"
+  }
+]

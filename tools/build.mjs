@@ -251,4 +251,33 @@ try {
   throw err;
 }
 if (movedPrevious) await rm(backup, {recursive: true, force: true});
+
+// The legacy comic index is what current clients subscribe to: a JSON array of
+// {name,key,version,fileName,url,minAppVersion}. It is generated from the same
+// collection and committed at compat/, because that is the file a client's
+// default index points at. Artifact URLs are absolute (raw.githubusercontent.com
+// of this repository), and minAppVersion repeats what the source itself
+// declares — read from catalog/comics.lock.json, never invented.
+const publishBase = (() => {
+  const raw = input.publish?.baseUrl;
+  if (typeof raw !== 'string' || !/^https:\/\/[^/]+\/.+\/$/.test(raw)) throw Error('publish.baseUrl must be an https URL ending in /');
+  return raw;
+})();
+const comicsLock = JSON.parse(await readFile(join(root, 'catalog/comics.lock.json'), 'utf8'));
+const declaredByEntry = new Map(comicsLock.entries.map(e => [e.id, {requirement: e.declared?.minAppVersion ?? '', sha256: e.artifact?.sha256 ?? ''}]));
+const legacyComics = entries
+  .filter(entry => entry.kind === 'comic-source.js' && entry.artifact && entry.status !== 'broken')
+  .map(entry => {
+    const locked = declaredByEntry.get(entry.id);
+    if (!locked) throw Error(`${entry.id}: comic entry has no record in catalog/comics.lock.json`);
+    if (locked.sha256 !== entry.artifact.sha256) throw Error(`${entry.id}: published bytes changed without the lock file; re-run the converter`);
+    const item = input.entries.find(candidate => candidate.id === entry.id);
+    if (typeof item?.input?.file !== 'string' || typeof item.filename !== 'string') throw Error(`${entry.id}: legacy comic index needs a committed file path`);
+    const row = {name: entry.name, key: entry.key, version: entry.version, fileName: item.filename, url: publishBase + item.input.file};
+    if (locked.requirement) row.minAppVersion = locked.requirement;
+    return row;
+  });
+await mkdir(join(root, 'compat'), {recursive: true});
+await writeFile(join(root, 'compat/comic-index.json'), JSON.stringify(legacyComics, null, 2) + '\n');
 console.log(`Built one shared source with ${entries.length} entries and ${entries.filter(entry => entry.artifact).length} artifacts in ${out}`);
+console.log(`Wrote compat/comic-index.json with ${legacyComics.length} comic entries`);
