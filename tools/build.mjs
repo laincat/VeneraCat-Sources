@@ -1,4 +1,4 @@
-import {readFile, writeFile, mkdir, mkdtemp, rename, rm, copyFile, readdir, lstat} from 'node:fs/promises';
+import {readFileSync, writeFileSync, mkdirSync, mkdtempSync, renameSync, rmSync, copyFileSync, readdirSync, lstatSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {deflateRawSync} from 'node:zlib';
 import {resolve, relative, dirname, join, isAbsolute, posix} from 'node:path';
@@ -6,9 +6,12 @@ import {fileURLToPath} from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const out = resolve(root, 'build');
-const input = JSON.parse(await readFile(join(root, 'catalog/source.json'), 'utf8'));
+const input = JSON.parse(readFileSync(join(root, 'catalog/source.json'), 'utf8'));
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
-const writeJson = async (filePath, value) => { await mkdir(dirname(filePath), {recursive: true}); await writeFile(filePath, JSON.stringify(value, null, 2) + '\n'); };
+function writeJson(filePath, value) {
+  mkdirSync(dirname(filePath), {recursive: true});
+  writeFileSync(filePath, JSON.stringify(value, null, 2) + '\n');
+}
 const localPath = relPath => {
   if (typeof relPath !== 'string' || !relPath) throw Error('missing local file path');
   const full = resolve(root, relPath), rel = relative(root, full);
@@ -117,19 +120,8 @@ function createDeterministicZip(entries) {
     const centralHeader = Buffer.alloc(46);
     centralHeader.writeUInt32LE(0x02014b50, 0);
     centralHeader.writeUInt16LE(0x0314, 4);
-    centralHeader.writeUInt16LE(20, 6);
-    centralHeader.writeUInt16LE(0x0800, 8);
-    centralHeader.writeUInt16LE(method, 10);
-    centralHeader.writeUInt16LE(dosTime, 12);
-    centralHeader.writeUInt16LE(dosDate, 14);
-    centralHeader.writeUInt32LE(crc, 16);
-    centralHeader.writeUInt32LE(payload.length, 20);
-    centralHeader.writeUInt32LE(bytes.length, 24);
-    centralHeader.writeUInt16LE(nameBuf.length, 28);
-    centralHeader.writeUInt16LE(0, 30);
-    centralHeader.writeUInt16LE(0, 32);
-    centralHeader.writeUInt16LE(0, 34);
-    centralHeader.writeUInt16LE(0, 36);
+    // PKZIP repeats the local fields from version-needed through extra-field length.
+    localHeader.copy(centralHeader, 6, 4, 30);
     centralHeader.writeUInt32LE((0o100644 << 16) >>> 0, 38);
     centralHeader.writeUInt32LE(offset, 42);
 
@@ -151,20 +143,20 @@ function createDeterministicZip(entries) {
   return Buffer.concat([...localParts, centralDir, eocd]);
 }
 
-async function collectPackageFiles(dirPath, prefix = '') {
-  const names = (await readdir(dirPath)).sort();
+function collectPackageFiles(dirPath, prefix = '') {
+  const names = readdirSync(dirPath).sort();
   const collected = [];
   for (const name of names) {
     if (name.startsWith('.')) continue;
     const full = join(dirPath, name);
-    const stat = await lstat(full);
+    const stat = lstatSync(full);
     if (stat.isSymbolicLink()) throw Error(`package may not contain symlinks: ${full}`);
     const rel = prefix ? `${prefix}/${name}` : name;
     if (stat.isDirectory()) {
-      collected.push(...await collectPackageFiles(full, rel));
+      collected.push(...collectPackageFiles(full, rel));
     } else if (stat.isFile()) {
       validateServiceEntryPath(rel);
-      collected.push({name: rel, bytes: await readFile(full)});
+      collected.push({name: rel, bytes: readFileSync(full)});
     }
   }
   return collected;
@@ -189,11 +181,11 @@ for (const item of [...input.entries].sort(byId)) {
     if (typeof item.filename !== 'string' || !item.filename || item.filename === '.' || item.filename === '..' || /[/\\]/.test(item.filename)) throw Error('artifact filename must be a basename');
     let bytes;
     if (typeof item.input.file === 'string' && item.input.file) {
-      bytes = await readFile(localPath(item.input.file));
+      bytes = readFileSync(localPath(item.input.file));
     } else if (typeof item.input.dir === 'string' && item.input.dir) {
       if (!item.filename.endsWith('.zip')) throw Error(`${item.id}: directory input requires a .zip filename`);
       const pkgDir = localPath(item.input.dir);
-      const pkgFiles = await collectPackageFiles(pkgDir);
+      const pkgFiles = collectPackageFiles(pkgDir);
       if (pkgFiles.length === 0) throw Error(`${item.id}: package directory is empty`);
       const filesByName = new Map(pkgFiles.map(f => [f.name, f.bytes]));
       if (item.kind === 'service') {
@@ -210,7 +202,7 @@ for (const item of [...input.entries].sort(byId)) {
     record.artifact = {url, sha256: sha256(bytes), bytes: bytes.length};
     if (item.key) record.key = item.key;
   } else if (item.design) {
-    const bytes = await readFile(localPath(item.design)), url = `designs/${item.id}.json`;
+    const bytes = readFileSync(localPath(item.design)), url = `designs/${item.id}.json`;
     stagedFiles.push({url, bytes});
     record.design = {url, sha256: sha256(bytes)};
   } else if (item.status !== 'broken') {
@@ -227,30 +219,34 @@ const legacyVideo = {
     .map(entry => ({type: 'js', key: entry.key, name: entry.name, version: entry.version, url: `../${entry.artifact.url}`, sha256: entry.artifact.sha256, tags: ['experimental', 'first-party']}))
 };
 
-const stage = await mkdtemp(join(dirname(out), '.build-stage-')), backup = `${stage}-prev`;
+const stage = mkdtempSync(join(dirname(out), '.build-stage-')), backup = `${stage}-prev`;
 let movedPrevious = false;
 try {
-  for (const file of stagedFiles) { await mkdir(dirname(join(stage, file.url)), {recursive: true}); await writeFile(join(stage, file.url), file.bytes); }
-  await writeJson(join(stage, 'source.json'), {...source, entries});
-  await writeJson(join(stage, 'compat/vcvideo.json'), legacyVideo);
-  await copyFile(join(root, 'LICENSE'), join(stage, 'LICENSE'));
-  const staged = JSON.parse(await readFile(join(stage, 'source.json'), 'utf8'));
+  for (const file of stagedFiles) {
+    const path = join(stage, file.url);
+    mkdirSync(dirname(path), {recursive: true});
+    writeFileSync(path, file.bytes);
+  }
+  writeJson(join(stage, 'source.json'), {...source, entries});
+  writeJson(join(stage, 'compat/vcvideo.json'), legacyVideo);
+  copyFileSync(join(root, 'LICENSE'), join(stage, 'LICENSE'));
+  const staged = JSON.parse(readFileSync(join(stage, 'source.json'), 'utf8'));
   if (!Array.isArray(staged.entries) || staged.entries.length !== entries.length) throw Error('staged manifest entry count mismatch');
   for (const entry of staged.entries) {
     const ref = entry.artifact ?? entry.design;
     if (!ref) continue;
-    const bytes = await readFile(join(stage, ref.url));
+    const bytes = readFileSync(join(stage, ref.url));
     if (sha256(bytes) !== ref.sha256 || (entry.artifact && bytes.length !== entry.artifact.bytes)) throw Error(`staged integrity mismatch: ${entry.id}`);
   }
-  JSON.parse(await readFile(join(stage, 'compat/vcvideo.json'), 'utf8'));
-  try { await rename(out, backup); movedPrevious = true; } catch (err) { if (err.code !== 'ENOENT') throw err; }
-  await rename(stage, out);
+  JSON.parse(readFileSync(join(stage, 'compat/vcvideo.json'), 'utf8'));
+  try { renameSync(out, backup); movedPrevious = true; } catch (err) { if (err.code !== 'ENOENT') throw err; }
+  renameSync(stage, out);
 } catch (err) {
-  if (movedPrevious) { try { await rename(backup, out); } catch {} }
-  await rm(stage, {recursive: true, force: true});
+  if (movedPrevious) { try { renameSync(backup, out); } catch {} }
+  rmSync(stage, {recursive: true, force: true});
   throw err;
 }
-if (movedPrevious) await rm(backup, {recursive: true, force: true});
+if (movedPrevious) rmSync(backup, {recursive: true, force: true});
 
 // The legacy comic index is what current clients subscribe to: a JSON array of
 // {name,key,version,fileName,url,minAppVersion}. It is generated from the same
@@ -263,7 +259,7 @@ const publishBase = (() => {
   if (typeof raw !== 'string' || !/^https:\/\/[^/]+\/.+\/$/.test(raw)) throw Error('publish.baseUrl must be an https URL ending in /');
   return raw;
 })();
-const comicsLock = JSON.parse(await readFile(join(root, 'catalog/comics.lock.json'), 'utf8'));
+const comicsLock = JSON.parse(readFileSync(join(root, 'catalog/comics.lock.json'), 'utf8'));
 const declaredByEntry = new Map(comicsLock.entries.map(e => [e.id, {requirement: e.declared?.minAppVersion ?? '', sha256: e.artifact?.sha256 ?? ''}]));
 const legacyComics = entries
   .filter(entry => entry.kind === 'comic-source.js' && entry.artifact && entry.status !== 'broken')
@@ -277,7 +273,7 @@ const legacyComics = entries
     if (locked.requirement) row.minAppVersion = locked.requirement;
     return row;
   });
-await mkdir(join(root, 'compat'), {recursive: true});
-await writeFile(join(root, 'compat/comic-index.json'), JSON.stringify(legacyComics, null, 2) + '\n');
+mkdirSync(join(root, 'compat'), {recursive: true});
+writeFileSync(join(root, 'compat/comic-index.json'), JSON.stringify(legacyComics, null, 2) + '\n');
 console.log(`Built one shared source with ${entries.length} entries and ${entries.filter(entry => entry.artifact).length} artifacts in ${out}`);
 console.log(`Wrote compat/comic-index.json with ${legacyComics.length} comic entries`);
