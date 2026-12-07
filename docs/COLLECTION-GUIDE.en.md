@@ -24,6 +24,7 @@ templates/                Theme,service,layout and simple configuration examples
 tools/build.mjs           Shared-source publication builder
 research/                 Discovery and verification records
 docs/                     Paired boundaries,design and migration documents
+compat/comic-index.json   Legacy comic index from that collection, what current clients subscribe to
 build/source.json         The same collection read by all clients
 build/packages/           One content artifact per published entry
 build/compat/             Legacy video format adapter from that collection,not per OS

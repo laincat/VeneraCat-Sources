@@ -24,6 +24,7 @@ templates/                主题、服务、布局、简单配置模块模板
 tools/build.mjs           统一源发布构建器
 research/                 检索和验证记录
 docs/                     中英双语边界、方案和迁移说明
+compat/comic-index.json   由同一合集生成的旧格式漫画索引,现有客户端默认订阅它
 build/source.json         所有端读取的同一份合集
 build/packages/           每个可发布条目仅一份内容
 build/compat/             由同一合集生成的旧视频格式适配,不按平台分开
