@@ -9,19 +9,19 @@
   "description": "一个跨端内容合集；按内容种类分类，平台兼容性在条目中声明。",
   "entries": [
     {
-      "id": "plex",
+      "id": "anime1",
       "kind": "video-source",
-      "name": "Plex",
-      "key": "plex",
-      "version": "0.1.0",
-      "filename": "plex.js",
+      "name": "Anime1.me",
+      "key": "anime1",
+      "version": "1.0.0",
+      "filename": "anime1.js",
       "license": "LGPL-3.0-or-later",
       "input": {
-        "file": "catalog/packages/plex/plex.js"
+        "file": "catalog/packages/anime1/anime1.js"
       },
       "verification": {
-        "level": "experimental",
-        "scope": "Existing XML fixture tests; actual Core install checked separately; no real Plex server acceptance"
+        "level": "live-verified",
+        "scope": "Passed search -> details -> play (per-episode isolated Cookie/Referer headers) -> Windows Nekophage player real playback (readyState=4, 1280px, 1.99s->3.99s)"
       },
       "supports": {
         "platforms": [
@@ -34,6 +34,3202 @@
         ]
       },
       "status": "experimental"
+    },
+    {
+      "id": "biquge365",
+      "kind": "novel-source",
+      "name": "笔趣阁365",
+      "key": "biquge365",
+      "version": "1.0.0",
+      "filename": "biquge365.js",
+      "license": "LGPL-3.0-or-later",
+      "input": {
+        "file": "catalog/packages/biquge365/biquge365.js"
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "novel-source.js"
+        ]
+      },
+      "status": "experimental",
+      "verification": {
+        "level": "live-verified",
+        "scope": "Passed search -> detail -> chapters (21) -> chapter (3197 bytes) in Core MoeJS runtime",
+        "report": "research/wave4a-probe-report.json"
+      }
+    },
+    {
+      "id": "comic.aman8",
+      "kind": "comic-source.js",
+      "name": "A漫",
+      "key": "aman8",
+      "version": "1.0.0",
+      "filename": "aman.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/aman.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.aman8/aman.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.asura_scans",
+      "kind": "comic-source.js",
+      "name": "Asura Scans",
+      "key": "asura_scans",
+      "version": "1.3.0",
+      "filename": "asura_scans.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Micqiyue/venera-sources",
+        "commit": "cee408d01603fd2466eefd66bbd2084218862965",
+        "url": "https://raw.githubusercontent.com/Micqiyue/venera-sources/cee408d01603fd2466eefd66bbd2084218862965/asura_scans.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.asura_scans/asura_scans.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.baihehui",
+      "kind": "comic-source.js",
+      "name": "百合会",
+      "key": "baihehui",
+      "version": "1.0.0",
+      "filename": "baihehui.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/baihehui.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.baihehui/baihehui.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.0"
+    },
+    {
+      "id": "comic.baozi_fixed",
+      "kind": "comic-source.js",
+      "name": "包子漫画（修订版）",
+      "key": "baozi_fixed",
+      "version": "1.1.3",
+      "filename": "baozi_fixed.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "JunQianNuo/venera-sources",
+        "commit": "b489d5e2d8c53e6a2a03af9a8bf87dab25a0df0a",
+        "url": "https://raw.githubusercontent.com/JunQianNuo/venera-sources/b489d5e2d8c53e6a2a03af9a8bf87dab25a0df0a/dist/baozi_fixed.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.baozi_fixed/baozi_fixed.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.0"
+    },
+    {
+      "id": "comic.bh3",
+      "kind": "comic-source.js",
+      "name": "《崩坏3》IP站",
+      "key": "bh3",
+      "version": "1.0.2",
+      "filename": "bh3.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/bh3.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.bh3/bh3.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.3"
+    },
+    {
+      "id": "comic.bilinovel",
+      "kind": "comic-source.js",
+      "name": "哔哩轻小说",
+      "key": "bilinovel",
+      "version": "1.2.0",
+      "filename": "bilinovel.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "656b9af3d7d5d6fa6af2ee8fcc1b539e27ff5526",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/656b9af3d7d5d6fa6af2ee8fcc1b539e27ff5526/bilinovel.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.bilinovel/bilinovel.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.3"
+    },
+    {
+      "id": "comic.boylove",
+      "kind": "comic-source.js",
+      "name": "香香腐宅",
+      "key": "boylove",
+      "version": "1.0.0",
+      "filename": "boylove.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "sy0sy0/V",
+        "commit": "018fc4c3553fc231b17ae1955c1b2a3686bd5fe4",
+        "url": "https://raw.githubusercontent.com/sy0sy0/V/018fc4c3553fc231b17ae1955c1b2a3686bd5fe4/boylove.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.boylove/boylove.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.buondua",
+      "kind": "comic-source.js",
+      "name": "Buon Dua",
+      "key": "buondua",
+      "version": "1.2.0",
+      "filename": "buondua.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.buondua/buondua.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.ccc",
+      "kind": "comic-source.js",
+      "name": "CCC追漫台",
+      "key": "ccc",
+      "version": "1.0.2",
+      "filename": "ccc.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "zakkida/venera-sources",
+        "commit": "a5d8118da700c44f4823e82494d4ca816054afaf",
+        "url": "https://raw.githubusercontent.com/zakkida/venera-sources/a5d8118da700c44f4823e82494d4ca816054afaf/ccc.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.ccc/ccc.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.ciyuandao",
+      "kind": "comic-source.js",
+      "name": "Cosplay啦",
+      "key": "ciyuandao",
+      "version": "1.0.0",
+      "filename": "ciyuandao.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "token1008/venera-cn-64bit",
+        "commit": "a47957c657f39731c3a082e7bab82113d6fc693e",
+        "url": "https://raw.githubusercontent.com/token1008/venera-cn-64bit/a47957c657f39731c3a082e7bab82113d6fc693e/sources-direct/ciyuandao.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.ciyuandao/ciyuandao.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.comick",
+      "kind": "comic-source.js",
+      "name": "comick",
+      "key": "comick",
+      "version": "1.3.0",
+      "filename": "comick.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/comick.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.comick/comick.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.0"
+    },
+    {
+      "id": "comic.copy_manga_multi_accounts",
+      "kind": "comic-source.js",
+      "name": "拷贝漫画(多账号)",
+      "key": "copy_manga_multi_accounts",
+      "version": "1.4.1",
+      "filename": "copy_manga_multi_accounts.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "venera-app/venera-configs",
+        "commit": "a04e05591f7832f7166d6660546613c114d6738a",
+        "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/copy_manga_multi_accounts.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.copy_manga_multi_accounts/copy_manga_multi_accounts.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.copy_web_routes",
+      "kind": "comic-source.js",
+      "name": "拷贝漫画",
+      "key": "copy_web_routes",
+      "version": "2.3.2",
+      "filename": "copy_manga.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Ra1nbo-w/mhy-v",
+        "commit": "53c133b354b968586d69d57b09e630e0e23b848f",
+        "url": "https://raw.githubusercontent.com/Ra1nbo-w/mhy-v/53c133b354b968586d69d57b09e630e0e23b848f/sources/copy_manga.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.copy_web_routes/copy_manga.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.16.0"
+    },
+    {
+      "id": "comic.cosplaytele",
+      "kind": "comic-source.js",
+      "name": "CosplayTele",
+      "key": "cosplaytele",
+      "version": "1.7.0",
+      "filename": "cosplaytele.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/cosplaytele.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.cosplaytele/cosplaytele.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.cxc",
+      "kind": "comic-source.js",
+      "name": "CxC",
+      "key": "cxc",
+      "version": "1.0.4",
+      "filename": "cxc.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/cxc.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.cxc/cxc.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.3"
+    },
+    {
+      "id": "comic.damotu",
+      "kind": "comic-source.js",
+      "name": "大魔兔",
+      "key": "damotu",
+      "version": "1.0.0",
+      "filename": "damotu.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "token1008/venera-cn-64bit",
+        "commit": "a47957c657f39731c3a082e7bab82113d6fc693e",
+        "url": "https://raw.githubusercontent.com/token1008/venera-cn-64bit/a47957c657f39731c3a082e7bab82113d6fc693e/sources-direct/damotu.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.damotu/damotu.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.dingmanhua",
+      "kind": "comic-source.js",
+      "name": "顶漫画",
+      "key": "dingmanhua",
+      "version": "1.0.5",
+      "filename": "dingmanhua.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Angus-fw/venera-configs",
+        "commit": "ce03585b9a4e1bc24cbb7d61f748a66eac393ddf",
+        "url": "https://raw.githubusercontent.com/Angus-fw/venera-configs/ce03585b9a4e1bc24cbb7d61f748a66eac393ddf/dingmanhua.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.dingmanhua/dingmanhua.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.dm5",
+      "kind": "comic-source.js",
+      "name": "动漫屋",
+      "key": "dm5",
+      "version": "7.0.3",
+      "filename": "dm5.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/dm5.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.dm5/dm5.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.dongman_la",
+      "kind": "comic-source.js",
+      "name": "动漫啦",
+      "key": "dongman_la",
+      "version": "1.0.5",
+      "filename": "dongman_la_fixed_v101.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/dongman_la_fixed_v101.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.dongman_la/dongman_la_fixed_v101.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.dongmanmanhua",
+      "kind": "comic-source.js",
+      "name": "咚漫",
+      "key": "dongmanmanhua",
+      "version": "1.0.6",
+      "filename": "dongmanmanhua.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/dongmanmanhua.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.dongmanmanhua/dongmanmanhua.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.ehentai",
+      "kind": "comic-source.js",
+      "name": "ehentai",
+      "key": "ehentai",
+      "version": "1.2.0",
+      "filename": "ehentai.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "venera-app/venera-configs",
+        "commit": "a04e05591f7832f7166d6660546613c114d6738a",
+        "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/ehentai.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.ehentai/ehentai.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.5.3"
+    },
+    {
+      "id": "comic.ffppt",
+      "kind": "comic-source.js",
+      "name": "飞翔漫画",
+      "key": "ffppt",
+      "version": "1.0.3",
+      "filename": "ffppt.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/ffppt.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.ffppt/ffppt.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.fourkhd",
+      "kind": "comic-source.js",
+      "name": "4KHD",
+      "key": "fourkhd",
+      "version": "2.0.7",
+      "filename": "4khd.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/4khd.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.fourkhd/4khd.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.fourkhd_cosplay",
+      "kind": "comic-source.js",
+      "name": "4KHD Cosplay",
+      "key": "fourkhd_cosplay",
+      "version": "2.0.0",
+      "filename": "4khd_cosplay.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "6678670jsy/venera-sources",
+        "commit": "ec8383dc51c3b13be2dfb9f4576c3edb57629704",
+        "url": "https://raw.githubusercontent.com/6678670jsy/venera-sources/ec8383dc51c3b13be2dfb9f4576c3edb57629704/4khd_cosplay.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.fourkhd_cosplay/4khd_cosplay.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.gamersky",
+      "kind": "comic-source.js",
+      "name": "GamerSky",
+      "key": "gamersky",
+      "version": "1.1.0",
+      "filename": "gamersky.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "dbdbb6c9b3b5f626971610da763eb0775aa609c2",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/dbdbb6c9b3b5f626971610da763eb0775aa609c2/gamersky.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.gamersky/gamersky.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.gravuregalaxy",
+      "kind": "comic-source.js",
+      "name": "GravureGalaxy",
+      "key": "gravuregalaxy",
+      "version": "2.0.1",
+      "filename": "gravuregalaxy.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/gravuregalaxy.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.gravuregalaxy/gravuregalaxy.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.guazi_manhua_v2",
+      "kind": "comic-source.js",
+      "name": "瓜子漫画",
+      "key": "guazi_manhua_v2",
+      "version": "1.0.1",
+      "filename": "guazi.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "ChenTeea/veneresource",
+        "commit": "7cd59a1571e0b47138da9333034fbd37164d9335",
+        "url": "https://raw.githubusercontent.com/ChenTeea/veneresource/7cd59a1571e0b47138da9333034fbd37164d9335/guazi.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.guazi_manhua_v2/guazi.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.2.2"
+    },
+    {
+      "id": "comic.hachiraw.mod",
+      "kind": "comic-source.js",
+      "name": "Hachiraw · Vensrc MOD",
+      "key": "hachiraw",
+      "version": "1.1.2",
+      "filename": "hachiraw.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "laincat/vensrc",
+        "commit": "e3c3bff000f73bc2c9a02ed926b80c14ac2eb61a",
+        "url": "https://raw.githubusercontent.com/laincat/vensrc/e3c3bff000f73bc2c9a02ed926b80c14ac2eb61a/sources/hachiraw.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.hachiraw.mod/hachiraw.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.hcomic",
+      "kind": "comic-source.js",
+      "name": "H-Comic",
+      "key": "hcomic",
+      "version": "1.0.1",
+      "filename": "hcomic.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Magentadots/venera-configs",
+        "commit": "a45ef9b84eea4054a1c7cfdfad40ffb3879e9556",
+        "url": "https://raw.githubusercontent.com/Magentadots/venera-configs/a45ef9b84eea4054a1c7cfdfad40ffb3879e9556/sources/hcomic.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.hcomic/hcomic.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.hot_manga.mod",
+      "kind": "comic-source.js",
+      "name": "热辣漫画 · Vensrc MOD",
+      "key": "hot_manga",
+      "version": "1.0.3",
+      "filename": "hot_manga.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "laincat/vensrc",
+        "commit": "e3c3bff000f73bc2c9a02ed926b80c14ac2eb61a",
+        "url": "https://raw.githubusercontent.com/laincat/vensrc/e3c3bff000f73bc2c9a02ed926b80c14ac2eb61a/sources/hot_manga.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.hot_manga.mod/hot_manga.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.huakacomic",
+      "kind": "comic-source.js",
+      "name": "花咔漫画",
+      "key": "huakacomic",
+      "version": "1.0.0",
+      "filename": "huakacomic.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "xiaoxingmian/venera-configs",
+        "commit": "aa9fea3526294435982e765cc96ce916be6748a6",
+        "url": "https://raw.githubusercontent.com/xiaoxingmian/venera-configs/aa9fea3526294435982e765cc96ce916be6748a6/huakacomic.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.huakacomic/huakacomic.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.0"
+    },
+    {
+      "id": "comic.isamanhua",
+      "kind": "comic-source.js",
+      "name": "爱飒漫画",
+      "key": "isamanhua",
+      "version": "1.0.0",
+      "filename": "isamanhua.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "YHQY-Dev/venera-sources",
+        "commit": "b84b58ad0935df124b38a12f2d6e369d0715ff32",
+        "url": "https://raw.githubusercontent.com/YHQY-Dev/venera-sources/b84b58ad0935df124b38a12f2d6e369d0715ff32/isamanhua.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.isamanhua/isamanhua.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.jiepaituan",
+      "kind": "comic-source.js",
+      "name": "街拍团",
+      "key": "jiepaituan",
+      "version": "1.0.3",
+      "filename": "jiepaituan.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/jiepaituan.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.jiepaituan/jiepaituan.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.jjcos",
+      "kind": "comic-source.js",
+      "name": "JJCOS",
+      "key": "jjcos",
+      "version": "1.3.0",
+      "filename": "jjcos.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/jjcos.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.jjcos/jjcos.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.jm",
+      "kind": "comic-source.js",
+      "name": "禁漫天堂",
+      "key": "jm",
+      "version": "1.9.4",
+      "filename": "recode-jm.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "BB-CHICKEN/venera-jm",
+        "commit": "5996229a5b7387c66082b19ba5dc5d4e0f3e1aef",
+        "url": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/5996229a5b7387c66082b19ba5dc5d4e0f3e1aef/recode-jm.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.jm/recode-jm.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.16.0"
+    },
+    {
+      "id": "comic.jmanga",
+      "kind": "comic-source.js",
+      "name": "jmanga(生肉)",
+      "key": "jmanga",
+      "version": "1.0.3",
+      "filename": "jmanga.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "yuyuyu529/venera",
+        "commit": "9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049",
+        "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/jmanga.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.jmanga/jmanga.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.jmx",
+      "kind": "comic-source.js",
+      "name": "禁漫天堂X",
+      "key": "jmx",
+      "version": "2.1.0",
+      "filename": "jmcomic.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/jmcomic.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.jmx/jmcomic.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.kanman",
+      "kind": "comic-source.js",
+      "name": "看漫画",
+      "key": "kanman",
+      "version": "2.2.7",
+      "filename": "kanman.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/kanman.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.kanman/kanman.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.kiutaku",
+      "kind": "comic-source.js",
+      "name": "Kiutaku",
+      "key": "kiutaku",
+      "version": "1.1.0",
+      "filename": "kiutaku.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/kiutaku.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.kiutaku/kiutaku.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.komiic",
+      "kind": "comic-source.js",
+      "name": "Komiic",
+      "key": "Komiic",
+      "version": "1.0.3",
+      "filename": "komiic.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "venera-app/venera-configs",
+        "commit": "a04e05591f7832f7166d6660546613c114d6738a",
+        "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/komiic.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.komiic/komiic.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.lanraragi",
+      "kind": "comic-source.js",
+      "name": "Lanraragi",
+      "key": "lanraragi",
+      "version": "1.2.1",
+      "filename": "lanraragi.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Magentadots/venera-configs",
+        "commit": "a45ef9b84eea4054a1c7cfdfad40ffb3879e9556",
+        "url": "https://raw.githubusercontent.com/Magentadots/venera-configs/a45ef9b84eea4054a1c7cfdfad40ffb3879e9556/sources/lanraragi.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.lanraragi/lanraragi.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.0"
+    },
+    {
+      "id": "comic.lcmhx",
+      "kind": "comic-source.js",
+      "name": "乐成漫画",
+      "key": "lcmhx",
+      "version": "1.0.1",
+      "filename": "lcmh.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "coldnighten/venera-configs",
+        "commit": "01719d2b363e3a9874839b19a100f2105c13c6e3",
+        "url": "https://raw.githubusercontent.com/coldnighten/venera-configs/01719d2b363e3a9874839b19a100f2105c13c6e3/lcmh.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.lcmhx/lcmh.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.lofter",
+      "kind": "comic-source.js",
+      "name": "LOFTER 同人图文",
+      "key": "lofter",
+      "version": "1.0.1",
+      "filename": "lofter.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "hgnbh/sw",
+        "commit": "4f1cff24024ab591d245d9a8f01a9cb1c60f6803",
+        "url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/lofter.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.lofter/lofter.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.0"
+    },
+    {
+      "id": "comic.lovehug",
+      "kind": "comic-source.js",
+      "name": "Nicomanga(生肉)",
+      "key": "lovehug",
+      "version": "1.0.1",
+      "filename": "lovehug.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "yuyuyu529/venera",
+        "commit": "9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049",
+        "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/lovehug.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.lovehug/lovehug.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.manga18fx",
+      "kind": "comic-source.js",
+      "name": "Manga18FX",
+      "key": "manga18fx",
+      "version": "1.0.2",
+      "filename": "manga18fx.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/raw_comic/manga18fx.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.manga18fx/manga18fx.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.mangabz",
+      "kind": "comic-source.js",
+      "name": "Mangabz",
+      "key": "mangabz",
+      "version": "1.0.0",
+      "filename": "mangabz.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/mangabz.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.mangabz/mangabz.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.3"
+    },
+    {
+      "id": "comic.mangakuro",
+      "kind": "comic-source.js",
+      "name": "MangaKuro",
+      "key": "mangakuro",
+      "version": "1.0.3",
+      "filename": "mangakuro.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "yuyuyu529/venera",
+        "commit": "9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049",
+        "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/mangakuro.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.mangakuro/mangakuro.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.mangaraw",
+      "kind": "comic-source.js",
+      "name": "MangaRaw",
+      "key": "mangaraw",
+      "version": "1.0.0",
+      "filename": "mangaraw.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b/mangaraw.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.mangaraw/mangaraw.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.manhuagui",
+      "kind": "comic-source.js",
+      "name": "漫画柜",
+      "key": "ManHuaGui",
+      "version": "1.2.3",
+      "filename": "manhuagui.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/manhuagui.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.manhuagui/manhuagui.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.0"
+    },
+    {
+      "id": "comic.manhuaren",
+      "kind": "comic-source.js",
+      "name": "漫画人",
+      "key": "manhuaren",
+      "version": "1.0.1",
+      "filename": "manhuaren.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/manhuaren.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.manhuaren/manhuaren.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.manshe",
+      "kind": "comic-source.js",
+      "name": "漫舍",
+      "key": "manshe",
+      "version": "1.0.8",
+      "filename": "manshe.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Micqiyue/venera-sources",
+        "commit": "cee408d01603fd2466eefd66bbd2084218862965",
+        "url": "https://raw.githubusercontent.com/Micqiyue/venera-sources/cee408d01603fd2466eefd66bbd2084218862965/manshe.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.manshe/manshe.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.manwaba",
+      "kind": "comic-source.js",
+      "name": "漫蛙吧",
+      "key": "manwaba",
+      "version": "1.1.3",
+      "filename": "manwaba_fixed_v113.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/manwaba_fixed_v113.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.manwaba/manwaba_fixed_v113.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.manwaba_imagefix",
+      "kind": "comic-source.js",
+      "name": "漫蛙吧（图片修复版）",
+      "key": "manwaba_imagefix",
+      "version": "1.0.7",
+      "filename": "manwaba_fixed.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "YongkeDet/venera-configs",
+        "commit": "1205b22129ba226413084a0a292a9daa532a15c7",
+        "url": "https://raw.githubusercontent.com/YongkeDet/venera-configs/1205b22129ba226413084a0a292a9daa532a15c7/manwaba_fixed.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.manwaba_imagefix/manwaba_fixed.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.0"
+    },
+    {
+      "id": "comic.mengteen",
+      "kind": "comic-source.js",
+      "name": "Mengteen",
+      "key": "mengteen",
+      "version": "1.0.0",
+      "filename": "mengteen.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/mengteen.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.mengteen/mengteen.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.mh1234_fixed",
+      "kind": "comic-source.js",
+      "name": "漫画1234（新版网站）",
+      "key": "mh1234_fixed",
+      "version": "1.2.2",
+      "filename": "mh1234_fixed.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "JunQianNuo/venera-sources",
+        "commit": "b489d5e2d8c53e6a2a03af9a8bf87dab25a0df0a",
+        "url": "https://raw.githubusercontent.com/JunQianNuo/venera-sources/b489d5e2d8c53e6a2a03af9a8bf87dab25a0df0a/dist/mh1234_fixed.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.mh1234_fixed/mh1234_fixed.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.0"
+    },
+    {
+      "id": "comic.mikagogo",
+      "kind": "comic-source.js",
+      "name": "米卡插画",
+      "key": "mikagogo",
+      "version": "1.0.0",
+      "filename": "mikagogo.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/mikagogo.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.mikagogo/mikagogo.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.3"
+    },
+    {
+      "id": "comic.mkzhan",
+      "kind": "comic-source.js",
+      "name": "漫客栈",
+      "key": "mkzhan",
+      "version": "1.1.4",
+      "filename": "mkzhan.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/mkzhan.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.mkzhan/mkzhan.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.mojoin_v2",
+      "kind": "comic-source.js",
+      "name": "MOJOIN",
+      "key": "mojoin_v2",
+      "version": "1.0.7",
+      "filename": "mojoin_fixed_v107.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/mojoin_fixed_v107.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.mojoin_v2/mojoin_fixed_v107.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.mxs",
+      "kind": "comic-source.js",
+      "name": "漫小肆",
+      "key": "mxs",
+      "version": "1.0.0",
+      "filename": "mxs.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "venera-app/venera-configs",
+        "commit": "a04e05591f7832f7166d6660546613c114d6738a",
+        "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/mxs.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.mxs/mxs.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.5.0"
+    },
+    {
+      "id": "comic.mycomic",
+      "kind": "comic-source.js",
+      "name": "MYCOMIC",
+      "key": "mycomic",
+      "version": "1.2.0",
+      "filename": "mycomic.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "coldnighten/venera-configs",
+        "commit": "01719d2b363e3a9874839b19a100f2105c13c6e3",
+        "url": "https://raw.githubusercontent.com/coldnighten/venera-configs/01719d2b363e3a9874839b19a100f2105c13c6e3/mycomic.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.mycomic/mycomic.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.6"
+    },
+    {
+      "id": "comic.namicomi",
+      "kind": "comic-source.js",
+      "name": "NamiComi 中文",
+      "key": "namicomi",
+      "version": "1.0.0",
+      "filename": "namicomi.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/namicomi.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.namicomi/namicomi.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.3"
+    },
+    {
+      "id": "comic.nhentai",
+      "kind": "comic-source.js",
+      "name": "nhentai",
+      "key": "nhentai",
+      "version": "1.1.1",
+      "filename": "nhentai.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Magentadots/venera-configs",
+        "commit": "a45ef9b84eea4054a1c7cfdfad40ffb3879e9556",
+        "url": "https://raw.githubusercontent.com/Magentadots/venera-configs/a45ef9b84eea4054a1c7cfdfad40ffb3879e9556/sources/nhentai.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.nhentai/nhentai.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.nnhm",
+      "kind": "comic-source.js",
+      "name": "鸟鸟韩漫",
+      "key": "nnhm",
+      "version": "1.3.0",
+      "filename": "nnhm.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/nnhm.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.nnhm/nnhm.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.5.0"
+    },
+    {
+      "id": "comic.one_kkk",
+      "kind": "comic-source.js",
+      "name": "极速漫画",
+      "key": "one_kkk",
+      "version": "2.0.0",
+      "filename": "one_kkk.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/one_kkk.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.one_kkk/one_kkk.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.pandadiu",
+      "kind": "comic-source.js",
+      "name": "Cosplay联盟",
+      "key": "pandadiu",
+      "version": "1.2.3",
+      "filename": "cosplaylm.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/cosplaylm.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.pandadiu/cosplaylm.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.photo_deck_aitoda",
+      "kind": "comic-source.js",
+      "name": "Aitoda · Nao Kanzaki",
+      "key": "photo_deck_aitoda",
+      "version": "0.1.3",
+      "filename": "aitoda.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "tide23333-max/venera-photo-sources",
+        "commit": "d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd",
+        "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/aitoda.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.photo_deck_aitoda/aitoda.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.17.0"
+    },
+    {
+      "id": "comic.photo_deck_geinou_nude",
+      "kind": "comic-source.js",
+      "name": "Geinou Nude",
+      "key": "photo_deck_geinou_nude",
+      "version": "0.1.4",
+      "filename": "geinou_nude.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "tide23333-max/venera-photo-sources",
+        "commit": "d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd",
+        "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/geinou_nude.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.photo_deck_geinou_nude/geinou_nude.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.17.0"
+    },
+    {
+      "id": "comic.photo_deck_gravia",
+      "kind": "comic-source.js",
+      "name": "Gravia",
+      "key": "photo_deck_gravia",
+      "version": "0.1.4",
+      "filename": "gravia.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "tide23333-max/venera-photo-sources",
+        "commit": "d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd",
+        "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/gravia.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.photo_deck_gravia/gravia.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.17.0"
+    },
+    {
+      "id": "comic.photo_deck_gravurelab",
+      "kind": "comic-source.js",
+      "name": "GravureLab",
+      "key": "photo_deck_gravurelab",
+      "version": "0.1.3",
+      "filename": "gravurelab.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "tide23333-max/venera-photo-sources",
+        "commit": "d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd",
+        "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/gravurelab.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.photo_deck_gravurelab/gravurelab.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.17.0"
+    },
+    {
+      "id": "comic.photo_deck_idol_area",
+      "kind": "comic-source.js",
+      "name": "IDOL AREA",
+      "key": "photo_deck_idol_area",
+      "version": "0.1.3",
+      "filename": "idol_area.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "tide23333-max/venera-photo-sources",
+        "commit": "d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd",
+        "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/idol_area.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.photo_deck_idol_area/idol_area.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.17.0"
+    },
+    {
+      "id": "comic.pic12345",
+      "kind": "comic-source.js",
+      "name": "美女图库",
+      "key": "pic12345",
+      "version": "1.0.1",
+      "filename": "pic12345.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "2d6385e9d9acea5001835be5ca1ba6e27a509379",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/2d6385e9d9acea5001835be5ca1ba6e27a509379/real_person_photo_book/pic12345.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.pic12345/pic12345.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.picacg",
+      "kind": "comic-source.js",
+      "name": "Picacg",
+      "key": "picacg",
+      "version": "1.0.6",
+      "filename": "picacg.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "venera-app/venera-configs",
+        "commit": "a04e05591f7832f7166d6660546613c114d6738a",
+        "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/picacg.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.picacg/picacg.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.private_drmh3",
+      "kind": "comic-source.js",
+      "name": "大人漫画（私人）",
+      "key": "private_drmh3",
+      "version": "1.0.0",
+      "filename": "drmh3.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Taototo/venera-comic-sources",
+        "commit": "3de9a7fa1b71f4a4bf25c8bfcd65c485920e2435",
+        "url": "https://raw.githubusercontent.com/Taototo/venera-comic-sources/3de9a7fa1b71f4a4bf25c8bfcd65c485920e2435/sources/private/drmh3.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.private_drmh3/drmh3.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.private_myhl.mod",
+      "kind": "comic-source.js",
+      "name": "魅影画廊 · Vensrc MOD",
+      "key": "private_myhl",
+      "version": "1.0.3",
+      "filename": "private_myhl.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "laincat/vensrc",
+        "commit": "17e1bb45ed0ddb561016006610632a1eb60bf04c",
+        "url": "https://raw.githubusercontent.com/laincat/vensrc/17e1bb45ed0ddb561016006610632a1eb60bf04c/sources/private_myhl.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.private_myhl.mod/private_myhl.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.2.0"
+    },
+    {
+      "id": "comic.private_rungesc",
+      "kind": "comic-source.js",
+      "name": "香香漫画（18+）",
+      "key": "private_rungesc",
+      "version": "1.0.0",
+      "filename": "rungesc.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Taototo/venera-comic-sources",
+        "commit": "09612b3dc074f65b0470d9e9db992e431f317858",
+        "url": "https://raw.githubusercontent.com/Taototo/venera-comic-sources/09612b3dc074f65b0470d9e9db992e431f317858/sources/private/rungesc.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.private_rungesc/rungesc.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.rawdevart",
+      "kind": "comic-source.js",
+      "name": "Rawdevart",
+      "key": "rawdevart",
+      "version": "1.1.2",
+      "filename": "rawdevart.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "yuyuyu529/venera",
+        "commit": "9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049",
+        "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/rawdevart.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.rawdevart/rawdevart.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.rumanhua_fixed_v15",
+      "kind": "comic-source.js",
+      "name": "如漫画",
+      "key": "rumanhua_fixed_v15",
+      "version": "1.2.8",
+      "filename": "rumanhua_fixed_v16.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/rumanhua_fixed_v16.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.rumanhua_fixed_v15/rumanhua_fixed_v16.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.s311_com",
+      "kind": "comic-source.js",
+      "name": "311漫画",
+      "key": "s311_com",
+      "version": "1.2.0",
+      "filename": "311.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/311.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.s311_com/311.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.2.2"
+    },
+    {
+      "id": "comic.shenqimanhua",
+      "kind": "comic-source.js",
+      "name": "神奇漫画",
+      "key": "shenqimanhua",
+      "version": "1.1.1",
+      "filename": "shenqimanhua.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "coldnighten/venera-configs",
+        "commit": "01719d2b363e3a9874839b19a100f2105c13c6e3",
+        "url": "https://raw.githubusercontent.com/coldnighten/venera-configs/01719d2b363e3a9874839b19a100f2105c13c6e3/shenqimanhua.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.shenqimanhua/shenqimanhua.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.shonen_jump_plus",
+      "kind": "comic-source.js",
+      "name": "少年ジャンプ＋",
+      "key": "shonen_jump_plus",
+      "version": "1.2.0",
+      "filename": "shonen_jump_plus.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/shonen_jump_plus.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.shonen_jump_plus/shonen_jump_plus.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.sunday_webry",
+      "kind": "comic-source.js",
+      "name": "サンデーうぇぶり",
+      "key": "sunday_webry",
+      "version": "1.0.0",
+      "filename": "sunday_webry.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/sunday_webry.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.sunday_webry/sunday_webry.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.tencentcomics",
+      "kind": "comic-source.js",
+      "name": "腾讯动漫",
+      "key": "tencentcomics",
+      "version": "1.0.0",
+      "filename": "tencentcomics.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "xiaoxingmian/venera-configs",
+        "commit": "aa9fea3526294435982e765cc96ce916be6748a6",
+        "url": "https://raw.githubusercontent.com/xiaoxingmian/venera-configs/aa9fea3526294435982e765cc96ce916be6748a6/tencentcomics.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.tencentcomics/tencentcomics.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.5.0"
+    },
+    {
+      "id": "comic.terrahistoricus",
+      "kind": "comic-source.js",
+      "name": "泰拉记事社",
+      "key": "terrahistoricus",
+      "version": "1.0.1",
+      "filename": "terrahistoricus.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/terrahistoricus.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.terrahistoricus/terrahistoricus.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.3"
+    },
+    {
+      "id": "comic.toomics",
+      "kind": "comic-source.js",
+      "name": "Toomics 玩漫（繁中）",
+      "key": "toomics",
+      "version": "1.0.0",
+      "filename": "toomics.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/toomics.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.toomics/toomics.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.3"
+    },
+    {
+      "id": "comic.toonkor",
+      "kind": "comic-source.js",
+      "name": "툰코 Toonkor",
+      "key": "toonkor",
+      "version": "1.0.0",
+      "filename": "toonkor.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "yuyuyu529/venera",
+        "commit": "9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049",
+        "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/toonkor.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.toonkor/toonkor.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.tuku_cc",
+      "kind": "comic-source.js",
+      "name": "图库漫画",
+      "key": "tuku_cc",
+      "version": "1.0.1",
+      "filename": "tuku_cc.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/tuku_cc.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.tuku_cc/tuku_cc.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.4.0"
+    },
+    {
+      "id": "comic.twoimg_people",
+      "kind": "comic-source.js",
+      "name": "TWOIMG 美女",
+      "key": "twoimg_people",
+      "version": "1.1.1",
+      "filename": "twoimg.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "69b362ac8b1f3540692464b46c716b47f78c3526",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/69b362ac8b1f3540692464b46c716b47f78c3526/real_person_photo_book/twoimg.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.twoimg_people/twoimg.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.webtoons_zh_hant",
+      "kind": "comic-source.js",
+      "name": "LINE WEBTOON",
+      "key": "webtoons_zh_hant",
+      "version": "1.0.1",
+      "filename": "webtoons_zh_hant.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/webtoons_zh_hant.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.webtoons_zh_hant/webtoons_zh_hant.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.wnacg.mod",
+      "kind": "comic-source.js",
+      "name": "紳士漫畫 · Vensrc MOD",
+      "key": "wnacg",
+      "version": "1.4.3",
+      "filename": "wnacg.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "laincat/vensrc",
+        "commit": "896f1ec3cf292c81aea6b99c330fdd93fe60a675",
+        "url": "https://raw.githubusercontent.com/laincat/vensrc/896f1ec3cf292c81aea6b99c330fdd93fe60a675/sources/wnacg.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.wnacg.mod/wnacg.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.3.4"
+    },
+    {
+      "id": "comic.wuxian",
+      "kind": "comic-source.js",
+      "name": "无限动漫",
+      "key": "wuxian",
+      "version": "1.2.0",
+      "filename": "wuxian.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "dbdbb6c9b3b5f626971610da763eb0775aa609c2",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/dbdbb6c9b3b5f626971610da763eb0775aa609c2/wuxian.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.wuxian/wuxian.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.xiutaku",
+      "kind": "comic-source.js",
+      "name": "Xiutaku",
+      "key": "xiutaku",
+      "version": "1.1.0",
+      "filename": "xiutaku.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/xiutaku.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.xiutaku/xiutaku.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.xkcd",
+      "kind": "comic-source.js",
+      "name": "xkcd 中文",
+      "key": "xkcd",
+      "version": "1.0.2",
+      "filename": "xkcd.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/xkcd.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.xkcd/xkcd.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.3"
+    },
+    {
+      "id": "comic.xmanhua",
+      "kind": "comic-source.js",
+      "name": "X漫画",
+      "key": "xmanhua",
+      "version": "1.8.1",
+      "filename": "xmanhua.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/xmanhua.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.xmanhua/xmanhua.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
+    },
+    {
+      "id": "comic.zazhimi",
+      "kind": "comic-source.js",
+      "name": "杂志迷",
+      "key": "zazhimi",
+      "version": "1.0.2",
+      "filename": "zazhimi.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/zazhimi.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.zazhimi/zazhimi.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.3"
+    },
+    {
+      "id": "comic.zerobyw33",
+      "kind": "comic-source.js",
+      "name": "zero搬运网",
+      "key": "zerobyw33",
+      "version": "1.2.0",
+      "filename": "zerobyw33.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/zerobyw33.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.zerobyw33/zerobyw33.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.6.0"
+    },
+    {
+      "id": "comic.zymk",
+      "kind": "comic-source.js",
+      "name": "知音漫客",
+      "key": "zymk",
+      "version": "1.0.0",
+      "filename": "zymk.js",
+      "license": "upstream-see-notice",
+      "upstream": {
+        "repo": "token1008/venera-cn-64bit",
+        "commit": "a47957c657f39731c3a082e7bab82113d6fc693e",
+        "url": "https://raw.githubusercontent.com/token1008/venera-cn-64bit/a47957c657f39731c3a082e7bab82113d6fc693e/sources-direct/zymk.js"
+      },
+      "input": {
+        "file": "catalog/packages/comic.zymk/zymk.js"
+      },
+      "verification": {
+        "level": "converted",
+        "scope": "Vendored byte for byte from the pinned upstream commit; the collection does not edit the file or its declared requirement. Not re-run against live sites by this repository."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "comic-source.js"
+        ]
+      },
+      "status": "experimental",
+      "minHostVersion": "1.0.0"
     },
     {
       "id": "example-theme",
@@ -60,14 +3256,15 @@
       "status": "example"
     },
     {
-      "id": "reader-preferences",
-      "kind": "settings-module",
-      "name": "阅读偏好示例",
-      "version": "0.1.0",
-      "filename": "reader-preferences.vcmodule",
+      "id": "heifenxs",
+      "kind": "novel-source",
+      "name": "黑粉小说",
+      "key": "heifenxs",
+      "version": "1.0.0",
+      "filename": "heifenxs.js",
       "license": "LGPL-3.0-or-later",
       "input": {
-        "file": "templates/modules/reader-preferences.vcmodule"
+        "file": "catalog/packages/heifenxs/heifenxs.js"
       },
       "supports": {
         "platforms": [
@@ -76,91 +3273,14 @@
           "windows"
         ],
         "requiresCapabilities": [
-          "settings-module.v1"
+          "novel-source.js"
         ]
-      },
-      "status": "prototype",
-      "verification": {
-        "level": "format-example",
-        "scope": "Surge-inspired declarations only; no current client executor"
-      }
-    },
-    {
-      "id": "service.trakt",
-      "kind": "service",
-      "name": "Trakt",
-      "version": "0.1.0",
-      "filename": "service.trakt.zip",
-      "license": "LGPL-3.0-or-later",
-      "input": {
-        "dir": "catalog/packages/service.trakt"
       },
       "status": "experimental",
-      "supports": {
-        "platforms": [
-          "ios",
-          "macos",
-          "windows"
-        ],
-        "requiresCapabilities": [
-          "service.v1"
-        ]
-      },
       "verification": {
-        "level": "fixture-verified",
-        "scope": "Verified with offline mock-host unit tests and Core service.InstallPackage + service.Runtime contract tests; no live Trakt account acceptance"
-      }
-    },
-    {
-      "id": "service.tmdb",
-      "kind": "service",
-      "name": "TMDB",
-      "version": "0.1.0",
-      "filename": "service.tmdb.zip",
-      "license": "LGPL-3.0-or-later",
-      "input": {
-        "dir": "catalog/packages/service.tmdb"
-      },
-      "status": "experimental",
-      "supports": {
-        "platforms": [
-          "ios",
-          "macos",
-          "windows"
-        ],
-        "requiresCapabilities": [
-          "service.v1"
-        ]
-      },
-      "verification": {
-        "level": "fixture-verified",
-        "scope": "Verified with offline mock-host unit tests and Core service.InstallPackage + service.Runtime contract tests; no live TMDB API/account acceptance"
-      }
-    },
-    {
-      "id": "service.bangumi",
-      "kind": "service",
-      "name": "Bangumi",
-      "version": "0.1.0",
-      "filename": "service.bangumi.zip",
-      "license": "LGPL-3.0-or-later",
-      "input": {
-        "dir": "catalog/packages/service.bangumi"
-      },
-      "status": "experimental",
-      "supports": {
-        "platforms": [
-          "ios",
-          "macos",
-          "windows"
-        ],
-        "requiresCapabilities": [
-          "service.v1"
-        ]
-      },
-      "verification": {
-        "level": "fixture-verified",
-        "scope": "Verified with offline mock-host unit tests and Core service.InstallPackage + service.Runtime contract tests; no live Bangumi account acceptance"
+        "level": "live-verified",
+        "scope": "Passed search -> detail -> chapters (10) -> chapter (11462 bytes) in Core MoeJS runtime",
+        "report": "research/wave4a-probe-report.json"
       }
     },
     {
@@ -184,6 +3304,40 @@
       "verification": {
         "level": "design-only",
         "scope": "not installable; no model inference performed"
+      }
+    },
+    {
+      "id": "lnreader.69shu",
+      "kind": "novel-source",
+      "name": "69书吧",
+      "key": "lnreader_69shu",
+      "version": "0.2.2",
+      "license": "MIT",
+      "upstream": {
+        "author": "LNReader contributors",
+        "repo": "https://github.com/LNReader/lnreader-plugins",
+        "url": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/chinese/69shu.js",
+        "site": "https://www.69shu.xyz",
+        "pluginId": "69shu",
+        "lang": "中文, 汉语, 漢語",
+        "license": "MIT",
+        "converter": "lnreader/1.0.0"
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "novel-source.js"
+        ]
+      },
+      "status": "broken",
+      "verification": {
+        "level": "broken",
+        "scope": "https://www.69shu.xyz/ returns HTTP 403 JS redirect anti-bot page (0 search results)",
+        "report": "research/novel-probe-report.json"
       }
     },
     {
@@ -225,23 +3379,57 @@
       }
     },
     {
-      "id": "lnreader.quanben",
+      "id": "lnreader.lewenn",
       "kind": "novel-source",
-      "name": "Quanben",
-      "key": "lnreader_quanben",
-      "version": "1.1.2",
-      "filename": "lnreader_quanben.js",
+      "name": "乐文小说网",
+      "key": "lnreader_lewenn",
+      "version": "1.0.1",
+      "license": "MIT",
+      "upstream": {
+        "author": "LNReader contributors",
+        "repo": "https://github.com/LNReader/lnreader-plugins",
+        "url": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/chinese/lewenn.js",
+        "site": "https://www.lewenn.com/",
+        "pluginId": "lewenn",
+        "lang": "中文, 汉语, 漢語",
+        "license": "MIT",
+        "converter": "lnreader/1.0.0"
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "novel-source.js"
+        ]
+      },
+      "status": "broken",
+      "verification": {
+        "level": "broken",
+        "scope": "upstream lewenn.js searchNovels() is hardcoded to return []",
+        "report": "research/novel-probe-report.json"
+      }
+    },
+    {
+      "id": "lnreader.lightnoveltranslations",
+      "kind": "novel-source",
+      "name": "Light Novel Translations",
+      "key": "lnreader_lightnoveltranslations",
+      "version": "1.0.3",
+      "filename": "lnreader_lightnoveltranslations.js",
       "license": "MIT",
       "input": {
-        "file": "catalog/packages/lnreader.quanben/lnreader_quanben.js"
+        "file": "catalog/packages/lnreader.lightnoveltranslations/lnreader_lightnoveltranslations.js"
       },
       "upstream": {
         "author": "LNReader contributors",
         "repo": "https://github.com/LNReader/lnreader-plugins",
-        "url": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/chinese/Quanben.js",
-        "site": "https://www.quanben.io/",
-        "pluginId": "quanben",
-        "lang": "中文, 汉语, 漢語",
+        "url": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/lightnoveltranslation.js",
+        "site": "https://lightnovelstranslations.com/",
+        "pluginId": "lightnoveltranslations",
+        "lang": "English",
         "license": "MIT",
         "converter": "lnreader/1.0.0"
       },
@@ -297,74 +3485,6 @@
       }
     },
     {
-      "id": "lnreader.lewenn",
-      "kind": "novel-source",
-      "name": "乐文小说网",
-      "key": "lnreader_lewenn",
-      "version": "1.0.1",
-      "license": "MIT",
-      "upstream": {
-        "author": "LNReader contributors",
-        "repo": "https://github.com/LNReader/lnreader-plugins",
-        "url": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/chinese/lewenn.js",
-        "site": "https://www.lewenn.com/",
-        "pluginId": "lewenn",
-        "lang": "中文, 汉语, 漢語",
-        "license": "MIT",
-        "converter": "lnreader/1.0.0"
-      },
-      "supports": {
-        "platforms": [
-          "ios",
-          "macos",
-          "windows"
-        ],
-        "requiresCapabilities": [
-          "novel-source.js"
-        ]
-      },
-      "status": "broken",
-      "verification": {
-        "level": "broken",
-        "scope": "upstream lewenn.js searchNovels() is hardcoded to return []",
-        "report": "research/novel-probe-report.json"
-      }
-    },
-    {
-      "id": "lnreader.69shu",
-      "kind": "novel-source",
-      "name": "69书吧",
-      "key": "lnreader_69shu",
-      "version": "0.2.2",
-      "license": "MIT",
-      "upstream": {
-        "author": "LNReader contributors",
-        "repo": "https://github.com/LNReader/lnreader-plugins",
-        "url": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/chinese/69shu.js",
-        "site": "https://www.69shu.xyz",
-        "pluginId": "69shu",
-        "lang": "中文, 汉语, 漢語",
-        "license": "MIT",
-        "converter": "lnreader/1.0.0"
-      },
-      "supports": {
-        "platforms": [
-          "ios",
-          "macos",
-          "windows"
-        ],
-        "requiresCapabilities": [
-          "novel-source.js"
-        ]
-      },
-      "status": "broken",
-      "verification": {
-        "level": "broken",
-        "scope": "https://www.69shu.xyz/ returns HTTP 403 JS redirect anti-bot page (0 search results)",
-        "report": "research/novel-probe-report.json"
-      }
-    },
-    {
       "id": "lnreader.novelbin",
       "kind": "novel-source",
       "name": "Novel Bin",
@@ -381,44 +3501,6 @@
         "url": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/novelbin.js",
         "site": "https://novelbin.xyz/",
         "pluginId": "novelbin",
-        "lang": "English",
-        "license": "MIT",
-        "converter": "lnreader/1.0.0"
-      },
-      "supports": {
-        "platforms": [
-          "ios",
-          "macos",
-          "windows"
-        ],
-        "requiresCapabilities": [
-          "novel-source.js"
-        ]
-      },
-      "status": "experimental",
-      "verification": {
-        "level": "live-verified",
-        "scope": "Passed search -> detail -> chapters -> chapter in Core MoeJS runtime",
-        "report": "research/novel-probe-report.json"
-      }
-    },
-    {
-      "id": "lnreader.lightnoveltranslations",
-      "kind": "novel-source",
-      "name": "Light Novel Translations",
-      "key": "lnreader_lightnoveltranslations",
-      "version": "1.0.3",
-      "filename": "lnreader_lightnoveltranslations.js",
-      "license": "MIT",
-      "input": {
-        "file": "catalog/packages/lnreader.lightnoveltranslations/lnreader_lightnoveltranslations.js"
-      },
-      "upstream": {
-        "author": "LNReader contributors",
-        "repo": "https://github.com/LNReader/lnreader-plugins",
-        "url": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/english/lightnoveltranslation.js",
-        "site": "https://lightnovelstranslations.com/",
-        "pluginId": "lightnoveltranslations",
         "lang": "English",
         "license": "MIT",
         "converter": "lnreader/1.0.0"
@@ -517,6 +3599,44 @@
       }
     },
     {
+      "id": "lnreader.quanben",
+      "kind": "novel-source",
+      "name": "Quanben",
+      "key": "lnreader_quanben",
+      "version": "1.1.2",
+      "filename": "lnreader_quanben.js",
+      "license": "MIT",
+      "input": {
+        "file": "catalog/packages/lnreader.quanben/lnreader_quanben.js"
+      },
+      "upstream": {
+        "author": "LNReader contributors",
+        "repo": "https://github.com/LNReader/lnreader-plugins",
+        "url": "https://raw.githubusercontent.com/lnreader/lnreader-plugins/plugins/v3.0.0/.js/src/plugins/chinese/Quanben.js",
+        "site": "https://www.quanben.io/",
+        "pluginId": "quanben",
+        "lang": "中文, 汉语, 漢語",
+        "license": "MIT",
+        "converter": "lnreader/1.0.0"
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "novel-source.js"
+        ]
+      },
+      "status": "experimental",
+      "verification": {
+        "level": "live-verified",
+        "scope": "Passed search -> detail -> chapters -> chapter in Core MoeJS runtime",
+        "report": "research/novel-probe-report.json"
+      }
+    },
+    {
       "id": "lnreader.wuxiaworld",
       "kind": "novel-source",
       "name": "Wuxia World",
@@ -555,19 +3675,19 @@
       }
     },
     {
-      "id": "anime1",
+      "id": "plex",
       "kind": "video-source",
-      "name": "Anime1.me",
-      "key": "anime1",
-      "version": "1.0.0",
-      "filename": "anime1.js",
+      "name": "Plex",
+      "key": "plex",
+      "version": "0.1.0",
+      "filename": "plex.js",
       "license": "LGPL-3.0-or-later",
       "input": {
-        "file": "catalog/packages/anime1/anime1.js"
+        "file": "catalog/packages/plex/plex.js"
       },
       "verification": {
-        "level": "live-verified",
-        "scope": "Passed search -> details -> play (per-episode isolated Cookie/Referer headers) -> Windows Nekophage player real playback (readyState=4, 1280px, 1.99s->3.99s)"
+        "level": "experimental",
+        "scope": "Existing XML fixture tests; actual Core install checked separately; no real Plex server acceptance"
       },
       "supports": {
         "platforms": [
@@ -582,15 +3702,14 @@
       "status": "experimental"
     },
     {
-      "id": "biquge365",
-      "kind": "novel-source",
-      "name": "笔趣阁365",
-      "key": "biquge365",
-      "version": "1.0.0",
-      "filename": "biquge365.js",
+      "id": "reader-preferences",
+      "kind": "settings-module",
+      "name": "阅读偏好示例",
+      "version": "0.1.0",
+      "filename": "reader-preferences.vcmodule",
       "license": "LGPL-3.0-or-later",
       "input": {
-        "file": "catalog/packages/biquge365/biquge365.js"
+        "file": "templates/modules/reader-preferences.vcmodule"
       },
       "supports": {
         "platforms": [
@@ -599,14 +3718,91 @@
           "windows"
         ],
         "requiresCapabilities": [
-          "novel-source.js"
+          "settings-module.v1"
         ]
       },
-      "status": "experimental",
+      "status": "prototype",
       "verification": {
-        "level": "live-verified",
-        "scope": "Passed search -> detail -> chapters (21) -> chapter (3197 bytes) in Core MoeJS runtime",
-        "report": "research/wave4a-probe-report.json"
+        "level": "format-example",
+        "scope": "Surge-inspired declarations only; no current client executor"
+      }
+    },
+    {
+      "id": "service.bangumi",
+      "kind": "service",
+      "name": "Bangumi",
+      "version": "0.1.0",
+      "filename": "service.bangumi.zip",
+      "license": "LGPL-3.0-or-later",
+      "input": {
+        "dir": "catalog/packages/service.bangumi"
+      },
+      "status": "experimental",
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "service.v1"
+        ]
+      },
+      "verification": {
+        "level": "fixture-verified",
+        "scope": "Verified with offline mock-host unit tests and Core service.InstallPackage + service.Runtime contract tests; no live Bangumi account acceptance"
+      }
+    },
+    {
+      "id": "service.tmdb",
+      "kind": "service",
+      "name": "TMDB",
+      "version": "0.1.0",
+      "filename": "service.tmdb.zip",
+      "license": "LGPL-3.0-or-later",
+      "input": {
+        "dir": "catalog/packages/service.tmdb"
+      },
+      "status": "experimental",
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "service.v1"
+        ]
+      },
+      "verification": {
+        "level": "fixture-verified",
+        "scope": "Verified with offline mock-host unit tests and Core service.InstallPackage + service.Runtime contract tests; no live TMDB API/account acceptance"
+      }
+    },
+    {
+      "id": "service.trakt",
+      "kind": "service",
+      "name": "Trakt",
+      "version": "0.1.0",
+      "filename": "service.trakt.zip",
+      "license": "LGPL-3.0-or-later",
+      "input": {
+        "dir": "catalog/packages/service.trakt"
+      },
+      "status": "experimental",
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "service.v1"
+        ]
+      },
+      "verification": {
+        "level": "fixture-verified",
+        "scope": "Verified with offline mock-host unit tests and Core service.InstallPackage + service.Runtime contract tests; no live Trakt account acceptance"
       }
     },
     {
@@ -634,34 +3830,6 @@
       "verification": {
         "level": "live-verified",
         "scope": "Passed search -> detail -> chapters (10) -> chapter (28652 bytes) in Core MoeJS runtime",
-        "report": "research/wave4a-probe-report.json"
-      }
-    },
-    {
-      "id": "heifenxs",
-      "kind": "novel-source",
-      "name": "黑粉小说",
-      "key": "heifenxs",
-      "version": "1.0.0",
-      "filename": "heifenxs.js",
-      "license": "LGPL-3.0-or-later",
-      "input": {
-        "file": "catalog/packages/heifenxs/heifenxs.js"
-      },
-      "supports": {
-        "platforms": [
-          "ios",
-          "macos",
-          "windows"
-        ],
-        "requiresCapabilities": [
-          "novel-source.js"
-        ]
-      },
-      "status": "experimental",
-      "verification": {
-        "level": "live-verified",
-        "scope": "Passed search -> detail -> chapters (10) -> chapter (11462 bytes) in Core MoeJS runtime",
         "report": "research/wave4a-probe-report.json"
       }
     }

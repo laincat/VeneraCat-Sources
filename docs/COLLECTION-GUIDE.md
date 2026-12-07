@@ -40,16 +40,24 @@ Plex发布源码已迁入本仓`catalog/packages/plex/plex.js`,构建器直接�
 ```sh
 node tools/build.mjs
 node prototypes/catalog-contract/run.mjs
-node --test tools/convert/legado/convert.test.mjs tools/services/services.test.mjs
+node --test tools/convert/legado/convert.test.mjs tools/convert/vensrc/convert.test.mjs tools/services/services.test.mjs
 ```
 
 第二条还需要相邻VeneraCat Core及其Go依赖。它核对一个合集、所有实际条目哈希、平台/能力声明,确认不存在按客户端划分的发布目录,并通过真实Core校验`service.{bangumi,tmdb,trakt}`三个服务zip包的安装与执行,以及解析旧视频适配并安装视频插件。
 
 其它可选原型:`node prototypes/moejs-webapi/run.mjs`;在`prototypes/editor-highlight`执行`npm install --no-package-lock`与`node check.mjs`;TMDB原型按其README运行。这些不是客户端生产代码。
 
+## 漫画源与版本声明
+
+`catalog/packages/comic.*/` 是 96 个来自 [laincat/vensrc](https://github.com/laincat/vensrc) 冻结批次的漫画源，作为同一个合集的 `comic-source.js` 条目发布。转换器见 [tools/convert/vensrc](../tools/convert/vensrc/README.md)，第三方归属见 [NOTICE-VENERA-COMIC-SOURCES.md](../catalog/packages/NOTICE-VENERA-COMIC-SOURCES.md)。
+
+**第三方源逐字节保持上游原文，包括它们自己声明的 `minAppVersion`。** 本仓不改这些脚本：源要求什么级别由作者决定，客户端做不到就拒绝安装并说明不支持。合集条目里的 `minHostVersion` 只是把源自述的级别抄成元数据，供客户端下载前判断，不覆盖脚本内的声明。
+
+宿主级别由各客户端按自己实际实现并验证过的接口决定，不用来迁就某个源：Core 的视频插件级别是 `1.0.0`，Nekophage、NSGo、Nekularity 的漫画源级别是 `1.6.3`。
+
 ## 当前内容与兼容性
 
-合集统一列出视频/小说源、主题示例、Surge风格的阅读偏好模块示例、已打包的Trakt/TMDB/Bangumi服务包（`experimental`、`fixture-verified`）,以及漫画AI上色设计。实际内容、原型、计划分别标记;计划没有可安装artifact。
+合集统一列出漫画源、视频/小说源、主题示例、Surge风格的阅读偏好模块示例、已打包的Trakt/TMDB/Bangumi服务包（`experimental`、`fixture-verified`）,以及漫画AI上色设计。已转换的漫画源都是 `experimental`：字节来自固定提交，但本仓没有对站点重跑验收。实际内容、原型、计划分别标记;计划没有可安装artifact。
 
 - `source.json`是新的统一草案协议,当前客户端尚无总目录消费者。
 - `compat/vcvideo.json`适配现有视频索引格式,来自同一合集,不独立维护;待客户端支持统一合集安装视频源后再退役。旧客户端暂不能用一个新合集入口自动安装所有种类。

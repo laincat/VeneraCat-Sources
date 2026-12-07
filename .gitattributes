@@ -1,1 +1,6 @@
 * text=auto eol=lf
+
+# Published artifacts are byte-exact: a source file's SHA-256 is part of the
+# collection and the upstream record, so Git must not normalise its line
+# endings on checkout. Converted comic sources keep their upstream CRLF.
+catalog/packages/** -text

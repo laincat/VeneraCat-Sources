@@ -181,6 +181,10 @@ for (const item of [...input.entries].sort(byId)) {
   if (!item.supports?.platforms?.length || !item.supports?.requiresCapabilities?.length) throw Error('missing compatibility declaration');
   const record = {id: item.id, kind: item.kind, name: item.name, version: item.version, status: item.status, license: item.license, supports: item.supports, verification: item.verification};
   if (item.upstream) record.upstream = item.upstream;
+  if (item.minHostVersion) {
+    if (!/^\d+(\.\d+){0,2}$/.test(item.minHostVersion)) throw Error(`${item.id}: minHostVersion must be a plain version`);
+    record.minHostVersion = item.minHostVersion;
+  }
   if (item.input) {
     if (typeof item.filename !== 'string' || !item.filename || item.filename === '.' || item.filename === '..' || /[/\\]/.test(item.filename)) throw Error('artifact filename must be a basename');
     let bytes;

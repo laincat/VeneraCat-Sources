@@ -40,16 +40,24 @@ Requires Node.js 20+ only; no network,Git,adjacent repository or npm installatio
 ```sh
 node tools/build.mjs
 node prototypes/catalog-contract/run.mjs
-node --test tools/convert/legado/convert.test.mjs tools/services/services.test.mjs
+node --test tools/convert/legado/convert.test.mjs tools/convert/vensrc/convert.test.mjs tools/services/services.test.mjs
 ```
 
 The second also needs adjacent VeneraCat Core and its Go dependencies. It checks one collection,artifact hashes and platform/capability declarations,asserts no per-client publication folders exist,verifies real Core installation and execution of the `service.{bangumi,tmdb,trakt}` zip packages,and parses the legacy video adapter/installs video plugins.
 
 Other optional prototypes: `node prototypes/moejs-webapi/run.mjs`; `npm install --no-package-lock` then `node check.mjs` in `prototypes/editor-highlight`; and the TMDB prototype's README. These are not production client implementations.
 
+## Comic sources and the version declaration
+
+`catalog/packages/comic.*/` holds 96 comic sources collected from a frozen [laincat/vensrc](https://github.com/laincat/vensrc) batch and published as `comic-source.js` entries of the same collection. The converter is [tools/convert/vensrc](../tools/convert/vensrc/README.en.md); attribution is in [NOTICE-VENERA-COMIC-SOURCES.en.md](../catalog/packages/NOTICE-VENERA-COMIC-SOURCES.en.md).
+
+**A third-party source is byte-for-byte its published file, including the `minAppVersion` it declares.** This repository does not edit those scripts: the level a source asks for belongs to its author, and a client that cannot meet it refuses the install and says the source is unsupported. The entry's `minHostVersion` merely repeats that declaration as metadata for a client to judge before downloading; it does not override the script.
+
+The host level is whatever each client implements and has verified, never a number chosen to admit a source: Core reports `1.0.0` for video plugins, and Nekophage, NSGo and Nekularity report `1.6.3` for comic sources.
+
 ## Current content and compatibility
 
-One collection contains video/novel sources,a theme example,a Surge-style reading-preferences example,packaged Trakt/TMDB/Bangumi service zips (`experimental`, `fixture-verified`),and the colorization design. Content,prototypes and plans have distinct statuses; plans have no installable artifact.
+One collection contains comic sources,video/novel sources,a theme example,a Surge-style reading-preferences example,packaged Trakt/TMDB/Bangumi service zips (`experimental`, `fixture-verified`),and the colorization design. Converted comic sources are all `experimental`: their bytes come from pinned commits, but this repository did not re-run them against live sites. Content,prototypes and plans have distinct statuses; plans have no installable artifact.
 
 - `source.json` is a new draft protocol without a current unified client consumer.
 - `compat/vcvideo.json` adapts the existing video index format from the same collection,without independent ownership,and stays until clients install video sources directly from the unified collection. Old clients cannot yet install every kind through the new single entry point.

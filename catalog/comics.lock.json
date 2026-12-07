@@ -1,0 +1,2118 @@
+{
+  "generatedFrom": "laincat/vensrc",
+  "note": "Pin and hash of every converted comic source. The vendored file is byte-identical to the published one, including the source's own minAppVersion: upstreamSha256 and artifact.sha256 are the same value, and byteIdentical says so. declared is the requirement the upstream file states, repeated for readers; the file remains the authority.",
+  "entries": [
+    {
+      "id": "comic.aman8",
+      "channel": "extended",
+      "key": "aman8",
+      "name": "A漫",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "path": "aman.js",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/aman.js"
+      },
+      "upstreamSha256": "2b16b80ed5cfa66f56009ad32a98e6a4fa75cfb95f78d10cc6c5ecba38f711f3",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.aman8/aman.js",
+        "sha256": "2b16b80ed5cfa66f56009ad32a98e6a4fa75cfb95f78d10cc6c5ecba38f711f3"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.asura_scans",
+      "channel": "index",
+      "key": "asura_scans",
+      "name": "Asura Scans",
+      "version": "1.3.0",
+      "upstream": {
+        "repo": "Micqiyue/venera-sources",
+        "commit": "cee408d01603fd2466eefd66bbd2084218862965",
+        "path": "asura_scans.js",
+        "url": "https://raw.githubusercontent.com/Micqiyue/venera-sources/cee408d01603fd2466eefd66bbd2084218862965/asura_scans.js"
+      },
+      "upstreamSha256": "a852624ec250b589183b680cb48d306323c64d961c40f239ea0cf0a4bacce043",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.asura_scans/asura_scans.js",
+        "sha256": "a852624ec250b589183b680cb48d306323c64d961c40f239ea0cf0a4bacce043"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.baihehui",
+      "channel": "extended",
+      "key": "baihehui",
+      "name": "百合会",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "baihehui.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/baihehui.js"
+      },
+      "upstreamSha256": "ba1520f9cad1d0d960d8c0d5520c5db02d874e809e1e59c7fe41f43c474c7ccf",
+      "declared": {
+        "minAppVersion": "1.4.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.baihehui/baihehui.js",
+        "sha256": "ba1520f9cad1d0d960d8c0d5520c5db02d874e809e1e59c7fe41f43c474c7ccf"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.baozi_fixed",
+      "channel": "index",
+      "key": "baozi_fixed",
+      "name": "包子漫画（修订版）",
+      "version": "1.1.3",
+      "upstream": {
+        "repo": "JunQianNuo/venera-sources",
+        "commit": "b489d5e2d8c53e6a2a03af9a8bf87dab25a0df0a",
+        "path": "dist/baozi_fixed.js",
+        "url": "https://raw.githubusercontent.com/JunQianNuo/venera-sources/b489d5e2d8c53e6a2a03af9a8bf87dab25a0df0a/dist/baozi_fixed.js"
+      },
+      "upstreamSha256": "d5be7f79acce09fe65144c026bd129db550a7bce894adb665ac41848c3a4e638",
+      "declared": {
+        "minAppVersion": "1.4.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.baozi_fixed/baozi_fixed.js",
+        "sha256": "d5be7f79acce09fe65144c026bd129db550a7bce894adb665ac41848c3a4e638"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.bh3",
+      "channel": "extended",
+      "key": "bh3",
+      "name": "《崩坏3》IP站",
+      "version": "1.0.2",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "path": "bh3.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/bh3.js"
+      },
+      "upstreamSha256": "5c36eae4b3db1b6d0de22869ba22305ae7fd8580821d985330f3368a3f6c1b6b",
+      "declared": {
+        "minAppVersion": "1.6.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.bh3/bh3.js",
+        "sha256": "5c36eae4b3db1b6d0de22869ba22305ae7fd8580821d985330f3368a3f6c1b6b"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.bilinovel",
+      "channel": "extended",
+      "key": "bilinovel",
+      "name": "哔哩轻小说",
+      "version": "1.2.0",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "656b9af3d7d5d6fa6af2ee8fcc1b539e27ff5526",
+        "path": "bilinovel.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/656b9af3d7d5d6fa6af2ee8fcc1b539e27ff5526/bilinovel.js"
+      },
+      "upstreamSha256": "e3872c66c3752e316ab6682b9ff68bb47f4cfdacf40edf1398b2c4f6e59bc358",
+      "declared": {
+        "minAppVersion": "1.6.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.bilinovel/bilinovel.js",
+        "sha256": "e3872c66c3752e316ab6682b9ff68bb47f4cfdacf40edf1398b2c4f6e59bc358"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.boylove",
+      "channel": "index",
+      "key": "boylove",
+      "name": "香香腐宅",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "sy0sy0/V",
+        "commit": "018fc4c3553fc231b17ae1955c1b2a3686bd5fe4",
+        "path": "boylove.js",
+        "url": "https://raw.githubusercontent.com/sy0sy0/V/018fc4c3553fc231b17ae1955c1b2a3686bd5fe4/boylove.js"
+      },
+      "upstreamSha256": "2c9ef1c1271c24c1fb0d0c355cff1824ac9a50fc3fa43a4e7998591798627624",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.boylove/boylove.js",
+        "sha256": "2c9ef1c1271c24c1fb0d0c355cff1824ac9a50fc3fa43a4e7998591798627624"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.buondua",
+      "channel": "index",
+      "key": "buondua",
+      "name": "Buon Dua",
+      "version": "1.2.0",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "path": "real_person_photo_book/buondua.js",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js"
+      },
+      "upstreamSha256": "2cba3e6205a4e09059de879a6891a16f1b660f44bd7c54614ddd3966923493b3",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.buondua/buondua.js",
+        "sha256": "2cba3e6205a4e09059de879a6891a16f1b660f44bd7c54614ddd3966923493b3"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.ccc",
+      "channel": "extended",
+      "key": "ccc",
+      "name": "CCC追漫台",
+      "version": "1.0.2",
+      "upstream": {
+        "repo": "zakkida/venera-sources",
+        "commit": "a5d8118da700c44f4823e82494d4ca816054afaf",
+        "path": "ccc.js",
+        "url": "https://raw.githubusercontent.com/zakkida/venera-sources/a5d8118da700c44f4823e82494d4ca816054afaf/ccc.js"
+      },
+      "upstreamSha256": "c8db4ef9af1d6d1a8eadf06e66347aecb5ba0e73457f6a2b12fad1d240914ea1",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.ccc/ccc.js",
+        "sha256": "c8db4ef9af1d6d1a8eadf06e66347aecb5ba0e73457f6a2b12fad1d240914ea1"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.ciyuandao",
+      "channel": "extended",
+      "key": "ciyuandao",
+      "name": "Cosplay啦",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "token1008/venera-cn-64bit",
+        "commit": "a47957c657f39731c3a082e7bab82113d6fc693e",
+        "path": "sources-direct/ciyuandao.js",
+        "url": "https://raw.githubusercontent.com/token1008/venera-cn-64bit/a47957c657f39731c3a082e7bab82113d6fc693e/sources-direct/ciyuandao.js"
+      },
+      "upstreamSha256": "af736e8c7ac60f3fc27903e997b4d89827fa6fd33bb274f90268c05b8ee69287",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.ciyuandao/ciyuandao.js",
+        "sha256": "af736e8c7ac60f3fc27903e997b4d89827fa6fd33bb274f90268c05b8ee69287"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.comick",
+      "channel": "index",
+      "key": "comick",
+      "name": "comick",
+      "version": "1.3.0",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "path": "comick.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/comick.js"
+      },
+      "upstreamSha256": "510fbc210f12ab0260d26b4b708c8d23582e11c68fad4d5f7a0aac820bc7d236",
+      "declared": {
+        "minAppVersion": "1.4.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.comick/comick.js",
+        "sha256": "510fbc210f12ab0260d26b4b708c8d23582e11c68fad4d5f7a0aac820bc7d236"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.copy_manga_multi_accounts",
+      "channel": "index",
+      "key": "copy_manga_multi_accounts",
+      "name": "拷贝漫画(多账号)",
+      "version": "1.4.1",
+      "upstream": {
+        "repo": "venera-app/venera-configs",
+        "commit": "a04e05591f7832f7166d6660546613c114d6738a",
+        "path": "copy_manga_multi_accounts.js",
+        "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/copy_manga_multi_accounts.js"
+      },
+      "upstreamSha256": "1d8d8f855fed67ab34b6b349001731795abeae8c41ef008a2557fc8aadaf4859",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.copy_manga_multi_accounts/copy_manga_multi_accounts.js",
+        "sha256": "1d8d8f855fed67ab34b6b349001731795abeae8c41ef008a2557fc8aadaf4859"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.copy_web_routes",
+      "channel": "index",
+      "key": "copy_web_routes",
+      "name": "拷贝漫画",
+      "version": "2.3.2",
+      "upstream": {
+        "repo": "Ra1nbo-w/mhy-v",
+        "commit": "53c133b354b968586d69d57b09e630e0e23b848f",
+        "path": "sources/copy_manga.js",
+        "url": "https://raw.githubusercontent.com/Ra1nbo-w/mhy-v/53c133b354b968586d69d57b09e630e0e23b848f/sources/copy_manga.js"
+      },
+      "upstreamSha256": "7a472063e163a7a33f888554c83e1043c3a400641ee9e43d04e6de64b4933b22",
+      "declared": {
+        "minAppVersion": "1.16.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.copy_web_routes/copy_manga.js",
+        "sha256": "7a472063e163a7a33f888554c83e1043c3a400641ee9e43d04e6de64b4933b22"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.cosplaytele",
+      "channel": "index",
+      "key": "cosplaytele",
+      "name": "CosplayTele",
+      "version": "1.7.0",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "path": "real_person_photo_book/cosplaytele.js",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/cosplaytele.js"
+      },
+      "upstreamSha256": "dd6e35d1a5b603cb21b615c2c0d97b92ff26515bbe52b2fdbe950a528f4a56e2",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.cosplaytele/cosplaytele.js",
+        "sha256": "dd6e35d1a5b603cb21b615c2c0d97b92ff26515bbe52b2fdbe950a528f4a56e2"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.cxc",
+      "channel": "extended",
+      "key": "cxc",
+      "name": "CxC",
+      "version": "1.0.4",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "path": "cxc.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/cxc.js"
+      },
+      "upstreamSha256": "ea881a3a29c020802f63e20451bd74599b245e063b64decd752f2596caa7bde2",
+      "declared": {
+        "minAppVersion": "1.6.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.cxc/cxc.js",
+        "sha256": "ea881a3a29c020802f63e20451bd74599b245e063b64decd752f2596caa7bde2"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.damotu",
+      "channel": "extended",
+      "key": "damotu",
+      "name": "大魔兔",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "token1008/venera-cn-64bit",
+        "commit": "a47957c657f39731c3a082e7bab82113d6fc693e",
+        "path": "sources-direct/damotu.js",
+        "url": "https://raw.githubusercontent.com/token1008/venera-cn-64bit/a47957c657f39731c3a082e7bab82113d6fc693e/sources-direct/damotu.js"
+      },
+      "upstreamSha256": "7a9137c49fbd0c27d58811e615388082589c8cc73aa964a77e159b37d1dd7e1c",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.damotu/damotu.js",
+        "sha256": "7a9137c49fbd0c27d58811e615388082589c8cc73aa964a77e159b37d1dd7e1c"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.dingmanhua",
+      "channel": "extended",
+      "key": "dingmanhua",
+      "name": "顶漫画",
+      "version": "1.0.5",
+      "upstream": {
+        "repo": "Angus-fw/venera-configs",
+        "commit": "ce03585b9a4e1bc24cbb7d61f748a66eac393ddf",
+        "path": "dingmanhua.js",
+        "url": "https://raw.githubusercontent.com/Angus-fw/venera-configs/ce03585b9a4e1bc24cbb7d61f748a66eac393ddf/dingmanhua.js"
+      },
+      "upstreamSha256": "30b1a74acaa370926ec0b4cd8816a0ca88e9a5e7372e6318b48295a5dc5f9a98",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.dingmanhua/dingmanhua.js",
+        "sha256": "30b1a74acaa370926ec0b4cd8816a0ca88e9a5e7372e6318b48295a5dc5f9a98"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.dm5",
+      "channel": "index",
+      "key": "dm5",
+      "name": "动漫屋",
+      "version": "7.0.3",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "dm5.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/dm5.js"
+      },
+      "upstreamSha256": "7dee44268278d65e2dd42b886edf3473cfc09bbfbc713ed1348dca39e25ff5dc",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.dm5/dm5.js",
+        "sha256": "7dee44268278d65e2dd42b886edf3473cfc09bbfbc713ed1348dca39e25ff5dc"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.dongman_la",
+      "channel": "extended",
+      "key": "dongman_la",
+      "name": "动漫啦",
+      "version": "1.0.5",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "dongman_la_fixed_v101.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/dongman_la_fixed_v101.js"
+      },
+      "upstreamSha256": "c3c1e9989d8a859c99309fc05ed5f7c179cd9eb641e20cad319bfa7acf1a1627",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.dongman_la/dongman_la_fixed_v101.js",
+        "sha256": "c3c1e9989d8a859c99309fc05ed5f7c179cd9eb641e20cad319bfa7acf1a1627"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.dongmanmanhua",
+      "channel": "extended",
+      "key": "dongmanmanhua",
+      "name": "咚漫",
+      "version": "1.0.6",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "dongmanmanhua.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/dongmanmanhua.js"
+      },
+      "upstreamSha256": "65df758f8643f331baf978a55d5bbbe8c8fff1df285b92f63f97bb18aa48935f",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.dongmanmanhua/dongmanmanhua.js",
+        "sha256": "65df758f8643f331baf978a55d5bbbe8c8fff1df285b92f63f97bb18aa48935f"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.ehentai",
+      "channel": "index",
+      "key": "ehentai",
+      "name": "ehentai",
+      "version": "1.2.0",
+      "upstream": {
+        "repo": "venera-app/venera-configs",
+        "commit": "a04e05591f7832f7166d6660546613c114d6738a",
+        "path": "ehentai.js",
+        "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/ehentai.js"
+      },
+      "upstreamSha256": "ef15f80d8090cb9ec1fcb18b502017a47694484e81d51c85e6b06ea162c58e4a",
+      "declared": {
+        "minAppVersion": "1.5.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.ehentai/ehentai.js",
+        "sha256": "ef15f80d8090cb9ec1fcb18b502017a47694484e81d51c85e6b06ea162c58e4a"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.ffppt",
+      "channel": "extended",
+      "key": "ffppt",
+      "name": "飞翔漫画",
+      "version": "1.0.3",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "ffppt.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/ffppt.js"
+      },
+      "upstreamSha256": "a0253ea74b068fc3fbd471518d34e6dc7347463c98862029b0010a6e57c8c0fa",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.ffppt/ffppt.js",
+        "sha256": "a0253ea74b068fc3fbd471518d34e6dc7347463c98862029b0010a6e57c8c0fa"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.fourkhd",
+      "channel": "index",
+      "key": "fourkhd",
+      "name": "4KHD",
+      "version": "2.0.7",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "path": "real_person_photo_book/4khd.js",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/4khd.js"
+      },
+      "upstreamSha256": "a0fc9199723dba45be5c9adae42b6ccbaf66b2a096c085f4bec15469fcf4c3e0",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.fourkhd/4khd.js",
+        "sha256": "a0fc9199723dba45be5c9adae42b6ccbaf66b2a096c085f4bec15469fcf4c3e0"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.fourkhd_cosplay",
+      "channel": "index",
+      "key": "fourkhd_cosplay",
+      "name": "4KHD Cosplay",
+      "version": "2.0.0",
+      "upstream": {
+        "repo": "6678670jsy/venera-sources",
+        "commit": "ec8383dc51c3b13be2dfb9f4576c3edb57629704",
+        "path": "4khd_cosplay.js",
+        "url": "https://raw.githubusercontent.com/6678670jsy/venera-sources/ec8383dc51c3b13be2dfb9f4576c3edb57629704/4khd_cosplay.js"
+      },
+      "upstreamSha256": "bd1374c61127fd9de387b4a57a89d70e0ad03ab383cbcc77bb91588e3f2057cc",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.fourkhd_cosplay/4khd_cosplay.js",
+        "sha256": "bd1374c61127fd9de387b4a57a89d70e0ad03ab383cbcc77bb91588e3f2057cc"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.gamersky",
+      "channel": "extended",
+      "key": "gamersky",
+      "name": "GamerSky",
+      "version": "1.1.0",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "dbdbb6c9b3b5f626971610da763eb0775aa609c2",
+        "path": "gamersky.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/dbdbb6c9b3b5f626971610da763eb0775aa609c2/gamersky.js"
+      },
+      "upstreamSha256": "9a4c592bb398ff18e9ee7af32f70dde27c6cdecd1c715e89b80a4ed3b31f5cbf",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.gamersky/gamersky.js",
+        "sha256": "9a4c592bb398ff18e9ee7af32f70dde27c6cdecd1c715e89b80a4ed3b31f5cbf"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.gravuregalaxy",
+      "channel": "extended",
+      "key": "gravuregalaxy",
+      "name": "GravureGalaxy",
+      "version": "2.0.1",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "path": "gravuregalaxy.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/gravuregalaxy.js"
+      },
+      "upstreamSha256": "a5044dc65e35ab1a3cc0a12e84be5427529f05d84e15b21763520f22eab90492",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.gravuregalaxy/gravuregalaxy.js",
+        "sha256": "a5044dc65e35ab1a3cc0a12e84be5427529f05d84e15b21763520f22eab90492"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.guazi_manhua_v2",
+      "channel": "extended",
+      "key": "guazi_manhua_v2",
+      "name": "瓜子漫画",
+      "version": "1.0.1",
+      "upstream": {
+        "repo": "ChenTeea/veneresource",
+        "commit": "7cd59a1571e0b47138da9333034fbd37164d9335",
+        "path": "guazi.js",
+        "url": "https://raw.githubusercontent.com/ChenTeea/veneresource/7cd59a1571e0b47138da9333034fbd37164d9335/guazi.js"
+      },
+      "upstreamSha256": "9191babe81a1472f57d02363c5e3af510d3b3aebbc48c97e17edb539068d7ba1",
+      "declared": {
+        "minAppVersion": "1.2.2"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.guazi_manhua_v2/guazi.js",
+        "sha256": "9191babe81a1472f57d02363c5e3af510d3b3aebbc48c97e17edb539068d7ba1"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.hachiraw.mod",
+      "channel": "mods",
+      "key": "hachiraw",
+      "name": "Hachiraw · Vensrc MOD",
+      "version": "1.1.2",
+      "upstream": {
+        "repo": "laincat/vensrc",
+        "commit": "e3c3bff000f73bc2c9a02ed926b80c14ac2eb61a",
+        "path": "sources/hachiraw.js",
+        "url": "https://raw.githubusercontent.com/laincat/vensrc/e3c3bff000f73bc2c9a02ed926b80c14ac2eb61a/sources/hachiraw.js"
+      },
+      "upstreamSha256": "85e214ab00bca53698eabbb1ec12c851f4165b7d67545757a7059065f6739448",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.hachiraw.mod/hachiraw.js",
+        "sha256": "85e214ab00bca53698eabbb1ec12c851f4165b7d67545757a7059065f6739448"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.hcomic",
+      "channel": "extended",
+      "key": "hcomic",
+      "name": "H-Comic",
+      "version": "1.0.1",
+      "upstream": {
+        "repo": "Magentadots/venera-configs",
+        "commit": "a45ef9b84eea4054a1c7cfdfad40ffb3879e9556",
+        "path": "sources/hcomic.js",
+        "url": "https://raw.githubusercontent.com/Magentadots/venera-configs/a45ef9b84eea4054a1c7cfdfad40ffb3879e9556/sources/hcomic.js"
+      },
+      "upstreamSha256": "208abe75c6c84f45539f90d3bacdd1e066c0f74207acc8a7067f19c67c5c3c31",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.hcomic/hcomic.js",
+        "sha256": "208abe75c6c84f45539f90d3bacdd1e066c0f74207acc8a7067f19c67c5c3c31"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.hot_manga.mod",
+      "channel": "mods",
+      "key": "hot_manga",
+      "name": "热辣漫画 · Vensrc MOD",
+      "version": "1.0.3",
+      "upstream": {
+        "repo": "laincat/vensrc",
+        "commit": "e3c3bff000f73bc2c9a02ed926b80c14ac2eb61a",
+        "path": "sources/hot_manga.js",
+        "url": "https://raw.githubusercontent.com/laincat/vensrc/e3c3bff000f73bc2c9a02ed926b80c14ac2eb61a/sources/hot_manga.js"
+      },
+      "upstreamSha256": "e4fe8d96968635005958ebc2c728647df0fb7faf208df87c56e68e3e381f1327",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.hot_manga.mod/hot_manga.js",
+        "sha256": "e4fe8d96968635005958ebc2c728647df0fb7faf208df87c56e68e3e381f1327"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.huakacomic",
+      "channel": "extended",
+      "key": "huakacomic",
+      "name": "花咔漫画",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "xiaoxingmian/venera-configs",
+        "commit": "aa9fea3526294435982e765cc96ce916be6748a6",
+        "path": "huakacomic.js",
+        "url": "https://raw.githubusercontent.com/xiaoxingmian/venera-configs/aa9fea3526294435982e765cc96ce916be6748a6/huakacomic.js"
+      },
+      "upstreamSha256": "8f430535694cab075823c33f0afe6bb0cd2293ab058d9a3624a02325b7dfde86",
+      "declared": {
+        "minAppVersion": "1.4.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.huakacomic/huakacomic.js",
+        "sha256": "8f430535694cab075823c33f0afe6bb0cd2293ab058d9a3624a02325b7dfde86"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.isamanhua",
+      "channel": "extended",
+      "key": "isamanhua",
+      "name": "爱飒漫画",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "YHQY-Dev/venera-sources",
+        "commit": "b84b58ad0935df124b38a12f2d6e369d0715ff32",
+        "path": "isamanhua.js",
+        "url": "https://raw.githubusercontent.com/YHQY-Dev/venera-sources/b84b58ad0935df124b38a12f2d6e369d0715ff32/isamanhua.js"
+      },
+      "upstreamSha256": "788af64ed6b0477c3a42a9c5f34ef0908cea6db12502ef9f091c572fc4e67158",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.isamanhua/isamanhua.js",
+        "sha256": "788af64ed6b0477c3a42a9c5f34ef0908cea6db12502ef9f091c572fc4e67158"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.jiepaituan",
+      "channel": "extended",
+      "key": "jiepaituan",
+      "name": "街拍团",
+      "version": "1.0.3",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "path": "jiepaituan.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/jiepaituan.js"
+      },
+      "upstreamSha256": "491ef6a241f3b54203f3a5cac73034e4f8ce21d2d6878bed63ce99ccdbb69b57",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.jiepaituan/jiepaituan.js",
+        "sha256": "491ef6a241f3b54203f3a5cac73034e4f8ce21d2d6878bed63ce99ccdbb69b57"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.jjcos",
+      "channel": "extended",
+      "key": "jjcos",
+      "name": "JJCOS",
+      "version": "1.3.0",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "path": "real_person_photo_book/jjcos.js",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/jjcos.js"
+      },
+      "upstreamSha256": "27a34128c375cac6d2e8e232ae983dd6de705b5c05f4a2796bb4bea95bacff6d",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.jjcos/jjcos.js",
+        "sha256": "27a34128c375cac6d2e8e232ae983dd6de705b5c05f4a2796bb4bea95bacff6d"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.jm",
+      "channel": "index",
+      "key": "jm",
+      "name": "禁漫天堂",
+      "version": "1.9.4",
+      "upstream": {
+        "repo": "BB-CHICKEN/venera-jm",
+        "commit": "5996229a5b7387c66082b19ba5dc5d4e0f3e1aef",
+        "path": "recode-jm.js",
+        "url": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/5996229a5b7387c66082b19ba5dc5d4e0f3e1aef/recode-jm.js"
+      },
+      "upstreamSha256": "fc26300c3e48c82eabb670c1a425d02a3e63c98b3ca8c6366a1b0dae5f6ca584",
+      "declared": {
+        "minAppVersion": "1.16.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.jm/recode-jm.js",
+        "sha256": "fc26300c3e48c82eabb670c1a425d02a3e63c98b3ca8c6366a1b0dae5f6ca584"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.jmanga",
+      "channel": "extended",
+      "key": "jmanga",
+      "name": "jmanga(生肉)",
+      "version": "1.0.3",
+      "upstream": {
+        "repo": "yuyuyu529/venera",
+        "commit": "9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049",
+        "path": "jmanga.js",
+        "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/jmanga.js"
+      },
+      "upstreamSha256": "6b1e1245938cae839f6c444ab6301b06f315c1b325eb336c5195ec7321c63cb2",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.jmanga/jmanga.js",
+        "sha256": "6b1e1245938cae839f6c444ab6301b06f315c1b325eb336c5195ec7321c63cb2"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.jmx",
+      "channel": "index",
+      "key": "jmx",
+      "name": "禁漫天堂X",
+      "version": "2.1.0",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "path": "jmcomic.js",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/jmcomic.js"
+      },
+      "upstreamSha256": "670aadfa410103c0e3606019fffcf9c79a5c25845938a6f0272667dc91afa357",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.jmx/jmcomic.js",
+        "sha256": "670aadfa410103c0e3606019fffcf9c79a5c25845938a6f0272667dc91afa357"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.kanman",
+      "channel": "extended",
+      "key": "kanman",
+      "name": "看漫画",
+      "version": "2.2.7",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "path": "kanman.js",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/kanman.js"
+      },
+      "upstreamSha256": "dafac9381c690985263df2d438f183ebc36e51ee0687ba2b026a8b95d95b4d22",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.kanman/kanman.js",
+        "sha256": "dafac9381c690985263df2d438f183ebc36e51ee0687ba2b026a8b95d95b4d22"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.kiutaku",
+      "channel": "extended",
+      "key": "kiutaku",
+      "name": "Kiutaku",
+      "version": "1.1.0",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "path": "real_person_photo_book/kiutaku.js",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/kiutaku.js"
+      },
+      "upstreamSha256": "f48424abde971435ccf26f6d908efb6dbbab0c5d8709cf00c80dddb71ab283ba",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.kiutaku/kiutaku.js",
+        "sha256": "f48424abde971435ccf26f6d908efb6dbbab0c5d8709cf00c80dddb71ab283ba"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.komiic",
+      "channel": "extended",
+      "key": "Komiic",
+      "name": "Komiic",
+      "version": "1.0.3",
+      "upstream": {
+        "repo": "venera-app/venera-configs",
+        "commit": "a04e05591f7832f7166d6660546613c114d6738a",
+        "path": "komiic.js",
+        "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/komiic.js"
+      },
+      "upstreamSha256": "a467325b6be833afc676099e66563a9af849641ef9e548d1f2304cd2d883d1e8",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.komiic/komiic.js",
+        "sha256": "a467325b6be833afc676099e66563a9af849641ef9e548d1f2304cd2d883d1e8"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.lanraragi",
+      "channel": "extended",
+      "key": "lanraragi",
+      "name": "Lanraragi",
+      "version": "1.2.1",
+      "upstream": {
+        "repo": "Magentadots/venera-configs",
+        "commit": "a45ef9b84eea4054a1c7cfdfad40ffb3879e9556",
+        "path": "sources/lanraragi.js",
+        "url": "https://raw.githubusercontent.com/Magentadots/venera-configs/a45ef9b84eea4054a1c7cfdfad40ffb3879e9556/sources/lanraragi.js"
+      },
+      "upstreamSha256": "1f73ebb4f6514ecaa3b5abdeec16975897774bd84ad36d28b3e0d043f7d3e7e6",
+      "declared": {
+        "minAppVersion": "1.4.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.lanraragi/lanraragi.js",
+        "sha256": "1f73ebb4f6514ecaa3b5abdeec16975897774bd84ad36d28b3e0d043f7d3e7e6"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.lcmhx",
+      "channel": "extended",
+      "key": "lcmhx",
+      "name": "乐成漫画",
+      "version": "1.0.1",
+      "upstream": {
+        "repo": "coldnighten/venera-configs",
+        "commit": "01719d2b363e3a9874839b19a100f2105c13c6e3",
+        "path": "lcmh.js",
+        "url": "https://raw.githubusercontent.com/coldnighten/venera-configs/01719d2b363e3a9874839b19a100f2105c13c6e3/lcmh.js"
+      },
+      "upstreamSha256": "095a6b7f72176785c3460d536977a713722ae3dbf3eddbda7e0067e6f3bdcfd7",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.lcmhx/lcmh.js",
+        "sha256": "095a6b7f72176785c3460d536977a713722ae3dbf3eddbda7e0067e6f3bdcfd7"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.lofter",
+      "channel": "index",
+      "key": "lofter",
+      "name": "LOFTER 同人图文",
+      "version": "1.0.1",
+      "upstream": {
+        "repo": "hgnbh/sw",
+        "commit": "4f1cff24024ab591d245d9a8f01a9cb1c60f6803",
+        "path": "lofter.js",
+        "url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/lofter.js"
+      },
+      "upstreamSha256": "e9e50018c6574d58d71f969ad429e9ba7f0924e08737f2fd88f6f101171c8db6",
+      "declared": {
+        "minAppVersion": "1.4.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.lofter/lofter.js",
+        "sha256": "e9e50018c6574d58d71f969ad429e9ba7f0924e08737f2fd88f6f101171c8db6"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.lovehug",
+      "channel": "extended",
+      "key": "lovehug",
+      "name": "Nicomanga(生肉)",
+      "version": "1.0.1",
+      "upstream": {
+        "repo": "yuyuyu529/venera",
+        "commit": "9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049",
+        "path": "lovehug.js",
+        "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/lovehug.js"
+      },
+      "upstreamSha256": "926672661ff83cce1b704220b4bede3465be95cdcdb3c76aa106a3055c2740a2",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.lovehug/lovehug.js",
+        "sha256": "926672661ff83cce1b704220b4bede3465be95cdcdb3c76aa106a3055c2740a2"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.manga18fx",
+      "channel": "index",
+      "key": "manga18fx",
+      "name": "Manga18FX",
+      "version": "1.0.2",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "path": "raw_comic/manga18fx.js",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/raw_comic/manga18fx.js"
+      },
+      "upstreamSha256": "2c6a2d86f30a4a9bf8687834618dccc7c52ac2e96befc15a7f0eea05b183c47e",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.manga18fx/manga18fx.js",
+        "sha256": "2c6a2d86f30a4a9bf8687834618dccc7c52ac2e96befc15a7f0eea05b183c47e"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.mangabz",
+      "channel": "extended",
+      "key": "mangabz",
+      "name": "Mangabz",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "mangabz.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/mangabz.js"
+      },
+      "upstreamSha256": "4beecb5beefc38a78944c31ddca95161d235455912b80d3af3bb69f2e59bc418",
+      "declared": {
+        "minAppVersion": "1.6.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.mangabz/mangabz.js",
+        "sha256": "4beecb5beefc38a78944c31ddca95161d235455912b80d3af3bb69f2e59bc418"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.mangakuro",
+      "channel": "extended",
+      "key": "mangakuro",
+      "name": "MangaKuro",
+      "version": "1.0.3",
+      "upstream": {
+        "repo": "yuyuyu529/venera",
+        "commit": "9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049",
+        "path": "mangakuro.js",
+        "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/mangakuro.js"
+      },
+      "upstreamSha256": "53b8c89428c509ff202e295e343c2004b36399df11d6599ee1ff56c78a086f58",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.mangakuro/mangakuro.js",
+        "sha256": "53b8c89428c509ff202e295e343c2004b36399df11d6599ee1ff56c78a086f58"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.mangaraw",
+      "channel": "index",
+      "key": "mangaraw",
+      "name": "MangaRaw",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b",
+        "path": "mangaraw.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b/mangaraw.js"
+      },
+      "upstreamSha256": "c4ab175ea3dafd57d99b86019d1faf033775cc4adc7037473df18d3de98e3f7d",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.mangaraw/mangaraw.js",
+        "sha256": "c4ab175ea3dafd57d99b86019d1faf033775cc4adc7037473df18d3de98e3f7d"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.manhuagui",
+      "channel": "index",
+      "key": "ManHuaGui",
+      "name": "漫画柜",
+      "version": "1.2.3",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "path": "manhuagui.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/manhuagui.js"
+      },
+      "upstreamSha256": "e285c5dd21c66dc3fdb3ee20e51b0d9fdee611350565ae40b96a9bc7e3b67934",
+      "declared": {
+        "minAppVersion": "1.4.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.manhuagui/manhuagui.js",
+        "sha256": "e285c5dd21c66dc3fdb3ee20e51b0d9fdee611350565ae40b96a9bc7e3b67934"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.manhuaren",
+      "channel": "index",
+      "key": "manhuaren",
+      "name": "漫画人",
+      "version": "1.0.1",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "manhuaren.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/manhuaren.js"
+      },
+      "upstreamSha256": "568730c90b615c31742363535cf6e6d6089b2e26baaa69ff257c702f598000cf",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.manhuaren/manhuaren.js",
+        "sha256": "568730c90b615c31742363535cf6e6d6089b2e26baaa69ff257c702f598000cf"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.manshe",
+      "channel": "extended",
+      "key": "manshe",
+      "name": "漫舍",
+      "version": "1.0.8",
+      "upstream": {
+        "repo": "Micqiyue/venera-sources",
+        "commit": "cee408d01603fd2466eefd66bbd2084218862965",
+        "path": "manshe.js",
+        "url": "https://raw.githubusercontent.com/Micqiyue/venera-sources/cee408d01603fd2466eefd66bbd2084218862965/manshe.js"
+      },
+      "upstreamSha256": "e69d6f53b58b1159fe506683ab44bb40b1c8f93fc8b2e0caa5d6a29c2b8e5fef",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.manshe/manshe.js",
+        "sha256": "e69d6f53b58b1159fe506683ab44bb40b1c8f93fc8b2e0caa5d6a29c2b8e5fef"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.manwaba",
+      "channel": "extended",
+      "key": "manwaba",
+      "name": "漫蛙吧",
+      "version": "1.1.3",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "manwaba_fixed_v113.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/manwaba_fixed_v113.js"
+      },
+      "upstreamSha256": "5fc159d25409de31d43af7036b4aad36c4ae2229b423a49cef205fa8f3916eeb",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.manwaba/manwaba_fixed_v113.js",
+        "sha256": "5fc159d25409de31d43af7036b4aad36c4ae2229b423a49cef205fa8f3916eeb"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.manwaba_imagefix",
+      "channel": "extended",
+      "key": "manwaba_imagefix",
+      "name": "漫蛙吧（图片修复版）",
+      "version": "1.0.7",
+      "upstream": {
+        "repo": "YongkeDet/venera-configs",
+        "commit": "1205b22129ba226413084a0a292a9daa532a15c7",
+        "path": "manwaba_fixed.js",
+        "url": "https://raw.githubusercontent.com/YongkeDet/venera-configs/1205b22129ba226413084a0a292a9daa532a15c7/manwaba_fixed.js"
+      },
+      "upstreamSha256": "7cd57c562c3cc36fc69e07ff77f71ce09448a131fca766741264dda4d6b678d2",
+      "declared": {
+        "minAppVersion": "1.4.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.manwaba_imagefix/manwaba_fixed.js",
+        "sha256": "7cd57c562c3cc36fc69e07ff77f71ce09448a131fca766741264dda4d6b678d2"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.mengteen",
+      "channel": "extended",
+      "key": "mengteen",
+      "name": "Mengteen",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "path": "mengteen.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/mengteen.js"
+      },
+      "upstreamSha256": "1e870bada169704a9d6c548dd8e1b5ed71e5205d747fcdd7d7c4f8e55bc5bd71",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.mengteen/mengteen.js",
+        "sha256": "1e870bada169704a9d6c548dd8e1b5ed71e5205d747fcdd7d7c4f8e55bc5bd71"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.mh1234_fixed",
+      "channel": "extended",
+      "key": "mh1234_fixed",
+      "name": "漫画1234（新版网站）",
+      "version": "1.2.2",
+      "upstream": {
+        "repo": "JunQianNuo/venera-sources",
+        "commit": "b489d5e2d8c53e6a2a03af9a8bf87dab25a0df0a",
+        "path": "dist/mh1234_fixed.js",
+        "url": "https://raw.githubusercontent.com/JunQianNuo/venera-sources/b489d5e2d8c53e6a2a03af9a8bf87dab25a0df0a/dist/mh1234_fixed.js"
+      },
+      "upstreamSha256": "ae25ddf5e039aab565111253a5328cf6062e4a0cb487104e3c9a97a991098786",
+      "declared": {
+        "minAppVersion": "1.4.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.mh1234_fixed/mh1234_fixed.js",
+        "sha256": "ae25ddf5e039aab565111253a5328cf6062e4a0cb487104e3c9a97a991098786"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.mikagogo",
+      "channel": "extended",
+      "key": "mikagogo",
+      "name": "米卡插画",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "path": "mikagogo.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/mikagogo.js"
+      },
+      "upstreamSha256": "cb3c96f259cf31e7688aa309866e3e7a43489211c84684d3151d444afb6c51ed",
+      "declared": {
+        "minAppVersion": "1.6.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.mikagogo/mikagogo.js",
+        "sha256": "cb3c96f259cf31e7688aa309866e3e7a43489211c84684d3151d444afb6c51ed"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.mkzhan",
+      "channel": "extended",
+      "key": "mkzhan",
+      "name": "漫客栈",
+      "version": "1.1.4",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "path": "mkzhan.js",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/mkzhan.js"
+      },
+      "upstreamSha256": "2988fe4b9c8913e9201375b0dd25ea8aa5febf7af6cac15801f2b70f1a99d429",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.mkzhan/mkzhan.js",
+        "sha256": "2988fe4b9c8913e9201375b0dd25ea8aa5febf7af6cac15801f2b70f1a99d429"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.mojoin_v2",
+      "channel": "extended",
+      "key": "mojoin_v2",
+      "name": "MOJOIN",
+      "version": "1.0.7",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "mojoin_fixed_v107.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/mojoin_fixed_v107.js"
+      },
+      "upstreamSha256": "ccfde1cd6784218ee5a1a407562bd1082c20b44fc5265c538c6594ce89512422",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.mojoin_v2/mojoin_fixed_v107.js",
+        "sha256": "ccfde1cd6784218ee5a1a407562bd1082c20b44fc5265c538c6594ce89512422"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.mxs",
+      "channel": "extended",
+      "key": "mxs",
+      "name": "漫小肆",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "venera-app/venera-configs",
+        "commit": "a04e05591f7832f7166d6660546613c114d6738a",
+        "path": "mxs.js",
+        "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/mxs.js"
+      },
+      "upstreamSha256": "da2c222eda825b77eb3b67ac09ec33b70bc2512cd5fc867fbe9b958df55037f8",
+      "declared": {
+        "minAppVersion": "1.5.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.mxs/mxs.js",
+        "sha256": "da2c222eda825b77eb3b67ac09ec33b70bc2512cd5fc867fbe9b958df55037f8"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.mycomic",
+      "channel": "index",
+      "key": "mycomic",
+      "name": "MYCOMIC",
+      "version": "1.2.0",
+      "upstream": {
+        "repo": "coldnighten/venera-configs",
+        "commit": "01719d2b363e3a9874839b19a100f2105c13c6e3",
+        "path": "mycomic.js",
+        "url": "https://raw.githubusercontent.com/coldnighten/venera-configs/01719d2b363e3a9874839b19a100f2105c13c6e3/mycomic.js"
+      },
+      "upstreamSha256": "930d26974a5cfe42108b8634157c6a6425edaf3bbe20c73aca73469030db7abe",
+      "declared": {
+        "minAppVersion": "1.4.6"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.mycomic/mycomic.js",
+        "sha256": "930d26974a5cfe42108b8634157c6a6425edaf3bbe20c73aca73469030db7abe"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.namicomi",
+      "channel": "extended",
+      "key": "namicomi",
+      "name": "NamiComi 中文",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "path": "namicomi.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/namicomi.js"
+      },
+      "upstreamSha256": "58374211f1bd2fdc04b877d21ff487b104b09954bc23eddc91660af7c0ecfee4",
+      "declared": {
+        "minAppVersion": "1.6.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.namicomi/namicomi.js",
+        "sha256": "58374211f1bd2fdc04b877d21ff487b104b09954bc23eddc91660af7c0ecfee4"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.nhentai",
+      "channel": "index",
+      "key": "nhentai",
+      "name": "nhentai",
+      "version": "1.1.1",
+      "upstream": {
+        "repo": "Magentadots/venera-configs",
+        "commit": "a45ef9b84eea4054a1c7cfdfad40ffb3879e9556",
+        "path": "sources/nhentai.js",
+        "url": "https://raw.githubusercontent.com/Magentadots/venera-configs/a45ef9b84eea4054a1c7cfdfad40ffb3879e9556/sources/nhentai.js"
+      },
+      "upstreamSha256": "e0c30482210941fb1783ff2caa95b72f206042c39cb582474afc872258c18c95",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.nhentai/nhentai.js",
+        "sha256": "e0c30482210941fb1783ff2caa95b72f206042c39cb582474afc872258c18c95"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.nnhm",
+      "channel": "extended",
+      "key": "nnhm",
+      "name": "鸟鸟韩漫",
+      "version": "1.3.0",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "path": "nnhm.js",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/nnhm.js"
+      },
+      "upstreamSha256": "f429d7718abd60ec0a4d2f93226840714a816ff159da976e26f1cb23eb4a86d5",
+      "declared": {
+        "minAppVersion": "1.5.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.nnhm/nnhm.js",
+        "sha256": "f429d7718abd60ec0a4d2f93226840714a816ff159da976e26f1cb23eb4a86d5"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.one_kkk",
+      "channel": "extended",
+      "key": "one_kkk",
+      "name": "极速漫画",
+      "version": "2.0.0",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "path": "one_kkk.js",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/one_kkk.js"
+      },
+      "upstreamSha256": "2ef9dbceeb238081ade90b587833dce0c54de05227b844f1e7b5a150133526b2",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.one_kkk/one_kkk.js",
+        "sha256": "2ef9dbceeb238081ade90b587833dce0c54de05227b844f1e7b5a150133526b2"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.pandadiu",
+      "channel": "extended",
+      "key": "pandadiu",
+      "name": "Cosplay联盟",
+      "version": "1.2.3",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "8338b789096bf9132c9f0f6d899dd4f14efe551d",
+        "path": "cosplaylm.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/cosplaylm.js"
+      },
+      "upstreamSha256": "629fcf83532f1e816ae1dd8dbde51ee77e70f46a2b1351e8c6ca855019f8c183",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.pandadiu/cosplaylm.js",
+        "sha256": "629fcf83532f1e816ae1dd8dbde51ee77e70f46a2b1351e8c6ca855019f8c183"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.photo_deck_aitoda",
+      "channel": "extended",
+      "key": "photo_deck_aitoda",
+      "name": "Aitoda · Nao Kanzaki",
+      "version": "0.1.3",
+      "upstream": {
+        "repo": "tide23333-max/venera-photo-sources",
+        "commit": "d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd",
+        "path": "scripts/aitoda.js",
+        "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/aitoda.js"
+      },
+      "upstreamSha256": "85a5bd2ff028d2cc769294123025c1d5d20fd90caa8ef35379788e39943242fe",
+      "declared": {
+        "minAppVersion": "1.17.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.photo_deck_aitoda/aitoda.js",
+        "sha256": "85a5bd2ff028d2cc769294123025c1d5d20fd90caa8ef35379788e39943242fe"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.photo_deck_geinou_nude",
+      "channel": "extended",
+      "key": "photo_deck_geinou_nude",
+      "name": "Geinou Nude",
+      "version": "0.1.4",
+      "upstream": {
+        "repo": "tide23333-max/venera-photo-sources",
+        "commit": "d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd",
+        "path": "scripts/geinou_nude.js",
+        "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/geinou_nude.js"
+      },
+      "upstreamSha256": "31a921d2b0f983b894cf0a85d6c657031ed0e876f1bf0d65cf97df811cf2da49",
+      "declared": {
+        "minAppVersion": "1.17.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.photo_deck_geinou_nude/geinou_nude.js",
+        "sha256": "31a921d2b0f983b894cf0a85d6c657031ed0e876f1bf0d65cf97df811cf2da49"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.photo_deck_gravia",
+      "channel": "extended",
+      "key": "photo_deck_gravia",
+      "name": "Gravia",
+      "version": "0.1.4",
+      "upstream": {
+        "repo": "tide23333-max/venera-photo-sources",
+        "commit": "d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd",
+        "path": "scripts/gravia.js",
+        "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/gravia.js"
+      },
+      "upstreamSha256": "1bc00e2693e4231f603f46fd94a5dc13e099ec1cb6b4f646cb706014eaf925ad",
+      "declared": {
+        "minAppVersion": "1.17.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.photo_deck_gravia/gravia.js",
+        "sha256": "1bc00e2693e4231f603f46fd94a5dc13e099ec1cb6b4f646cb706014eaf925ad"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.photo_deck_gravurelab",
+      "channel": "extended",
+      "key": "photo_deck_gravurelab",
+      "name": "GravureLab",
+      "version": "0.1.3",
+      "upstream": {
+        "repo": "tide23333-max/venera-photo-sources",
+        "commit": "d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd",
+        "path": "scripts/gravurelab.js",
+        "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/gravurelab.js"
+      },
+      "upstreamSha256": "166cd147cbfc817cac6ce6e1f7783f1f8692d26c18580a8a0853b3ae3e4a7d52",
+      "declared": {
+        "minAppVersion": "1.17.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.photo_deck_gravurelab/gravurelab.js",
+        "sha256": "166cd147cbfc817cac6ce6e1f7783f1f8692d26c18580a8a0853b3ae3e4a7d52"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.photo_deck_idol_area",
+      "channel": "extended",
+      "key": "photo_deck_idol_area",
+      "name": "IDOL AREA",
+      "version": "0.1.3",
+      "upstream": {
+        "repo": "tide23333-max/venera-photo-sources",
+        "commit": "d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd",
+        "path": "scripts/idol_area.js",
+        "url": "https://raw.githubusercontent.com/tide23333-max/venera-photo-sources/d1adf1e3984cc983b1a5b2256dccf39c5f9d24fd/scripts/idol_area.js"
+      },
+      "upstreamSha256": "9b1f1b1e8f6e6798674efcfa3b1c79fd40280d1c2ea98b5083eefeb263e1bb6c",
+      "declared": {
+        "minAppVersion": "1.17.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.photo_deck_idol_area/idol_area.js",
+        "sha256": "9b1f1b1e8f6e6798674efcfa3b1c79fd40280d1c2ea98b5083eefeb263e1bb6c"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.pic12345",
+      "channel": "extended",
+      "key": "pic12345",
+      "name": "美女图库",
+      "version": "1.0.1",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "2d6385e9d9acea5001835be5ca1ba6e27a509379",
+        "path": "real_person_photo_book/pic12345.js",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/2d6385e9d9acea5001835be5ca1ba6e27a509379/real_person_photo_book/pic12345.js"
+      },
+      "upstreamSha256": "bd1902405a618cd93132674566f9c8885fbf1b2fcaa9101177107e6449ea5165",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.pic12345/pic12345.js",
+        "sha256": "bd1902405a618cd93132674566f9c8885fbf1b2fcaa9101177107e6449ea5165"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.picacg",
+      "channel": "extended",
+      "key": "picacg",
+      "name": "Picacg",
+      "version": "1.0.6",
+      "upstream": {
+        "repo": "venera-app/venera-configs",
+        "commit": "a04e05591f7832f7166d6660546613c114d6738a",
+        "path": "picacg.js",
+        "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/picacg.js"
+      },
+      "upstreamSha256": "a404719b7f3f338911dd0a8a77a73fc50c6aa22048cf6458413f7b5a5a9d152b",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.picacg/picacg.js",
+        "sha256": "a404719b7f3f338911dd0a8a77a73fc50c6aa22048cf6458413f7b5a5a9d152b"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.private_drmh3",
+      "channel": "extended",
+      "key": "private_drmh3",
+      "name": "大人漫画（私人）",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "Taototo/venera-comic-sources",
+        "commit": "3de9a7fa1b71f4a4bf25c8bfcd65c485920e2435",
+        "path": "sources/private/drmh3.js",
+        "url": "https://raw.githubusercontent.com/Taototo/venera-comic-sources/3de9a7fa1b71f4a4bf25c8bfcd65c485920e2435/sources/private/drmh3.js"
+      },
+      "upstreamSha256": "16295397129cf4271ea5bb881773416cdd572032ef5e030c489192614f331390",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.private_drmh3/drmh3.js",
+        "sha256": "16295397129cf4271ea5bb881773416cdd572032ef5e030c489192614f331390"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.private_myhl.mod",
+      "channel": "mods",
+      "key": "private_myhl",
+      "name": "魅影画廊 · Vensrc MOD",
+      "version": "1.0.3",
+      "upstream": {
+        "repo": "laincat/vensrc",
+        "commit": "17e1bb45ed0ddb561016006610632a1eb60bf04c",
+        "path": "sources/private_myhl.js",
+        "url": "https://raw.githubusercontent.com/laincat/vensrc/17e1bb45ed0ddb561016006610632a1eb60bf04c/sources/private_myhl.js"
+      },
+      "upstreamSha256": "be5baf462e58735d4373f67ee50692dc1e3251003bb6bcdfdea1d00be55dc319",
+      "declared": {
+        "minAppVersion": "1.2.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.private_myhl.mod/private_myhl.js",
+        "sha256": "be5baf462e58735d4373f67ee50692dc1e3251003bb6bcdfdea1d00be55dc319"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.private_rungesc",
+      "channel": "extended",
+      "key": "private_rungesc",
+      "name": "香香漫画（18+）",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "Taototo/venera-comic-sources",
+        "commit": "09612b3dc074f65b0470d9e9db992e431f317858",
+        "path": "sources/private/rungesc.js",
+        "url": "https://raw.githubusercontent.com/Taototo/venera-comic-sources/09612b3dc074f65b0470d9e9db992e431f317858/sources/private/rungesc.js"
+      },
+      "upstreamSha256": "299b7326c6974c32f29b80f91ebc3f7219b1ff8a48ddbce746f78bc090641cba",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.private_rungesc/rungesc.js",
+        "sha256": "299b7326c6974c32f29b80f91ebc3f7219b1ff8a48ddbce746f78bc090641cba"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.rawdevart",
+      "channel": "extended",
+      "key": "rawdevart",
+      "name": "Rawdevart",
+      "version": "1.1.2",
+      "upstream": {
+        "repo": "yuyuyu529/venera",
+        "commit": "9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049",
+        "path": "rawdevart.js",
+        "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/rawdevart.js"
+      },
+      "upstreamSha256": "74abff1089aec0ffdc309075fff4b40d8b5f9918941213c9b3c5c74fed7579e5",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.rawdevart/rawdevart.js",
+        "sha256": "74abff1089aec0ffdc309075fff4b40d8b5f9918941213c9b3c5c74fed7579e5"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.rumanhua_fixed_v15",
+      "channel": "extended",
+      "key": "rumanhua_fixed_v15",
+      "name": "如漫画",
+      "version": "1.2.8",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "rumanhua_fixed_v16.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/rumanhua_fixed_v16.js"
+      },
+      "upstreamSha256": "3727590e9d05ea769173ba7a1d9ae4169d7460cb2f3d7c38f71220d42e2a0512",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.rumanhua_fixed_v15/rumanhua_fixed_v16.js",
+        "sha256": "3727590e9d05ea769173ba7a1d9ae4169d7460cb2f3d7c38f71220d42e2a0512"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.s311_com",
+      "channel": "extended",
+      "key": "s311_com",
+      "name": "311漫画",
+      "version": "1.2.0",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "path": "311.js",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/311.js"
+      },
+      "upstreamSha256": "ec1cc9c7c3fe451b574848c44ffccf1827978ee62aa5690e1c811045e9b2731c",
+      "declared": {
+        "minAppVersion": "1.2.2"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.s311_com/311.js",
+        "sha256": "ec1cc9c7c3fe451b574848c44ffccf1827978ee62aa5690e1c811045e9b2731c"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.shenqimanhua",
+      "channel": "extended",
+      "key": "shenqimanhua",
+      "name": "神奇漫画",
+      "version": "1.1.1",
+      "upstream": {
+        "repo": "coldnighten/venera-configs",
+        "commit": "01719d2b363e3a9874839b19a100f2105c13c6e3",
+        "path": "shenqimanhua.js",
+        "url": "https://raw.githubusercontent.com/coldnighten/venera-configs/01719d2b363e3a9874839b19a100f2105c13c6e3/shenqimanhua.js"
+      },
+      "upstreamSha256": "9c44e7c5e3fb81c8aca8006569da4e33e27bb5202a2953d928495e2d5b2a3de8",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.shenqimanhua/shenqimanhua.js",
+        "sha256": "9c44e7c5e3fb81c8aca8006569da4e33e27bb5202a2953d928495e2d5b2a3de8"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.shonen_jump_plus",
+      "channel": "index",
+      "key": "shonen_jump_plus",
+      "name": "少年ジャンプ＋",
+      "version": "1.2.0",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "shonen_jump_plus.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/shonen_jump_plus.js"
+      },
+      "upstreamSha256": "22407b426ed6610b559cc7eecd32748ebd5a20e9f2c46ac75932c7640245b954",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.shonen_jump_plus/shonen_jump_plus.js",
+        "sha256": "22407b426ed6610b559cc7eecd32748ebd5a20e9f2c46ac75932c7640245b954"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.sunday_webry",
+      "channel": "index",
+      "key": "sunday_webry",
+      "name": "サンデーうぇぶり",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "sunday_webry.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/sunday_webry.js"
+      },
+      "upstreamSha256": "e0df66f216f923bc080f9784c096a1d996051a520e25a493609d8f90b8e547e5",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.sunday_webry/sunday_webry.js",
+        "sha256": "e0df66f216f923bc080f9784c096a1d996051a520e25a493609d8f90b8e547e5"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.tencentcomics",
+      "channel": "extended",
+      "key": "tencentcomics",
+      "name": "腾讯动漫",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "xiaoxingmian/venera-configs",
+        "commit": "aa9fea3526294435982e765cc96ce916be6748a6",
+        "path": "tencentcomics.js",
+        "url": "https://raw.githubusercontent.com/xiaoxingmian/venera-configs/aa9fea3526294435982e765cc96ce916be6748a6/tencentcomics.js"
+      },
+      "upstreamSha256": "50a7268a0de339d364553947059a2c522846def79c5c5259eb2a65eb1df300f0",
+      "declared": {
+        "minAppVersion": "1.5.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.tencentcomics/tencentcomics.js",
+        "sha256": "50a7268a0de339d364553947059a2c522846def79c5c5259eb2a65eb1df300f0"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.terrahistoricus",
+      "channel": "extended",
+      "key": "terrahistoricus",
+      "name": "泰拉记事社",
+      "version": "1.0.1",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "path": "terrahistoricus.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/terrahistoricus.js"
+      },
+      "upstreamSha256": "0d3210279f763ccd5869fd833adef4b35227d2ebefabe3a8049e642382d972a7",
+      "declared": {
+        "minAppVersion": "1.6.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.terrahistoricus/terrahistoricus.js",
+        "sha256": "0d3210279f763ccd5869fd833adef4b35227d2ebefabe3a8049e642382d972a7"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.toomics",
+      "channel": "index",
+      "key": "toomics",
+      "name": "Toomics 玩漫（繁中）",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "path": "toomics.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/toomics.js"
+      },
+      "upstreamSha256": "3151796678a25b83f3f1e52222f89b2c1d28af85c52f093e9750db013270c5ee",
+      "declared": {
+        "minAppVersion": "1.6.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.toomics/toomics.js",
+        "sha256": "3151796678a25b83f3f1e52222f89b2c1d28af85c52f093e9750db013270c5ee"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.toonkor",
+      "channel": "extended",
+      "key": "toonkor",
+      "name": "툰코 Toonkor",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "yuyuyu529/venera",
+        "commit": "9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049",
+        "path": "toonkor.js",
+        "url": "https://raw.githubusercontent.com/yuyuyu529/venera/9ff8db5cfa2e37ab22b0daa42e7aceb1bfad8049/toonkor.js"
+      },
+      "upstreamSha256": "6e48ef757a254e46506f40e1633d5b22b23c97601094045525847a60881e6f0c",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.toonkor/toonkor.js",
+        "sha256": "6e48ef757a254e46506f40e1633d5b22b23c97601094045525847a60881e6f0c"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.tuku_cc",
+      "channel": "extended",
+      "key": "tuku_cc",
+      "name": "图库漫画",
+      "version": "1.0.1",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "tuku_cc.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/tuku_cc.js"
+      },
+      "upstreamSha256": "235e01bc5009b5aab75a21c95730d4be41fbc834322ba989b37d7c68d94f9150",
+      "declared": {
+        "minAppVersion": "1.4.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.tuku_cc/tuku_cc.js",
+        "sha256": "235e01bc5009b5aab75a21c95730d4be41fbc834322ba989b37d7c68d94f9150"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.twoimg_people",
+      "channel": "extended",
+      "key": "twoimg_people",
+      "name": "TWOIMG 美女",
+      "version": "1.1.1",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "69b362ac8b1f3540692464b46c716b47f78c3526",
+        "path": "real_person_photo_book/twoimg.js",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/69b362ac8b1f3540692464b46c716b47f78c3526/real_person_photo_book/twoimg.js"
+      },
+      "upstreamSha256": "7077e87e4a3af7b72a19f9ea7055bfdfa0770f96d6c1fa4e3de544bb1d98c1b7",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.twoimg_people/twoimg.js",
+        "sha256": "7077e87e4a3af7b72a19f9ea7055bfdfa0770f96d6c1fa4e3de544bb1d98c1b7"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.webtoons_zh_hant",
+      "channel": "index",
+      "key": "webtoons_zh_hant",
+      "name": "LINE WEBTOON",
+      "version": "1.0.1",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "path": "webtoons_zh_hant.js",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/webtoons_zh_hant.js"
+      },
+      "upstreamSha256": "18166b46099113835eb1a20d1bb35a84b49b1d64437b79fd6c4a1acf752c8b4d",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.webtoons_zh_hant/webtoons_zh_hant.js",
+        "sha256": "18166b46099113835eb1a20d1bb35a84b49b1d64437b79fd6c4a1acf752c8b4d"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.wnacg.mod",
+      "channel": "mods",
+      "key": "wnacg",
+      "name": "紳士漫畫 · Vensrc MOD",
+      "version": "1.4.3",
+      "upstream": {
+        "repo": "laincat/vensrc",
+        "commit": "896f1ec3cf292c81aea6b99c330fdd93fe60a675",
+        "path": "sources/wnacg.js",
+        "url": "https://raw.githubusercontent.com/laincat/vensrc/896f1ec3cf292c81aea6b99c330fdd93fe60a675/sources/wnacg.js"
+      },
+      "upstreamSha256": "a3690d739a73893c506269da8260b91614fec5485565ffe875daaf74241c2b21",
+      "declared": {
+        "minAppVersion": "1.3.4"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.wnacg.mod/wnacg.js",
+        "sha256": "a3690d739a73893c506269da8260b91614fec5485565ffe875daaf74241c2b21"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.wuxian",
+      "channel": "index",
+      "key": "wuxian",
+      "name": "无限动漫",
+      "version": "1.2.0",
+      "upstream": {
+        "repo": "LX7kM9/venera-configs",
+        "commit": "dbdbb6c9b3b5f626971610da763eb0775aa609c2",
+        "path": "wuxian.js",
+        "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/dbdbb6c9b3b5f626971610da763eb0775aa609c2/wuxian.js"
+      },
+      "upstreamSha256": "1fb35af814c5366b8000fa145e066603a1161c937357f46ce83deeb3fa5e1c80",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.wuxian/wuxian.js",
+        "sha256": "1fb35af814c5366b8000fa145e066603a1161c937357f46ce83deeb3fa5e1c80"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.xiutaku",
+      "channel": "extended",
+      "key": "xiutaku",
+      "name": "Xiutaku",
+      "version": "1.1.0",
+      "upstream": {
+        "repo": "meaninglesslyy/venera-config",
+        "commit": "5f4407e0b06ebc2d5a5f66b219ade6f07b20a290",
+        "path": "real_person_photo_book/xiutaku.js",
+        "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/xiutaku.js"
+      },
+      "upstreamSha256": "1b4283f85946e6923b4d0103d0ece932c9184eac5e43276a112d9db3106d0613",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.xiutaku/xiutaku.js",
+        "sha256": "1b4283f85946e6923b4d0103d0ece932c9184eac5e43276a112d9db3106d0613"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.xkcd",
+      "channel": "extended",
+      "key": "xkcd",
+      "name": "xkcd 中文",
+      "version": "1.0.2",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "path": "xkcd.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/xkcd.js"
+      },
+      "upstreamSha256": "dc79b8b0721d51f51e6e764ecc7ad54e6e7b8ce25b0dd888f9709f310de18416",
+      "declared": {
+        "minAppVersion": "1.6.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.xkcd/xkcd.js",
+        "sha256": "dc79b8b0721d51f51e6e764ecc7ad54e6e7b8ce25b0dd888f9709f310de18416"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.xmanhua",
+      "channel": "extended",
+      "key": "xmanhua",
+      "name": "X漫画",
+      "version": "1.8.1",
+      "upstream": {
+        "repo": "Junkrat9527/venera-sources",
+        "commit": "9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29",
+        "path": "xmanhua.js",
+        "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/xmanhua.js"
+      },
+      "upstreamSha256": "ab5be6abb62f2d8d0247dbf14b33b9a2b4cda464e57fe53497a2921f4a5257f5",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.xmanhua/xmanhua.js",
+        "sha256": "ab5be6abb62f2d8d0247dbf14b33b9a2b4cda464e57fe53497a2921f4a5257f5"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.zazhimi",
+      "channel": "extended",
+      "key": "zazhimi",
+      "name": "杂志迷",
+      "version": "1.0.2",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "a59bdea5b75b00f3770c2b831ef830aac05cc67e",
+        "path": "zazhimi.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/a59bdea5b75b00f3770c2b831ef830aac05cc67e/zazhimi.js"
+      },
+      "upstreamSha256": "957666403736b4428038068d2df591b3aeb328689661757662a357bf0164c4ba",
+      "declared": {
+        "minAppVersion": "1.6.3"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.zazhimi/zazhimi.js",
+        "sha256": "957666403736b4428038068d2df591b3aeb328689661757662a357bf0164c4ba"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.zerobyw33",
+      "channel": "extended",
+      "key": "zerobyw33",
+      "name": "zero搬运网",
+      "version": "1.2.0",
+      "upstream": {
+        "repo": "handahao666-boop/venera_comic_source",
+        "commit": "3349bdd9cb92554826c179e70216eb7f46660d4b",
+        "path": "zerobyw33.js",
+        "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/zerobyw33.js"
+      },
+      "upstreamSha256": "fec1f36630cceab05aadc8d918b64aa8a7d6f6a298499bdb257b6b34a3332895",
+      "declared": {
+        "minAppVersion": "1.6.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.zerobyw33/zerobyw33.js",
+        "sha256": "fec1f36630cceab05aadc8d918b64aa8a7d6f6a298499bdb257b6b34a3332895"
+      },
+      "byteIdentical": true
+    },
+    {
+      "id": "comic.zymk",
+      "channel": "extended",
+      "key": "zymk",
+      "name": "知音漫客",
+      "version": "1.0.0",
+      "upstream": {
+        "repo": "token1008/venera-cn-64bit",
+        "commit": "a47957c657f39731c3a082e7bab82113d6fc693e",
+        "path": "sources-direct/zymk.js",
+        "url": "https://raw.githubusercontent.com/token1008/venera-cn-64bit/a47957c657f39731c3a082e7bab82113d6fc693e/sources-direct/zymk.js"
+      },
+      "upstreamSha256": "78a5f653f49504d9bc5e704dc75fba9d4973199643dfcae1317e540d3e21aca8",
+      "declared": {
+        "minAppVersion": "1.0.0"
+      },
+      "artifact": {
+        "path": "catalog/packages/comic.zymk/zymk.js",
+        "sha256": "78a5f653f49504d9bc5e704dc75fba9d4973199643dfcae1317e540d3e21aca8"
+      },
+      "byteIdentical": true
+    }
+  ]
+}
