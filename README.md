@@ -17,4 +17,8 @@ node tools/build.mjs
 - [目录、验证、兼容性与发布](docs/COLLECTION-GUIDE.md)
 - [合集与订阅格式](docs/SOURCE-BOUNDARY.md)
 
+## 依赖维护
+
+Dependabot 每周检查 npm 与 Actions（`package.json` 目前还没有依赖，登记它是为将来引入工具时先有门禁），patch/minor 各合成一个 PR、major 单独看，**不自动合并**，配置见 `.github/dependabot.yml`。
+
 本仓自有内容采用 [LGPL-3.0-or-later](LICENSE)，第三方内容保留各自的许可证。
