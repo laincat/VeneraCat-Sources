@@ -1,0 +1,42 @@
+# Dependabot: one weekly pass over this repository's own manifests and the
+# Actions it runs. Patch and minor bumps are grouped, so a week of updates
+# arrives as one PR per ecosystem; a major version is a decision, not a patch,
+# and stays separate. Nothing merges itself — a person merges the green PR.
+#
+# npm is listed because package.json is what a contributor installs from, even
+# though it declares no dependencies today: the day a tool needs one, it is
+# already covered. The three manifests under prototypes/ are not enrolled: no
+# workflow builds or tests them, so a bump there would be unverifiable.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      time: "09:00"
+      timezone: Asia/Hong_Kong
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: deps
+    labels: [dependencies]
+    assignees: [laincat]
+    groups:
+      npm-patch-minor:
+        patterns: ["*"]
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      time: "09:00"
+      timezone: Asia/Hong_Kong
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: ci
+    labels: [dependencies]
+    assignees: [laincat]
+    groups:
+      actions-patch-minor:
+        patterns: ["*"]
+        update-types: [minor, patch]
