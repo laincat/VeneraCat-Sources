@@ -17,4 +17,8 @@ The local build writes the collection index to `build/source.json`. Automatic cl
 - [Layout, validation, compatibility and publication](docs/COLLECTION-GUIDE.en.md)
 - [Collection and subscription format](docs/SOURCE-BOUNDARY.en.md)
 
+## Dependency maintenance
+
+Dependabot checks npm and Actions weekly (`package.json` declares no dependencies yet; it is enrolled so that the first one a tool needs is already covered), groups patch/minor into one PR per ecosystem, leaves a major version as a decision of its own, and **merges nothing by itself**; configuration is `.github/dependabot.yml`.
+
 First-party content is licensed under [LGPL-3.0-or-later](LICENSE). Third-party content retains its own licenses.
