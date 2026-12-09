@@ -18,7 +18,7 @@
 class Missav extends VideoSource {
   name = "MissAV"
   key = "missav"
-  version = "1.0.0"
+  version = "1.0.1"
   minCoreVersion = "1.0.0"
   url = "https://missav.ai"
   author = { name: "VeneraCat", url: "https://github.com/laincat/VeneraCat-Sources" }
@@ -204,10 +204,18 @@ class Missav extends VideoSource {
       if (!media) {
         throw new Error("missav: detail page has no playable manifest")
       }
+      // Measured 2026-12-09: the media CDN answers 200 only with a Referer *and*
+      // a full browser UA. Without a UA, with a bare "Mozilla/5.0", or with
+      // curl's default UA, the same URL answers 403 — and a player's own UA
+      // (AppleCoreMedia on iOS, for one) is not a browser's. So the answer
+      // carries the UA it was measured with instead of trusting the player.
       return new PlayInfo({
         url: media,
         format: "hls",
-        headers: { "Referer": this.url + "/" }
+        headers: {
+          "Referer": this.url + "/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        }
       })
     }
   }

@@ -46,10 +46,10 @@
       "type": "js",
       "key": "missav",
       "name": "MissAV",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/video.missav/missav.js",
-      "sha256": "149435356df35c9162cbe9589832402864113b9cbbdf6e812412cb299f9dd833",
-      "bytes": 8093,
+      "sha256": "3dbdef0b8748bcfd778ce2df31ea35d64065c654f271270a17a6fd2347a39f12",
+      "bytes": 8863,
       "tags": [
         "experimental",
         "first-party"
