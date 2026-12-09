@@ -81,6 +81,8 @@ Acceptance is four stages actually run, not code written: a result count, lines 
 
 **A 403 in a probe environment does not mean a source cannot exist.** Core carries a challenge path (`host.Verifier` plus `challenge`), so a client can show a WebView and let the reader pass the challenge; without a verifier (CI, headless probes) the site always refuses. A Cloudflare-protected site therefore reads as "cannot be verified here", never as "cannot be built", and the two belong in different sentences.
 
+One concrete probe, 2026-12-09, from this machine behind its proxy exit, in curl and in headless Chrome 158 alike: `hanime1.me` and `missav.ai` both answer 403 with `Cf-Mitigated: challenge`, and Core's MoeJS runtime reports `js: CloudflareException: <url>`. A source for either site is an ordinary source, but the four stages cannot be verified here, so neither is in the collection yet; they wait for an environment that can pass the challenge. Two measured details for whoever picks them up: the `missav` media CDN answers 200 only with a Referer **and** a full browser UA (no UA, a bare `Mozilla/5.0`, and curl's default UA all answer 403 — the same URL gave 403 / 403 / 200 for those three header sets), and its playlist arrives as `application/octet-stream` with `#EXT-X-TOKEN=` lines, so the play answer should say `format: "hls"` instead of relying on content-type detection.
+
 ## Publication and maintenance
 
 All platforms share source IDs,entry IDs,versions and content. Clients evaluate `supports.platforms` and `requiresCapabilities`; declarations are not device verification. Subscribing does not execute every entry: installation,enablement and permissions are separate.
