@@ -7,10 +7,10 @@
       "type": "js",
       "key": "agedm",
       "name": "AGE动漫",
-      "version": "0.1.0",
-      "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/agedm/agedm.js",
-      "sha256": "4b97e201f5d096462c2a85c04783d5e8defd748971356ddc17004896e518c4ef",
-      "bytes": 6715,
+      "version": "0.1.1",
+      "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/video.agedm/agedm.js",
+      "sha256": "ffbfa9ebb1488da1c2e2947d25abeb39048ddcf954fd4b78dd3c11811edb6742",
+      "bytes": 7577,
       "tags": [
         "experimental",
         "first-party"
@@ -21,9 +21,35 @@
       "key": "anime1",
       "name": "Anime1.me",
       "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/anime1/anime1.js",
+      "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/video.anime1/anime1.js",
       "sha256": "e07e7de74b0fbe01e6d262a3ec22c02ff1b3d06cc2c142600b11025836948848",
       "bytes": 5723,
+      "tags": [
+        "experimental",
+        "first-party"
+      ]
+    },
+    {
+      "type": "js",
+      "key": "hanime1",
+      "name": "Hanime1.me",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/video.hanime1/hanime1.js",
+      "sha256": "16c1670befa1500119829bfde7ed1b4fdc0aeb37830a7f4d7b90db2ab2afb23e",
+      "bytes": 7077,
+      "tags": [
+        "experimental",
+        "first-party"
+      ]
+    },
+    {
+      "type": "js",
+      "key": "missav",
+      "name": "MissAV",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/video.missav/missav.js",
+      "sha256": "149435356df35c9162cbe9589832402864113b9cbbdf6e812412cb299f9dd833",
+      "bytes": 8093,
       "tags": [
         "experimental",
         "first-party"
@@ -34,7 +60,7 @@
       "key": "plex",
       "name": "Plex",
       "version": "0.1.0",
-      "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/plex/plex.js",
+      "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/video.plex/plex.js",
       "sha256": "ba305747593ba802fea06b1c178bb5fb943ec7075e4c2e74cfc567529847f2e7",
       "bytes": 8053,
       "tags": [

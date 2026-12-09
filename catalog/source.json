@@ -13,7 +13,7 @@
   },
   "entries": [
     {
-      "id": "anime1",
+      "id": "video.anime1",
       "kind": "video-source",
       "name": "Anime1.me",
       "key": "anime1",
@@ -21,7 +21,7 @@
       "filename": "anime1.js",
       "license": "LGPL-3.0-or-later",
       "input": {
-        "file": "catalog/packages/anime1/anime1.js"
+        "file": "catalog/packages/video.anime1/anime1.js"
       },
       "verification": {
         "level": "live-verified",
@@ -3679,7 +3679,7 @@
       }
     },
     {
-      "id": "plex",
+      "id": "video.plex",
       "kind": "video-source",
       "name": "Plex",
       "key": "plex",
@@ -3687,7 +3687,7 @@
       "filename": "plex.js",
       "license": "LGPL-3.0-or-later",
       "input": {
-        "file": "catalog/packages/plex/plex.js"
+        "file": "catalog/packages/video.plex/plex.js"
       },
       "verification": {
         "level": "experimental",
@@ -3838,19 +3838,73 @@
       }
     },
     {
-      "id": "agedm",
+      "id": "video.agedm",
       "kind": "video-source",
       "name": "AGE动漫",
       "key": "agedm",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "filename": "agedm.js",
       "license": "LGPL-3.0-or-later",
       "input": {
-        "file": "catalog/packages/agedm/agedm.js"
+        "file": "catalog/packages/video.agedm/agedm.js"
       },
       "verification": {
         "level": "experimental",
-        "scope": "Measured 2026-12-09 through Core's video runtime (VideoProvider): search returns 4-24 titles for 鬼灭之刃/进击的巨人/咒术回战/海贼王/火影; details give 1-8 lines with episode counts (9, 3, 82, 9332, 2); play answers a sniff rule because the play page embeds a third-party cloud-parsing player, and that page answered HTTP 200 (3909 B) with its Ticket field. The stream itself was not played: resolving the m3u8 needs the client's WebView. Some lines of the long-running series page have no iframe and say so instead of guessing. Search sends no pagination because ?query=x&page=2 answers an empty shell (measured)."
+        "scope": "Measured 2026-12-09 through Core's video runtime (VideoProvider) against the live site: search returns 4-24 titles per keyword (鬼灭 13, 之 24 per page, 海贼王 24 with the franchise page 20000001 kept); details give 1-8 lines with episode counts (9, 3, 82, 9332, 2); play answers a sniff rule because the play page embeds a third-party cloud-parsing player, and that target page answers HTTP 200 (3909 B) with its Ticket field. The stream itself was not played: resolving it needs the client's WebView, so this stays experimental. Two measured details: the sniff page and the play page both need Referer https://www.agedm.io/ (without it the frame issues no media request at all, with it the CDN answers 206 video/mp4 on /video/tos/…), which is why the match accepts /video/tos/ as well as .m3u8; and pagination is only claimed when the page itself links a next page: a query that fits on one page (鬼灭, 13 titles) answers a fixed empty shell for page=2, while a query with several pages (之, 795 records, 1/34 pages) really does serve page 2. Some lines of the long-running franchise page have no iframe and say so instead of guessing."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "video-source.js"
+        ]
+      },
+      "status": "experimental"
+    },
+    {
+      "id": "video.hanime1",
+      "kind": "video-source",
+      "name": "Hanime1.me",
+      "key": "hanime1",
+      "version": "1.0.0",
+      "filename": "hanime1.js",
+      "license": "LGPL-3.0-or-later",
+      "input": {
+        "file": "catalog/packages/video.hanime1/hanime1.js"
+      },
+      "verification": {
+        "level": "fixture-verified",
+        "scope": "fixture-verified, not live: install plus search -> details -> play ran in Core's video runtime (js.New + VideoProvider) against pages saved from the site — /search?query=H69+Verse (2026-11-04) giving 12 cards with title, cover, author and duration, and /watch?v=115201 (2026-11-30) giving title, cover, a 113-character description and three <source> MP4s (1080p/720p/480p); play answers the 1080p MP4 with Referer and Origin, no sniff. It could not run live from here: every request answers 403 with Cf-Mitigated: challenge in curl and in headless Chrome alike, and Core reports js: CloudflareException, which a client's host.Verifier + challenge path is meant to resolve. The saved MP4 tokens now answer HTTP 410, so no stream was fetched and no playback was attempted."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "video-source.js"
+        ]
+      },
+      "status": "experimental"
+    },
+    {
+      "id": "video.missav",
+      "kind": "video-source",
+      "name": "MissAV",
+      "key": "missav",
+      "version": "1.0.0",
+      "filename": "missav.js",
+      "license": "LGPL-3.0-or-later",
+      "input": {
+        "file": "catalog/packages/video.missav/missav.js"
+      },
+      "verification": {
+        "level": "fixture-verified",
+        "scope": "fixture-verified, not live: install plus search -> details -> play ran in Core's video runtime against pages the Wayback Machine saved on 2026-12-07 — /search/媚薬 giving 12 cards with title, cover and duration (maxPage 400 from the page links), /atid-665 giving title, cover, description and one line; play decodes the player's packer block into https://c.surrit.com/<uuid>/playlist.m3u8 and says format hls explicitly, because that manifest arrives as application/octet-stream with #EXT-X-TOKEN= lines. That manifest was fetched live on 2026-12-09: HTTP 200, 3 variants (360p/480p/720p), the 720p variant 200 with 2670 segments, first segment video0.jpeg 200 image/jpeg 577160 bytes. The pages themselves answer 403 with Cf-Mitigated: challenge in a verifier-less environment; the media CDN answers 403 unless the request carries Referer https://missav.ai/ plus a full browser UA."
       },
       "supports": {
         "platforms": [

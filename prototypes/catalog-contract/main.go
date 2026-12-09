@@ -97,7 +97,7 @@ func main() {
 			}
 		}
 	}
-	if !seen["plex"] || !seen["reader-preferences"] || !seen["service.trakt"] || !seen["service.tmdb"] || !seen["service.bangumi"] || !seen["image.colorization.comfyui"] {
+	if !seen["video.plex"] || !seen["reader-preferences"] || !seen["service.trakt"] || !seen["service.tmdb"] || !seen["service.bangumi"] || !seen["image.colorization.comfyui"] {
 		panic("collection omitted a content kind")
 	}
 	for _, old := range []string{"Nekularity", "Nekophage", "VeneraCat Core"} {

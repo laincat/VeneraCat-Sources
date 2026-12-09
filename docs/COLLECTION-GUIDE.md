@@ -32,7 +32,7 @@ build/compat/             由同一合集生成的旧视频格式适配,不按�
 
 当前官方合集的ID为`veneracat.official`。内容的身份由`source.id + entry.id`确定,下载地址可以变化;平台是兼容声明,不是命名空间。未来新增来源,每个来源维护自己的合集,而不是复制一套iOS源和桌面源。
 
-Plex发布源码已迁入本仓`catalog/packages/plex/plex.js`,构建器直接读取本仓文件,不再依赖相邻仓库的Git历史。Nekularity 仓库的 `node plugins/plex.test.mjs` 只用 XML 夹具测试该仓的 `plugins/plex.js`，不测试本仓发布副本，也不连接真实 Plex 服务器。
+Plex发布源码已迁入本仓`catalog/packages/video.plex/plex.js`,构建器直接读取本仓文件,不再依赖相邻仓库的Git历史。Nekularity 仓库的 `node plugins/plex.test.mjs` 只用 XML 夹具测试该仓的 `plugins/plex.js`，不测试本仓发布副本，也不连接真实 Plex 服务器。
 
 ## 构建与验证
 
@@ -81,7 +81,7 @@ node --test tools/convert/legado/convert.test.mjs tools/convert/vensrc/convert.t
 
 **探测环境的 403 不等于源不能用。** Core 有挑战链路（`host.Verifier` + `challenge`），客户端可以弹出 WebView 让人自己过验证；但在没有 Verifier 的环境里（CI、无界面探测）站点一定拒绝。所以一个站被 Cloudflare 拦住时，结论是“这里验不了”，不是“做不了”，两者要分开写。
 
-一次具体的探测记录（2026-12-09，本机带代理出口，curl 与 Chrome 158 无头一致）：`hanime1.me` 与 `missav.ai` 都返回 403 且带 `Cf-Mitigated: challenge`，用 Core 的 MoeJS 运行时跑则是 `js: CloudflareException: <url>` —— 源可以按普通站点写，但在这个环境里四段验不了，所以这两个站暂不收录，等有能过挑战的环境再补。留给下次接入的两条实测细节：`missav` 的媒体 CDN 要 Referer **加一个完整的浏览器 UA** 才回 200（缺 UA、UA 只是 `Mozilla/5.0`、或 curl 默认 UA 都是 403，实测同一 URL 三种头分别 403 / 403 / 200），其 playlist 的 `content-type` 是 `application/octet-stream` 并带 `#EXT-X-TOKEN=`，所以播放答案要显式写 `format: "hls"`，不要依赖内容类型自动识别。
+一次具体的记录（2026-12-09，本机带代理出口，curl 与 Chrome 158 无头一致）：`hanime1.me` 与 `missav.ai` 都已收录，`verification.level` 是 `fixture-verified`——搜索、详情、播放是用存档页面在 Core 引擎里跑通的，**未在能过挑战的环境里跑 live**。两个站在没有 Verifier 的探测环境（CI、无头探测）里返回 `403`，带 `Cf-Mitigated: challenge`；客户端有 `host.Verifier` + `challenge` 时会弹 WebView 让人过验证，过了之后 Cookie 复用、重试原请求，所以这是环境差异而非源不可用。scope 里写明了用的是哪一天的存档页。媒体侧两条实测细节：`missav` 的 CDN 要 Referer **加一个完整的浏览器 UA** 才回 200（缺 UA、UA 只是 `Mozilla/5.0`、或 curl 默认 UA 都是 403，同一 URL 三种头分别 403 / 403 / 200），其 playlist 的 `content-type` 是 `application/octet-stream` 并带 `#EXT-X-TOKEN=`，所以播放答案要显式写 `format: "hls"`，不要依赖内容类型自动识别。
 
 ## 发布与维护
 
