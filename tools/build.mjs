@@ -277,3 +277,27 @@ mkdirSync(join(root, 'compat'), {recursive: true});
 writeFileSync(join(root, 'compat/comic-index.json'), JSON.stringify(legacyComics, null, 2) + '\n');
 console.log(`Built one shared source with ${entries.length} entries and ${entries.filter(entry => entry.artifact).length} artifacts in ${out}`);
 console.log(`Wrote compat/comic-index.json with ${legacyComics.length} comic entries`);
+// The video index is what a client subscribes to for video sources: the same
+// rows the bundle carries, but with absolute addresses, committed at compat/
+// beside the comic index so both are reachable from raw.githubusercontent.com.
+// Without this file a family video source — anime1 included — had no published
+// index to install from.
+const legacyVideoPublished = {
+  ...legacyVideo,
+  plugins: entries
+    .filter(entry => entry.kind === 'video-source' && entry.artifact && entry.status === 'experimental')
+    .map(entry => {
+      const item = input.entries.find(candidate => candidate.id === entry.id);
+      if (typeof item?.input?.file !== 'string') throw Error(`${entry.id}: video index needs a committed file path`);
+      return {
+        type: 'js', key: entry.key, name: entry.name, version: entry.version,
+        url: publishBase + item.input.file,
+        sha256: entry.artifact.sha256,
+        bytes: entry.artifact.bytes,
+        tags: ['experimental', 'first-party'],
+      };
+    }),
+};
+writeFileSync(join(root, 'compat/vcvideo.json'), JSON.stringify(legacyVideoPublished, null, 2) + '\n');
+console.log(`Wrote compat/vcvideo.json with ${legacyVideoPublished.plugins.length} video entries`);
+
