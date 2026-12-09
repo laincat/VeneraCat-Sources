@@ -31,6 +31,32 @@
     },
     {
       "type": "js",
+      "key": "hanime1",
+      "name": "Hanime1.me",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/video.hanime1/hanime1.js",
+      "sha256": "16c1670befa1500119829bfde7ed1b4fdc0aeb37830a7f4d7b90db2ab2afb23e",
+      "bytes": 7077,
+      "tags": [
+        "experimental",
+        "first-party"
+      ]
+    },
+    {
+      "type": "js",
+      "key": "missav",
+      "name": "MissAV",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/video.missav/missav.js",
+      "sha256": "149435356df35c9162cbe9589832402864113b9cbbdf6e812412cb299f9dd833",
+      "bytes": 8093,
+      "tags": [
+        "experimental",
+        "first-party"
+      ]
+    },
+    {
+      "type": "js",
       "key": "plex",
       "name": "Plex",
       "version": "0.1.0",

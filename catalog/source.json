@@ -3863,6 +3863,60 @@
         ]
       },
       "status": "experimental"
+    },
+    {
+      "id": "video.hanime1",
+      "kind": "video-source",
+      "name": "Hanime1.me",
+      "key": "hanime1",
+      "version": "1.0.0",
+      "filename": "hanime1.js",
+      "license": "LGPL-3.0-or-later",
+      "input": {
+        "file": "catalog/packages/video.hanime1/hanime1.js"
+      },
+      "verification": {
+        "level": "fixture-verified",
+        "scope": "fixture-verified, not live: install plus search -> details -> play ran in Core's video runtime (js.New + VideoProvider) against pages saved from the site — /search?query=H69+Verse (2026-11-04) giving 12 cards with title, cover, author and duration, and /watch?v=115201 (2026-11-30) giving title, cover, a 113-character description and three <source> MP4s (1080p/720p/480p); play answers the 1080p MP4 with Referer and Origin, no sniff. It could not run live from here: every request answers 403 with Cf-Mitigated: challenge in curl and in headless Chrome alike, and Core reports js: CloudflareException, which a client's host.Verifier + challenge path is meant to resolve. The saved MP4 tokens now answer HTTP 410, so no stream was fetched and no playback was attempted."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "video-source.js"
+        ]
+      },
+      "status": "experimental"
+    },
+    {
+      "id": "video.missav",
+      "kind": "video-source",
+      "name": "MissAV",
+      "key": "missav",
+      "version": "1.0.0",
+      "filename": "missav.js",
+      "license": "LGPL-3.0-or-later",
+      "input": {
+        "file": "catalog/packages/video.missav/missav.js"
+      },
+      "verification": {
+        "level": "fixture-verified",
+        "scope": "fixture-verified, not live: install plus search -> details -> play ran in Core's video runtime against pages the Wayback Machine saved on 2026-12-07 — /search/媚薬 giving 12 cards with title, cover and duration (maxPage 400 from the page links), /atid-665 giving title, cover, description and one line; play decodes the player's packer block into https://c.surrit.com/<uuid>/playlist.m3u8 and says format hls explicitly, because that manifest arrives as application/octet-stream with #EXT-X-TOKEN= lines. That manifest was fetched live on 2026-12-09: HTTP 200, 3 variants (360p/480p/720p), the 720p variant 200 with 2670 segments, first segment video0.jpeg 200 image/jpeg 577160 bytes. The pages themselves answer 403 with Cf-Mitigated: challenge in a verifier-less environment; the media CDN answers 403 unless the request carries Referer https://missav.ai/ plus a full browser UA."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "video-source.js"
+        ]
+      },
+      "status": "experimental"
     }
   ]
 }
