@@ -32,7 +32,7 @@ build/compat/             由同一合集生成的旧视频格式适配,不按�
 
 当前官方合集的ID为`veneracat.official`。内容的身份由`source.id + entry.id`确定,下载地址可以变化;平台是兼容声明,不是命名空间。未来新增来源,每个来源维护自己的合集,而不是复制一套iOS源和桌面源。
 
-Plex发布源码已迁入本仓`catalog/packages/plex/plex.js`,构建器直接读取本仓文件,不再依赖相邻仓库的Git历史。Nekularity 仓库的 `node plugins/plex.test.mjs` 只用 XML 夹具测试该仓的 `plugins/plex.js`，不测试本仓发布副本，也不连接真实 Plex 服务器。
+Plex发布源码已迁入本仓`catalog/packages/video.plex/plex.js`,构建器直接读取本仓文件,不再依赖相邻仓库的Git历史。Nekularity 仓库的 `node plugins/plex.test.mjs` 只用 XML 夹具测试该仓的 `plugins/plex.js`，不测试本仓发布副本，也不连接真实 Plex 服务器。
 
 ## 构建与验证
 

@@ -6,11 +6,16 @@
  * page's own JavaScript, so play answers with a sniff rule and a Referer and
  * the client's WebView does the rest. Not every line has that iframe, and a
  * line without one says so instead of failing as if the network had.
+ *
+ * Both pages here want `Referer: https://www.agedm.io/`: without it the play
+ * page still renders but the parser iframe issues no media request at all
+ * (measured: 20 s, headless Chrome, nothing but its own HTML), and with it the
+ * frame asks the CDN for the stream. Keep the Referer on the sniff answer too.
  */
 class Agedm extends VideoSource {
   name = "AGE动漫"
   key = "agedm"
-  version = "0.1.0"
+  version = "0.1.1"
   minCoreVersion = "1.0.0"
   url = "https://www.agedm.io"
   author = { name: "VeneraCat", url: "https://github.com/laincat/VeneraCat-Sources" }
@@ -136,8 +141,15 @@ class Agedm extends VideoSource {
         || html.match(/<iframe[^>]+src="([^"]*wuzhoupai[^"]*)"/)
       if (!frame) throw new Error("agedm: this line has no embedded player")
       const page = frame[1].replace(/&amp;/g, "&")
+      // Measured 2026-12-09: with the frame loaded under Referer
+      // https://www.agedm.io/ it requests the stream as
+      // https://v16.akamaized.net/…/video/tos/…/ — HTTP 206 video/mp4, no file
+      // extension and no query. A rule that only accepts ".m3u8?" therefore
+      // never matches, and a bare ".mp4" is deliberately not used either: the
+      // page carries trailer and poster videos that would match first. Lines
+      // that ever serve a real .mp4 direct address need their own rule.
       return new PlayInfo({
-        sniff: { page, match: "\\.m3u8(\\?|$)", followIframes: true, timeoutMs: 20000 },
+        sniff: { page, match: "\\/video\\/tos\\/|\\.m3u8(\\?|$)", followIframes: true, timeoutMs: 20000 },
         headers: { Referer: "https://www.agedm.io/" },
       })
     },
