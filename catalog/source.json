@@ -3836,6 +3836,33 @@
         "scope": "Passed search -> detail -> chapters (10) -> chapter (28652 bytes) in Core MoeJS runtime",
         "report": "research/wave4a-probe-report.json"
       }
+    },
+    {
+      "id": "agedm",
+      "kind": "video-source",
+      "name": "AGE动漫",
+      "key": "agedm",
+      "version": "0.1.0",
+      "filename": "agedm.js",
+      "license": "LGPL-3.0-or-later",
+      "input": {
+        "file": "catalog/packages/agedm/agedm.js"
+      },
+      "verification": {
+        "level": "experimental",
+        "scope": "Measured 2026-12-09 through Core's video runtime (VideoProvider): search returns 4-24 titles for 鬼灭之刃/进击的巨人/咒术回战/海贼王/火影; details give 1-8 lines with episode counts (9, 3, 82, 9332, 2); play answers a sniff rule because the play page embeds a third-party cloud-parsing player, and that page answered HTTP 200 (3909 B) with its Ticket field. The stream itself was not played: resolving the m3u8 needs the client's WebView. Some lines of the long-running series page have no iframe and say so instead of guessing. Search sends no pagination because ?query=x&page=2 answers an empty shell (measured)."
+      },
+      "supports": {
+        "platforms": [
+          "ios",
+          "macos",
+          "windows"
+        ],
+        "requiresCapabilities": [
+          "video-source.js"
+        ]
+      },
+      "status": "experimental"
     }
   ]
 }
