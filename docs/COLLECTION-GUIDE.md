@@ -88,3 +88,5 @@ node --test tools/convert/legado/convert.test.mjs tools/convert/vensrc/convert.t
 所有端共享源ID、条目ID、版本和内容,按`supports.platforms`与`requiresCapabilities`判断可用性;支持声明不等于真机验证。订阅不会自动执行所有条目,安装/启用/权限授权分别处理。
 
 当前只本地构建,不填写假发布网址。先保留现有索引的正文哈希含义,新压缩包另有整包哈希;哈希证明完整性,不自动证明发布者身份。第三方代码和模型按各自许可证处理,本仓库LGPL-3.0-or-later不替它们重新授权。
+
+发布后自检:`node tools/check-published.mjs`(或 `npm run check-published`)拿仓内 `compat/vcvideo.json`,逐条拉取 `plugins[].url` 并比对 `bytes` 与 `sha256`,不一致时列出 `期望版本+sha / 实拉版本+sha / 字节差` 并以非 0 退出。**它不接进 CI**:刚推送后 CDN 仍按 `Cache-Control: max-age=300` 提供旧字节,这几分钟内它本就应失败;用 `--wait 120` 可以让一条命令等到两边对齐。给 URL 加 `?cb=` 参数没有用——缓存键在 CDN 侧;要让一个 URL 永远对应同一份字节,只能把版本写进文件名。

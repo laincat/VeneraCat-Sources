@@ -6,7 +6,8 @@
   "license": "LGPL-3.0-or-later",
   "scripts": {
     "build": "node tools/build.mjs",
-    "test": "node --test tools/convert/legado/convert.test.mjs tools/convert/vensrc/convert.test.mjs tools/services/services.test.mjs"
+    "test": "node --test tools/convert/legado/convert.test.mjs tools/convert/vensrc/convert.test.mjs tools/services/services.test.mjs",
+    "check-published": "node tools/check-published.mjs"
   },
   "engines": {
     "node": ">=20"
