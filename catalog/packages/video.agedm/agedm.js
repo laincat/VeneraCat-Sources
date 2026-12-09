@@ -15,7 +15,7 @@
 class Agedm extends VideoSource {
   name = "AGE动漫"
   key = "agedm"
-  version = "0.1.2"
+  version = "0.1.3"
   minCoreVersion = "1.0.0"
   url = "https://www.agedm.io"
   author = { name: "VeneraCat", url: "https://github.com/laincat/VeneraCat-Sources" }
@@ -79,7 +79,10 @@ class Agedm extends VideoSource {
       // the site does not paginate this way. Rather than invent a page that
       // always comes back empty, a search stays on one page until a next link
       // actually appears in the markup.
-      const more = new RegExp('[?&]page=' + (p + 1) + '(?:&|")').test(html)
+      // The page's own links are HTML-escaped: "search?query=x&amp;page=2".
+      // Matching only "[?&]page=" found nothing on a site that pages this way,
+      // so a query with 34 pages listed the first 24 and stopped.
+      const more = new RegExp('[?&](?:amp;)?page=' + (p + 1) + '(?:&|&amp;|")').test(html)
       return { videos, maxPage: more ? p + 1 : p }
     },
   }

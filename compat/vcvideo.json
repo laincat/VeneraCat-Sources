@@ -7,10 +7,10 @@
       "type": "js",
       "key": "agedm",
       "name": "AGE动漫",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "url": "https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/catalog/packages/video.agedm/agedm.js",
-      "sha256": "ab8d718cf70476775f4f327f8ddd9b456056221f718edeca81918eba0038c161",
-      "bytes": 7798,
+      "sha256": "017ebb1779a9aceee3e157558effb8f17c2d4949df13d07c3d318ad7883297f7",
+      "bytes": 8040,
       "tags": [
         "experimental",
         "first-party"
