@@ -66,6 +66,21 @@ node --test tools/convert/legado/convert.test.mjs tools/convert/vensrc/convert.t
 - `.vcmodule`示例只借鉴Surge元信息头与INI配置覆盖形式,不宣称兼容Surge的代理、MITM或脚本行为。
 - 本轮没有真实Plex服务器、服务账号登录、模型推理或新客户端界面验收。
 
+## 视频源
+
+视频源与漫画源放在一起，不另建目录：脚本在 `catalog/packages/<id>/<id>.js`，条目写在 `catalog/source.json`，`kind` 为 `video-source`，并声明 `supports.requiresCapabilities: ["video-source.js"]`。`node tools/build.mjs` 会把它们同时写进 `compat/vcvideo.json`（客户端订阅的地址）与 `build/compat/vcvideo.json`（整包）。
+
+契约在 Core 的 `docs/VIDEO-PLUGIN-DESIGN.md`：插件继承 `VideoSource`，实现 `search.load`、`video.loadInfo`、`video.loadPlay`。
+
+播放答案有两条硬约束，写错会被引擎拒：
+
+- `url` 与 `sniff` **只能二选一**，两个都给会报 `play has both url and sniff`；
+- `sniff.match` 是**正则**，不是通配符，`*.m3u8` 会报 `minimum argument to repetition operator`。
+
+验收要看四段真的跑过，而不是“代码写完了”：搜索有结果条数、详情有线路与集数、播放拿到具体地址或 `sniff` 规则。只有前三段都真跑过，条目才能写 `live-verified`；`loadPlay` 只能返回 `sniff`、需要客户端 WebView 才能出流的源，写 `experimental` 并说明。
+
+**探测环境的 403 不等于源不能用。** Core 有挑战链路（`host.Verifier` + `challenge`），客户端可以弹出 WebView 让人自己过验证；但在没有 Verifier 的环境里（CI、无界面探测）站点一定拒绝。所以一个站被 Cloudflare 拦住时，结论是“这里验不了”，不是“做不了”，两者要分开写。
+
 ## 发布与维护
 
 所有端共享源ID、条目ID、版本和内容,按`supports.platforms`与`requiresCapabilities`判断可用性;支持声明不等于真机验证。订阅不会自动执行所有条目,安装/启用/权限授权分别处理。
