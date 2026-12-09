@@ -15,7 +15,7 @@
 class Agedm extends VideoSource {
   name = "AGE动漫"
   key = "agedm"
-  version = "0.1.1"
+  version = "0.1.2"
   minCoreVersion = "1.0.0"
   url = "https://www.agedm.io"
   author = { name: "VeneraCat", url: "https://github.com/laincat/VeneraCat-Sources" }
@@ -139,7 +139,10 @@ class Agedm extends VideoSource {
       const html = res.body || ""
       const frame = html.match(/id="iframeForVideo"[^>]*src="([^"]+)"/)
         || html.match(/<iframe[^>]+src="([^"]*wuzhoupai[^"]*)"/)
-      if (!frame) throw new Error("agedm: this line has no embedded player")
+      // A line without the player is normal on this site (a long series lists
+      // one), so the message says what to do instead of reading like a fault in
+      // the source or the network.
+      if (!frame) throw new Error("agedm: 这条线路没有内嵌播放器，请换一条线路")
       const page = frame[1].replace(/&amp;/g, "&")
       // Measured 2026-12-09: with the frame loaded under Referer
       // https://www.agedm.io/ it requests the stream as
