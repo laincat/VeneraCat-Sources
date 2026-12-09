@@ -66,6 +66,21 @@ One collection contains comic sources,video/novel sources,a theme example,a Surg
 - The `.vcmodule` example borrows metadata headers and INI settings-overlay syntax,without claiming compatibility with Surge proxy,MITM or script behavior.
 - No real Plex server,service login,model inference or new client UI acceptance occurred.
 
+## Video sources
+
+Video sources live beside the comic ones; there is no separate directory: the script is `catalog/packages/<id>/<id>.js` and its entry sits in `catalog/source.json` with `kind: "video-source"` and `supports.requiresCapabilities: ["video-source.js"]`. `node tools/build.mjs` writes them into `compat/vcvideo.json` (the address a client subscribes to) and `build/compat/vcvideo.json` (the bundle).
+
+The contract is Core's `docs/VIDEO-PLUGIN-DESIGN.md`: a plugin extends `VideoSource` and implements `search.load`, `video.loadInfo` and `video.loadPlay`.
+
+Two play rules are enforced and reject the answer outright:
+
+- `url` and `sniff` are exclusive; both set reads `play has both url and sniff`;
+- `sniff.match` is a **regular expression**, not a wildcard: `*.m3u8` reads `missing argument to repetition operator`.
+
+Acceptance is four stages actually run, not code written: a result count, lines with episode counts, and a play answer with an address or a sniff rule. Only a source whose first three stages really ran may claim `live-verified`; one whose play needs a client WebView to resolve the stream stays `experimental` and says so.
+
+**A 403 in a probe environment does not mean a source cannot exist.** Core carries a challenge path (`host.Verifier` plus `challenge`), so a client can show a WebView and let the reader pass the challenge; without a verifier (CI, headless probes) the site always refuses. A Cloudflare-protected site therefore reads as "cannot be verified here", never as "cannot be built", and the two belong in different sentences.
+
 ## Publication and maintenance
 
 All platforms share source IDs,entry IDs,versions and content. Clients evaluate `supports.platforms` and `requiresCapabilities`; declarations are not device verification. Subscribing does not execute every entry: installation,enablement and permissions are separate.
