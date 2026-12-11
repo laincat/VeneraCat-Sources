@@ -24,8 +24,8 @@ templates/                主题、服务、布局、简单配置模块模板
 tools/build.mjs           统一源发布构建器
 research/                 检索和验证记录
 docs/                     中英双语边界、方案和迁移说明
-compat/comic-index.json   由同一合集生成的旧格式漫画索引,现有客户端默认订阅它
-build/source.json         所有端读取的同一份合集
+compat/comic-index.json   由同一合集生成的旧格式漫画索引，供支持旧格式的客户端订阅
+build/source.json         本地统一索引，目前不是客户端订阅地址
 build/packages/           每个可发布条目仅一份内容
 build/compat/             由同一合集生成的旧视频格式适配,不按平台分开
 ```
@@ -52,9 +52,9 @@ node --test tools/convert/legado/convert.test.mjs tools/convert/vensrc/convert.t
 
 `catalog/packages/comic.*/` 是 96 个来自 [laincat/vensrc](https://github.com/laincat/vensrc) 冻结批次的漫画源，作为同一个合集的 `comic-source.js` 条目发布。转换器见 [tools/convert/vensrc](../tools/convert/vensrc/README.md)，第三方归属见 [NOTICE-VENERA-COMIC-SOURCES.md](../catalog/packages/NOTICE-VENERA-COMIC-SOURCES.md)。
 
-**第三方源逐字节保持上游原文，包括它们自己声明的 `minAppVersion`。** 客户端现在订阅的旧格式 `index.json` 也由构建生成：`compat/comic-index.json` 是同一合集里 `comic-source.js` 条目的旧格式适配，条目地址指向本仓已提交的脚本，`minAppVersion` 抄录源自述值。它由 `node tools/build.mjs` 写出并提交，改了合集就该重跑；客户端的默认索引指向它。 本仓不改这些脚本：源要求什么级别由作者决定，客户端做不到就拒绝安装并说明不支持。合集条目里的 `minHostVersion` 只是把源自述的级别抄成元数据，供客户端下载前判断，不覆盖脚本内的声明。
+**第三方源逐字节保持上游原文，包括它们自己声明的 `minAppVersion`。** 供兼容客户端订阅的旧格式 `index.json` 也由构建生成：`compat/comic-index.json` 是同一合集里 `comic-source.js` 条目的旧格式适配，条目地址指向本仓已提交的脚本，`minAppVersion` 抄录源自述值。它由 `node tools/build.mjs` 写出并提交，改了合集就该重跑。Nekophage v0.3.1 默认漫画地址指向它；Nekularity v0.5.1 的默认三份漫画索引来自 [vensrc Releases](https://github.com/laincat/vensrc/releases/latest)，此兼容索引可以作为自定义漫画订阅，独立的视频栏默认使用本仓的 `compat/vcvideo.json`。本仓不改这些脚本：源要求什么级别由作者决定，客户端做不到就拒绝安装并说明不支持。合集条目里的 `minHostVersion` 只是把源自述的级别抄成元数据，供客户端下载前判断，不覆盖脚本内的声明。
 
-宿主级别由各客户端按自己实际实现并验证过的接口决定，不用来迁就某个源：Core 的视频插件级别是 `1.0.0`，Nekophage、NSGo、Nekularity 的漫画源级别是 `1.6.3`。
+宿主级别由各客户端按自己实际实现并验证过的接口决定，不用来迁就某个源：Core 的视频插件级别是 `1.0.0`；Nekophage v0.3.1 与 Nekularity v0.5.1 声明的漫画源级别是 `1.17.0`。API 声明不等于所有源都已实测。
 
 ## 当前内容与兼容性
 
@@ -87,6 +87,6 @@ node --test tools/convert/legado/convert.test.mjs tools/convert/vensrc/convert.t
 
 所有端共享源ID、条目ID、版本和内容,按`supports.platforms`与`requiresCapabilities`判断可用性;支持声明不等于真机验证。订阅不会自动执行所有条目,安装/启用/权限授权分别处理。
 
-当前只本地构建,不填写假发布网址。先保留现有索引的正文哈希含义,新压缩包另有整包哈希;哈希证明完整性,不自动证明发布者身份。第三方代码和模型按各自许可证处理,本仓库LGPL-3.0-or-later不替它们重新授权。
+客户端可用的兼容索引和脚本随 `main` 发布至 GitHub Raw；没有单独的 GitHub Release。统一目录 `build/source.json` 和包只在本地构建。先保留现有索引的正文哈希含义,新压缩包另有整包哈希;哈希证明完整性,不自动证明发布者身份。第三方代码和模型按各自许可证处理,本仓库LGPL-3.0-or-later不替它们重新授权。
 
-发布后自检:`node tools/check-published.mjs`(或 `npm run check-published`)拿仓内 `compat/vcvideo.json`,逐条拉取 `plugins[].url` 并比对 `bytes` 与 `sha256`,不一致时列出 `期望版本+sha / 实拉版本+sha / 字节差` 并以非 0 退出。**它不接进 CI**:刚推送后 CDN 仍按 `Cache-Control: max-age=300` 提供旧字节,这几分钟内它本就应失败;用 `--wait 120` 可以让一条命令等到两边对齐。给 URL 加 `?cb=` 参数没有用——缓存键在 CDN 侧;要让一个 URL 永远对应同一份字节,只能把版本写进文件名。
+发布后自检:`node tools/check-published.mjs`(或 `npm run check-published`)拿仓内 `compat/vcvideo.json`,逐条拉取 `plugins[].url` 并比对 `bytes` 与 `sha256`,不一致时列出 `期望版本+sha / 实拉版本+sha / 字节差` 并以非 0 退出。**它不接进 CI**:刚推送后 CDN 仍按 `Cache-Control: max-age=300` 提供旧字节,这几分钟内它本就应失败;`--wait 180` 遇到字节不符时每次间隔 180 秒，最多检查三轮；下载失败会直接报错。该命令只读取本地索引，不验证线上索引是否已更新；发布后另对照 GitHub Raw 上的 `compat/vcvideo.json` 与当前构建。给 URL 加 `?cb=` 参数没有用——缓存键在 CDN 侧;要让一个 URL 永远对应同一份字节,只能把版本写进文件名。

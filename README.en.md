@@ -2,7 +2,7 @@
 
 English | [简体中文](README.md)
 
-A shared collection of video and novel sources, themes, modules and services for VeneraCat clients. Entries declare the platforms and host capabilities they require.
+A shared collection of comic, video and novel sources, themes, modules and services for VeneraCat clients. Entries declare the platforms and host capabilities they require.
 
 ## Quick start
 
@@ -12,7 +12,7 @@ With Node.js 20 or later, run this command from the repository root.
 node tools/build.mjs
 ```
 
-The local build writes the collection index to `build/source.json`. Automatic client subscription to this unified index is still under development.
+The local build writes the collection index to `build/source.json`. Clients cannot install every type from this unified index yet. Use the matching compatibility index for an existing client: [comic `index.json`](https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/compat/comic-index.json) or [video `vcvideo/1`](https://raw.githubusercontent.com/laincat/VeneraCat-Sources/main/compat/vcvideo.json). These URLs are served from this repository’s `main`; they are not every client’s defaults.
 
 - [Layout, validation, compatibility and publication](docs/COLLECTION-GUIDE.en.md)
 - [Collection and subscription format](docs/SOURCE-BOUNDARY.en.md)
