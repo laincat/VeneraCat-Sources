@@ -22,24 +22,24 @@ jobs:
         working-directory: VeneraCat Sources
     steps:
       - name: Checkout VeneraCat Sources
-        uses: actions/checkout@v7
+        uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a # main
         with:
           path: VeneraCat Sources
 
       - name: Checkout VeneraCat Core (for catalog contract test)
-        uses: actions/checkout@v7
+        uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a # main
         with:
           repository: laincat/VeneraCat-Core
           path: VeneraCat Core
 
       - name: Setup Node.js (LTS)
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@ebcb37d84df9ac7f6d8499870d7b519060d3c7f1 # main
         with:
           node-version: lts/*
           check-latest: true
 
       - name: Setup Go (for catalog contract test)
-        uses: actions/setup-go@v7
+        uses: actions/setup-go@41e2045f44d1441a8cb244d4c0502659aa3d7960 # main
         with:
           go-version: stable
           check-latest: true

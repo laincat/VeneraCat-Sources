@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "dependencies": {
-    "core-js-pure": "^3.51.0",
+    "core-js-pure": "^3.52.0",
     "esbuild": "^0.28.2",
     "tmdb-ts": "^2.3.0"
   },
